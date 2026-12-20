@@ -1,0 +1,11 @@
+# Sistemas dinámicos y caos
+
+> La teoría cualitativa de los sistemas que cambian en el tiempo: flujos en la recta y en el plano, bifurcaciones, linealización y Hartman-Grobman, sistemas conservativos, ciclos límite y Poincaré-Bendixson, la bifurcación de Hopf, funciones de Lyapunov, mapas y el mapa logístico, la ruta de Feigenbaum al caos, exponentes de Lyapunov, el atractor de Lorenz, fractales y atractores extraños, la herradura de Smale, la sincronización y las aplicaciones.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mate-sistemas-dinamicos/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mate-sistemas-dinamicos/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/mate-sistemas-dinamicos/temario.md)
