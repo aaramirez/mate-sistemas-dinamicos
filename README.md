@@ -4,7 +4,7 @@ La teoría cualitativa de los sistemas que cambian en el tiempo: flujos en la re
 
 **Ver en línea:** https://aaramirez.github.io/mate-sistemas-dinamicos/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada.
+Este repositorio solo tiene el sitio generado. Curso completo: 14 capítulos con laboratorios interactivos, diagramas y prácticas.
 
 | # | Capítulo |
 |---|---|
