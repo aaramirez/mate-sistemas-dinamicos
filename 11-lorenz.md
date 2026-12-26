@@ -68,7 +68,7 @@ Antes de simular, se pueden demostrar cosas con papel. El método es el de siemp
 
 **Teorema 11.3** (contracción del volumen). La divergencia de [(11.1)](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#eq:sd11-lorenz) es constante: $\nabla\cdot\mathbf f=-(\sigma+1+\beta)$. Por eso, el volumen de una región $D$ llevada por el flujo $\varphi_t$ se multiplica por $e^{-(\sigma+1+\beta)t}$: $\operatorname{vol}\varphi_t(D)=\operatorname{vol}(D)\,e^{-(\sigma+1+\beta)t}$.
 
-**Demostración · [Teorema 11.3](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-volumen).** $\partial_x[\sigma(y-x)]=-\sigma$, $\partial_y[x(\rho-z)-y]=-1$ y $\partial_z[xy-\beta z]=-\beta$. Por el teorema del cambio de variables, $\operatorname{vol}\varphi_t(D)=\int_D\det D\varphi_t(\mathbf x)\,d\mathbf x$. La matriz $M(t)=D\varphi_t(\mathbf x)$ resuelve la ecuación variacional $M'=D\mathbf f(\varphi_t(\mathbf x))\,M$, $M(0)=I$, y para una ecuación así $(\det M)'=\operatorname{tr}\big(D\mathbf f\big)\det M$ (fórmula de Jacobi). Como $\operatorname{tr}D\mathbf f=\nabla\cdot\mathbf f=-(\sigma+1+\beta)$ no depende del punto, $\det M(t)=e^{-(\sigma+1+\beta)t}$, y se integra sobre $D$. $\blacksquare$
+**Demostración · [Teorema 11.3](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-volumen).** $\partial_x[\sigma(y-x)]=-\sigma$, $\partial_y[x(\rho-z)-y]=-1$ y $\partial_z[xy-\beta z]=-\beta$. Por el teorema del cambio de variables, $\operatorname{vol}\varphi_t(D)=\int_D\det D\varphi_t(\mathbf x)\,d\mathbf x$. La matriz $M(t)=D\varphi_t(\mathbf x)$ resuelve la ecuación variacional $M'=D\mathbf f(\varphi_t(\mathbf x))\,M$, $M(0)=I$, y para una ecuación así $(\det M)'=\operatorname{tr}\big(D\mathbf f\big)\det M$ (fórmula de Jacobi). Como $\operatorname{tr}D\mathbf f=\nabla\cdot\mathbf f=-(\sigma+1+\beta)$ no depende del punto, $\det M(t)=e^{-(\sigma+1+\beta)t}$, y se integra sobre $D$.
 
 ∎
 
@@ -84,7 +84,7 @@ Con $\sigma=10$ y $\beta=\tfrac83$, $\sigma+1+\beta=13{,}666667$: en una unidad 
 
 **Proposición 11.4** (puntos fijos). El origen es punto fijo para todo $\rho$. Si $\rho>1$ hay además dos, $C_\pm=\big(\pm\sqrt{\beta(\rho-1)},\,\pm\sqrt{\beta(\rho-1)},\,\rho-1\big)$. Si $\rho\le1$ el origen es el único.
 
-**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-fijos).** De $x'=0$ sale $y=x$. Con eso, $y'=0$ da $x(\rho-z)=x$, es decir $x=0$ o $z=\rho-1$. Si $x=0$, entonces $y=0$ y $z'=0$ da $z=0$. Si $z=\rho-1$, $z'=0$ da $x^2=\beta z=\beta(\rho-1)$, que tiene solución real solo si $\rho\ge1$, y es única módulo signo si $\rho>1$. $\blacksquare$
+**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-fijos).** De $x'=0$ sale $y=x$. Con eso, $y'=0$ da $x(\rho-z)=x$, es decir $x=0$ o $z=\rho-1$. Si $x=0$, entonces $y=0$ y $z'=0$ da $z=0$. Si $z=\rho-1$, $z'=0$ da $x^2=\beta z=\beta(\rho-1)$, que tiene solución real solo si $\rho\ge1$, y es única módulo signo si $\rho>1$.
 
 ∎
 
@@ -103,7 +103,7 @@ V'&=2x(y-x)+2y(\rho x-xz-y)+2z(xy-\beta z)\\
 \end{aligned}
 $$
 
-porque los términos $\mp2xyz$ se cancelan. La forma cuadrática $x^2-(1+\rho)xy+y^2$ es definida positiva si y solo si $(1+\rho)^2<4$, es decir, si $\rho<1$. Entonces $V'<0$ salvo en el origen y el [teorema de Lyapunov](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html), con $V$ propia, da estabilidad asintótica global. $\blacksquare$
+porque los términos $\mp2xyz$ se cancelan. La forma cuadrática $x^2-(1+\rho)xy+y^2$ es definida positiva si y solo si $(1+\rho)^2<4$, es decir, si $\rho<1$. Entonces $V'<0$ salvo en el origen y el [teorema de Lyapunov](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html), con $V$ propia, da estabilidad asintótica global.
 
 ∎
 
@@ -129,7 +129,7 @@ W'&\le-2\sigma x^2-2y^2-\beta w^2+\beta(\sigma+\rho)^2\\
 \end{aligned}
 $$
 
-Si $W=c>c_0$, $W'\le-\mu c+\mu c_0<0$: sobre el borde el campo apunta hacia adentro y $B_c$ es invariante hacia adelante. Fuera de ella, la desigualdad lineal $W'\le-\mu W+Q$ da $W(t)\le e^{-\mu t}W(0)+\tfrac Q\mu(1-e^{-\mu t})$, que tiende a $Q/\mu=c_0$ cuando $t\to\infty$: toda órbita acaba dentro de $B_c$. $\blacksquare$
+Si $W=c>c_0$, $W'\le-\mu c+\mu c_0<0$: sobre el borde el campo apunta hacia adentro y $B_c$ es invariante hacia adelante. Fuera de ella, la desigualdad lineal $W'\le-\mu W+Q$ da $W(t)\le e^{-\mu t}W(0)+\tfrac Q\mu(1-e^{-\mu t})$, que tiende a $Q/\mu=c_0$ cuando $t\to\infty$: toda órbita acaba dentro de $B_c$.
 
 ∎
 
@@ -139,7 +139,7 @@ Con $\rho=28$, $c_0=1925{,}3$ y sobre el atractor el máximo de $W$ es de unos $
 
 **Proposición 11.7** (volumen cero). El conjunto $A=\bigcap_{t\ge0}\varphi_t(B_c)$ es compacto, invariante, atrae a toda órbita y tiene volumen cero.
 
-**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-volcero).** $B_c$ es compacta e invariante hacia adelante, así que los $\varphi_t(B_c)$ son compactos y decrecientes, y su intersección $A$ es compacta, no vacía e invariante. Como $\varphi_{t+s}(B_c)=\varphi_t(\varphi_s(B_c))\subset\varphi_t(B_c)$, estos compactos son anidados y convergen a su intersección: si $\mathbf x\in B_c$, $\operatorname{dist}(\varphi_t(\mathbf x),A)\to0$. Toda órbita entra en $B_c$, así que se acerca a $A$. El volumen de $\varphi_t(B_c)$ es $e^{-(\sigma+1+\beta)t}\operatorname{vol}(B_c)\to0$, y $A\subset\varphi_t(B_c)$ para todo $t$. $\blacksquare$
+**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-volcero).** $B_c$ es compacta e invariante hacia adelante, así que los $\varphi_t(B_c)$ son compactos y decrecientes, y su intersección $A$ es compacta, no vacía e invariante. Como $\varphi_{t+s}(B_c)=\varphi_t(\varphi_s(B_c))\subset\varphi_t(B_c)$, estos compactos son anidados y convergen a su intersección: si $\mathbf x\in B_c$, $\operatorname{dist}(\varphi_t(\mathbf x),A)\to0$. Toda órbita entra en $B_c$, así que se acerca a $A$. El volumen de $\varphi_t(B_c)$ es $e^{-(\sigma+1+\beta)t}\operatorname{vol}(B_c)\to0$, y $A\subset\varphi_t(B_c)$ para todo $t$.
 
 ∎
 
@@ -158,7 +158,7 @@ $$
 
 **Lema 11.8** (Routh y Hurwitz para el cúbico). Sea $p(\lambda)=\lambda^3+a_2\lambda^2+a_1\lambda+a_0$ con $a_2,a_1,a_0>0$. Todas sus raíces tienen parte real negativa si y solo si $a_2a_1>a_0$. Si $a_2a_1<a_0$ hay raíces con parte real positiva. Si $a_2a_1=a_0$, las raíces son $-a_2$ y $\pm i\sqrt{a_1}$.
 
-**Demostración · [Lema 11.8](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-rh).** Una raíz $\lambda=i\omega$ cumple $-i\omega^3-a_2\omega^2+ia_1\omega+a_0=0$: la parte imaginaria da $\omega^2=a_1$ (o $\omega=0$, imposible porque $a_0>0$), y la real, $a_0=a_2a_1$. Entonces $p=(\lambda+a_2)(\lambda^2+a_1)$ en ese caso. Dentro del conjunto conexo $\{a_i>0,\ a_2a_1>a_0\}$ ninguna raíz toca el eje imaginario; como las raíces dependen continuamente de los coeficientes, cuántas hay con $\operatorname{Re}<0$ es constante. En el punto $a_2=a_1=3$, $a_0=1$, $p=(\lambda+1)^3$ y son tres. Para $\{a_i>0,\ a_2a_1<a_0\}$, igualmente conexo, el mismo argumento da un número constante de raíces con $\operatorname{Re}<0$, y en $\lambda^3+\lambda^2+\lambda+2$ hay una raíz real $\approx-1{,}35$ y dos con parte real $\approx0{,}17$: no son tres. $\blacksquare$
+**Demostración · [Lema 11.8](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-rh).** Una raíz $\lambda=i\omega$ cumple $-i\omega^3-a_2\omega^2+ia_1\omega+a_0=0$: la parte imaginaria da $\omega^2=a_1$ (o $\omega=0$, imposible porque $a_0>0$), y la real, $a_0=a_2a_1$. Entonces $p=(\lambda+a_2)(\lambda^2+a_1)$ en ese caso. Dentro del conjunto conexo $\{a_i>0,\ a_2a_1>a_0\}$ ninguna raíz toca el eje imaginario; como las raíces dependen continuamente de los coeficientes, cuántas hay con $\operatorname{Re}<0$ es constante. En el punto $a_2=a_1=3$, $a_0=1$, $p=(\lambda+1)^3$ y son tres. Para $\{a_i>0,\ a_2a_1<a_0\}$, igualmente conexo, el mismo argumento da un número constante de raíces con $\operatorname{Re}<0$, y en $\lambda^3+\lambda^2+\lambda+2$ hay una raíz real $\approx-1{,}35$ y dos con parte real $\approx0{,}17$: no son tres.
 
 ∎
 
@@ -385,7 +385,7 @@ $$
 e_y'=-e_y-x\,e_z,\qquad e_z'=x\,e_y-\beta\,e_z .
 $$
 
-Sea $V=e_y^2+e_z^2$. Entonces $V'=2e_ye_y'+2e_ze_z'=-2e_y^2-2xe_ye_z+2xe_ye_z-2\beta e_z^2=-2e_y^2-2\beta e_z^2\le-2\gamma\,V$. Por tanto $V(t)\le e^{-2\gamma t}V(0)$ y se saca raíz. $\blacksquare$
+Sea $V=e_y^2+e_z^2$. Entonces $V'=2e_ye_y'+2e_ze_z'=-2e_y^2-2xe_ye_z+2xe_ye_z-2\beta e_z^2=-2e_y^2-2\beta e_z^2\le-2\gamma\,V$. Por tanto $V(t)\le e^{-2\gamma t}V(0)$ y se saca raíz.
 
 ∎
 

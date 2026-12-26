@@ -35,7 +35,7 @@ $$
 \sum_{k\ge1}\frac{2^{k-1}}{3^{k}}=\frac13\sum_{k\ge0}\Big(\frac23\Big)^{k}=\frac13\cdot3=1 .
 $$
 
-La suma parcial hasta $n$ vale $1-(2/3)^n$, así que $C_n$ tiene longitud $1-\sum_{k\le n}2^{k-1}/3^k=(2/3)^n$, y como $C\subset C_n$, la longitud de $C$ es menor o igual que $(2/3)^n$ para todo $n$: es $0$. $\blacksquare$
+La suma parcial hasta $n$ vale $1-(2/3)^n$, así que $C_n$ tiene longitud $1-\sum_{k\le n}2^{k-1}/3^k=(2/3)^n$, y como $C\subset C_n$, la longitud de $C$ es menor o igual que $(2/3)^n$ para todo $n$: es $0$.
 
 ∎
 
@@ -43,7 +43,7 @@ La suma parcial hasta $n$ vale $1-(2/3)^n$, así que $C_n$ tiene longitud $1-\su
 
 **Demostración · [Proposición 12.3](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-ternario).** Por inducción, el intervalo de $C_n$ de cifras $a_1\dots a_n$ es $[\alpha,\alpha+3^{-n}]$ con $\alpha=\sum_{k\le n}a_k3^{-k}$: sus tercios izquierdo y derecho son $[\alpha,\alpha+3^{-(n+1)}]$ (cifra $0$) y $[\alpha+2\cdot3^{-(n+1)},\alpha+3^{-n}]$ (cifra $2$), y el central, que se quita, es el de cifra $1$. Un punto está en $C$ si está en un intervalo de cada nivel; los intervalos encajados fijan una sucesión de cifras $a_k\in\{0,2\}$ y el punto es la suma de la serie. La imagen de cada $s$ está en $C$ por lo mismo.
 
-*Inyectiva.* Si $s\ne t$ y el primer índice distinto es $n$, con $s_n=0$ y $t_n=1$, entonces $x_t-x_s\ge 2\cdot3^{-(n+1)}-\sum_{k>n}2\cdot3^{-(k+1)}=3^{-(n+1)}>0$. *No numerable.* Dada una lista $s^{(1)},s^{(2)},\dots$ de elementos de $\Sigma_2$, la sucesión $t_{j-1}=1-s^{(j)}_{j-1}$ difiere de la $j$-ésima en el lugar $j-1$, así que no está en la lista (argumento diagonal de Cantor). Como $s\mapsto x_s$ es biyección, $C$ tampoco es numerable. $\blacksquare$
+*Inyectiva.* Si $s\ne t$ y el primer índice distinto es $n$, con $s_n=0$ y $t_n=1$, entonces $x_t-x_s\ge 2\cdot3^{-(n+1)}-\sum_{k>n}2\cdot3^{-(k+1)}=3^{-(n+1)}>0$. *No numerable.* Dada una lista $s^{(1)},s^{(2)},\dots$ de elementos de $\Sigma_2$, la sucesión $t_{j-1}=1-s^{(j)}_{j-1}$ difiere de la $j$-ésima en el lugar $j-1$, así que no está en la lista (argumento diagonal de Cantor). Como $s\mapsto x_s$ es biyección, $C$ tampoco es numerable.
 
 ∎
 
@@ -87,7 +87,7 @@ $$
 \frac{n\ln2}{(n+1)\ln3}\le\frac{\ln N(\varepsilon)}{\ln(1/\varepsilon)}\le\frac{(n+1)\ln2}{n\ln3},
 $$
 
-y las dos cotas tienden a $\ln2/\ln3$ cuando $\varepsilon\to0$ (es decir, $n\to\infty$). $\blacksquare$
+y las dos cotas tienden a $\ln2/\ln3$ cuando $\varepsilon\to0$ (es decir, $n\to\infty$).
 
 ∎
 
@@ -113,7 +113,7 @@ $$
 C(\varepsilon)\ge\sum_ip_i^2\ge\frac{(\sum_ip_i)^2}{M(\varepsilon)}=\frac1{M(\varepsilon)},
 $$
 
-por la desigualdad de Cauchy-Schwarz. Tomando logaritmos, $\ln C\ge-\ln M$, y al dividir por $\ln\varepsilon<0$ se invierte la desigualdad: $\ln C/\ln\varepsilon\le\ln M/\ln(1/\varepsilon)$. Pasando al límite, $D_2\le D_0$. $\blacksquare$
+por la desigualdad de Cauchy-Schwarz. Tomando logaritmos, $\ln C\ge-\ln M$, y al dividir por $\ln\varepsilon<0$ se invierte la desigualdad: $\ln C/\ln\varepsilon\le\ln M/\ln(1/\varepsilon)$. Pasando al límite, $D_2\le D_0$.
 
 ∎
 
@@ -163,7 +163,7 @@ $$
 
 los exponentes de Lyapunov son $\lambda_1=\ln2>0$ y $\lambda_2=\ln a<0$, y vale $D_0=1+\lambda_1/\lvert\lambda_2\rvert$.
 
-**Demostración · [Teorema 12.10](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-baker-dim).** La imagen del cuadrado es $[0,1]\times\big([0,a]\cup[\tfrac12,\tfrac12+a]\big)$, porque cada mitad en $x$ se estira a $[0,1]$ y la altura pasa a $a$. Si $B^n(S)=[0,1]\times K_n$, entonces $B^{n+1}(S)=B(B^n(S))=[0,1]\times(aK_n\cup(aK_n+\tfrac12))$, que es de la misma forma con $2^{n+1}$ intervalos de longitud $a^{n+1}$; son disjuntos porque $K_n\subset[0,1]$ da $aK_n\subset[0,a]$ y $aK_n+\tfrac12\subset[\tfrac12,\tfrac12+a]$, y $a<\tfrac12$. La intersección $\Lambda=\bigcap B^n(S)$ es $[0,1]\times K$ con $K=aK\cup(aK+\tfrac12)$: dos copias de razón $a$ separadas, y por la regla de autosemejanza $D_0(K)=\ln2/\ln(1/a)$. Para el producto con un intervalo, $N_\Lambda(\varepsilon)\approx\varepsilon^{-1}N_K(\varepsilon)$ (hay $1/\varepsilon$ cajas a lo largo de $x$ por cada caja de $K$), de donde [(12.5)](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#eq:sd12-baker-d). El jacobiano es diagonal y constante, $\operatorname{diag}(2,a)$, y los exponentes son los logaritmos de sus entradas. $\blacksquare$
+**Demostración · [Teorema 12.10](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-baker-dim).** La imagen del cuadrado es $[0,1]\times\big([0,a]\cup[\tfrac12,\tfrac12+a]\big)$, porque cada mitad en $x$ se estira a $[0,1]$ y la altura pasa a $a$. Si $B^n(S)=[0,1]\times K_n$, entonces $B^{n+1}(S)=B(B^n(S))=[0,1]\times(aK_n\cup(aK_n+\tfrac12))$, que es de la misma forma con $2^{n+1}$ intervalos de longitud $a^{n+1}$; son disjuntos porque $K_n\subset[0,1]$ da $aK_n\subset[0,a]$ y $aK_n+\tfrac12\subset[\tfrac12,\tfrac12+a]$, y $a<\tfrac12$. La intersección $\Lambda=\bigcap B^n(S)$ es $[0,1]\times K$ con $K=aK\cup(aK+\tfrac12)$: dos copias de razón $a$ separadas, y por la regla de autosemejanza $D_0(K)=\ln2/\ln(1/a)$. Para el producto con un intervalo, $N_\Lambda(\varepsilon)\approx\varepsilon^{-1}N_K(\varepsilon)$ (hay $1/\varepsilon$ cajas a lo largo de $x$ por cada caja de $K$), de donde [(12.5)](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#eq:sd12-baker-d). El jacobiano es diagonal y constante, $\operatorname{diag}(2,a)$, y los exponentes son los logaritmos de sus entradas.
 
 ∎
 
@@ -197,7 +197,7 @@ Se descompone en tres gestos, uno por cada ingrediente del panadero. Sean $\Phi(
 
 **Proposición 12.14** (Hénon es invertible y contrae el área). Si $b\ne0$, $H$ es un difeomorfismo (*diffeomorphism*: biyección suave con inversa suave) de $\mathbb R^2$, con inversa $H^{-1}(x',y')=\big(y'/b,\;x'-1+a\,y'^2/b^2\big)$, y $\det DH=-b$ en todo punto. Si $0<b<1$, $H$ multiplica las áreas por $b$ en cada paso. Los exponentes cumplen $\lambda_1+\lambda_2=\ln b$.
 
-**Demostración · [Proposición 12.14](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-henon-inv).** De $y'=bx$ sale $x=y'/b$, y de $x'=1-ax^2+y$ sale $y=x'-1+ax^2$: así queda definida $H^{-1}$, suave si $b\ne0$. El jacobiano es $\begin{pmatrix}-2ax&1\\b&0\end{pmatrix}$, de determinante $-b$ para todo $(x,y)$. El área de la imagen de una región es la integral de $\lvert\det DH\rvert=b$ sobre ella (cambio de variables), es decir, $b$ veces la anterior. Si $\mathbf u_n$ es un vector tangente, el área de un paralelogramo de lados $\mathbf u,\mathbf v$ crece por $\lvert\det DH\rvert$ en cada paso, y su tasa de crecimiento media es $\lambda_1+\lambda_2$; luego $\lambda_1+\lambda_2=\ln\lvert\det DH\rvert=\ln b$. $\blacksquare$
+**Demostración · [Proposición 12.14](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-henon-inv).** De $y'=bx$ sale $x=y'/b$, y de $x'=1-ax^2+y$ sale $y=x'-1+ax^2$: así queda definida $H^{-1}$, suave si $b\ne0$. El jacobiano es $\begin{pmatrix}-2ax&1\\b&0\end{pmatrix}$, de determinante $-b$ para todo $(x,y)$. El área de la imagen de una región es la integral de $\lvert\det DH\rvert=b$ sobre ella (cambio de variables), es decir, $b$ veces la anterior. Si $\mathbf u_n$ es un vector tangente, el área de un paralelogramo de lados $\mathbf u,\mathbf v$ crece por $\lvert\det DH\rvert$ en cada paso, y su tasa de crecimiento media es $\lambda_1+\lambda_2$; luego $\lambda_1+\lambda_2=\ln\lvert\det DH\rvert=\ln b$.
 
 ∎
 
@@ -205,7 +205,7 @@ Con $b=0{,}3$, tras diez pasos el área queda multiplicada por $0{,}3^{10}=5{,}9
 
 **Proposición 12.15** (los puntos fijos de Hénon). Los puntos fijos cumplen $ax^2+(1-b)x-1=0$ e $y=bx$, y existen si $(1-b)^2+4a>0$. En ellos, los multiplicadores son $\lambda=-ax\pm\sqrt{a^2x^2+b}$.
 
-**Demostración · [Proposición 12.15](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-henon-fijos).** $x=1-ax^2+y$ con $y=bx$ da $ax^2+(1-b)x-1=0$. El polinomio característico de $\begin{pmatrix}-2ax&1\\b&0\end{pmatrix}$ es $\lambda^2+2ax\,\lambda-b=0$. $\blacksquare$
+**Demostración · [Proposición 12.15](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-henon-fijos).** $x=1-ax^2+y$ con $y=bx$ da $ax^2+(1-b)x-1=0$. El polinomio característico de $\begin{pmatrix}-2ax&1\\b&0\end{pmatrix}$ es $\lambda^2+2ax\,\lambda-b=0$.
 
 ∎
 
@@ -368,13 +368,13 @@ Quedan por definir los puntos que no escapan **nunca**, ni al futuro ni al pasad
 
 **Lema 12.16** (las franjas del itinerario). Para cada palabra $s_0\dots s_n$, el conjunto $VS(s_0\dots s_n)=\{p:f^k(p)\in V_{s_k},\ 0\le k\le n\}$ es una franja vertical $[\alpha,\alpha+3^{-(n+1)}]\times[0,1]$. Para $s_{-1}\dots s_{-n}$, el conjunto $HS=\{p:\ f^{-k}(p)\text{ existe y está en }V_{s_{-k}},\ 1\le k\le n\}$ es una franja horizontal $[0,1]\times[\beta,\beta+3^{-n}]$. La unión de las franjas verticales de nivel $n$ es $C_{n+1}\times[0,1]$, con $C_{n+1}$ el nivel $n+1$ del [Definición 12.1](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-cantor).
 
-**Demostración · [Lema 12.16](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-franjas).** Por inducción en $n$. Para $n=0$, $VS(s_0)=V_{s_0}$. Supón que $VS(s_1\dots s_n)=[\alpha,\alpha+w]\times[0,1]$ con $w=3^{-n}$. Entonces $VS(s_0\dots s_n)=V_{s_0}\cap f^{-1}\big(VS(s_1\dots s_n)\big)$, y como $f$ lleva $V_{s_0}$ linealmente sobre $H_{s_0}$, que cruza todo el ancho de $S$, la preimagen de la franja vertical es una franja vertical de ancho $w/3$ que sigue cubriendo toda la altura (el giro de $180°$ solo la refleja). Las horizontales son análogas con $f^{-1}$, con los papeles de $x$ e $y$ cambiados. Sea $U_n$ la unión de los anchos de las franjas de nivel $n$. Las ramas inversas de $f$ son $x\mapsto x/3$ y $x\mapsto1-x/3$, así que $U_n=\tfrac13U_{n-1}\cup\big(1-\tfrac13U_{n-1}\big)$, con $U_0=C_1$. Como $C_n$ es simétrico ($1-C_n=C_n$), $1-\tfrac13C_n=\tfrac23+\tfrac13C_n$ y por tanto $U_n=\tfrac13C_n\cup(\tfrac23+\tfrac13C_n)=C_{n+1}$. $\blacksquare$
+**Demostración · [Lema 12.16](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-franjas).** Por inducción en $n$. Para $n=0$, $VS(s_0)=V_{s_0}$. Supón que $VS(s_1\dots s_n)=[\alpha,\alpha+w]\times[0,1]$ con $w=3^{-n}$. Entonces $VS(s_0\dots s_n)=V_{s_0}\cap f^{-1}\big(VS(s_1\dots s_n)\big)$, y como $f$ lleva $V_{s_0}$ linealmente sobre $H_{s_0}$, que cruza todo el ancho de $S$, la preimagen de la franja vertical es una franja vertical de ancho $w/3$ que sigue cubriendo toda la altura (el giro de $180°$ solo la refleja). Las horizontales son análogas con $f^{-1}$, con los papeles de $x$ e $y$ cambiados. Sea $U_n$ la unión de los anchos de las franjas de nivel $n$. Las ramas inversas de $f$ son $x\mapsto x/3$ y $x\mapsto1-x/3$, así que $U_n=\tfrac13U_{n-1}\cup\big(1-\tfrac13U_{n-1}\big)$, con $U_0=C_1$. Como $C_n$ es simétrico ($1-C_n=C_n$), $1-\tfrac13C_n=\tfrac23+\tfrac13C_n$ y por tanto $U_n=\tfrac13C_n\cup(\tfrac23+\tfrac13C_n)=C_{n+1}$.
 
 ∎
 
 **Teorema 12.17** (la herradura lineal es el desplazamiento de dos símbolos). La aplicación $\varphi:\Lambda\to\Sigma_2^{\mathbb Z}$ que a cada punto le da su itinerario es un homeomorfismo (*homeomorphism*) y $\varphi\circ f=\sigma\circ\varphi$ sobre $\Lambda$. Además $\Lambda=C\times C$.
 
-**Demostración · [Teorema 12.17](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-conjugacion).** *Conmuta:* $f^k(f(p))=f^{k+1}(p)$ da $s_k(f(p))=s_{k+1}(p)$. *Inyectiva:* si $p,q$ tienen el mismo itinerario, para cada $n$ están en el rectángulo $VS(s_0\dots s_n)\cap HS(s_{-1}\dots s_{-n})$, de lados $3^{-(n+1)}$ y $3^{-n}$; como los lados tienden a cero, $p=q$. *Sobreyectiva:* dada $s$, los rectángulos $R_n=VS(s_0\dots s_n)\cap HS(s_{-1}\dots s_{-n})$ son no vacíos (una franja vertical y una horizontal de $S$ siempre se cortan), compactos y encajados, y su intersección es un punto $p$ que cumple $f^k(p)\in V_{s_k}$ para todo $k$: $\varphi(p)=s$. *Continua y con inversa continua:* $V_0$ y $V_1$ están a distancia $\tfrac13$. Si $p,q\in\Lambda$ cumplen $\lvert x_p-x_q\rvert<3^{-(n+1)}$ y $\lvert y_p-y_q\rvert<3^{-(n+1)}$, ambos están en la misma $V_i$; $f$ multiplica la diferencia en $x$ por $3$ y la en $y$ la divide por $3$, así que la hipótesis persiste hasta el paso $n$ hacia delante y, con $f^{-1}$, hacia atrás: los itinerarios coinciden en $\lvert k\rvert\le n$, y $d(\varphi p,\varphi q)\le2^{-n+1}$. A la inversa, si $s,t$ coinciden en $\lvert k\rvert\le n$, los puntos están en el mismo rectángulo de lados $3^{-n}$ y $3^{-(n+1)}$. Para $\Lambda=C\times C$: por el lema, los puntos con $f^k(p)\in V_0\cup V_1$ para $0\le k\le n$ son $C_{n+1}\times[0,1]$, y los que lo cumplen hacia atrás son $[0,1]\times C_n$; la intersección sobre todos los $n$ es $C\times C$. $\blacksquare$
+**Demostración · [Teorema 12.17](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-conjugacion).** *Conmuta:* $f^k(f(p))=f^{k+1}(p)$ da $s_k(f(p))=s_{k+1}(p)$. *Inyectiva:* si $p,q$ tienen el mismo itinerario, para cada $n$ están en el rectángulo $VS(s_0\dots s_n)\cap HS(s_{-1}\dots s_{-n})$, de lados $3^{-(n+1)}$ y $3^{-n}$; como los lados tienden a cero, $p=q$. *Sobreyectiva:* dada $s$, los rectángulos $R_n=VS(s_0\dots s_n)\cap HS(s_{-1}\dots s_{-n})$ son no vacíos (una franja vertical y una horizontal de $S$ siempre se cortan), compactos y encajados, y su intersección es un punto $p$ que cumple $f^k(p)\in V_{s_k}$ para todo $k$: $\varphi(p)=s$. *Continua y con inversa continua:* $V_0$ y $V_1$ están a distancia $\tfrac13$. Si $p,q\in\Lambda$ cumplen $\lvert x_p-x_q\rvert<3^{-(n+1)}$ y $\lvert y_p-y_q\rvert<3^{-(n+1)}$, ambos están en la misma $V_i$; $f$ multiplica la diferencia en $x$ por $3$ y la en $y$ la divide por $3$, así que la hipótesis persiste hasta el paso $n$ hacia delante y, con $f^{-1}$, hacia atrás: los itinerarios coinciden en $\lvert k\rvert\le n$, y $d(\varphi p,\varphi q)\le2^{-n+1}$. A la inversa, si $s,t$ coinciden en $\lvert k\rvert\le n$, los puntos están en el mismo rectángulo de lados $3^{-n}$ y $3^{-(n+1)}$. Para $\Lambda=C\times C$: por el lema, los puntos con $f^k(p)\in V_0\cup V_1$ para $0\le k\le n$ son $C_{n+1}\times[0,1]$, y los que lo cumplen hacia atrás son $[0,1]\times C_n$; la intersección sobre todos los $n$ es $C\times C$.
 
 ∎
 

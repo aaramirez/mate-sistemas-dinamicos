@@ -35,7 +35,7 @@ La estabilidad de un punto fijo la decide la **pendiente** de $f$ ahí. Cerca de
 
 **Demostración · [Teorema 9.2](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-estab).** (a) Por continuidad de $f'$ se puede tomar $k$ con $\lvert f'(x^*)\rvert<k<1$ y $\delta$ con $\lvert f'\rvert\le k$ en $J=(x^*-\delta,x^*+\delta)$. Si $x\in J$, el teorema del valor medio da $f(x)-x^*=f(x)-f(x^*)=f'(\xi)(x-x^*)$ con $\xi\in J$, de modo que $\lvert f(x)-x^*\rvert\le k\lvert x-x^*\rvert$. Así $f(x)\in J$ y, por inducción, $\lvert x_n-x^*\rvert\le k^n\lvert x_0-x^*\rvert$.
 
-(b) Ahora $\lvert f'\rvert\ge k>1$ en $J$ y, igual que antes, $\lvert f(x)-x^*\rvert\ge k\lvert x-x^*\rvert$ para $x\in J$. Si la órbita se quedara en $J$ para siempre, $\lvert x_n-x^*\rvert\ge k^n\lvert x_0-x^*\rvert\to\infty$, lo que contradice que esté en $J$. $\blacksquare$
+(b) Ahora $\lvert f'\rvert\ge k>1$ en $J$ y, igual que antes, $\lvert f(x)-x^*\rvert\ge k\lvert x-x^*\rvert$ para $x\in J$. Si la órbita se quedara en $J$ para siempre, $\lvert x_n-x^*\rvert\ge k^n\lvert x_0-x^*\rvert\to\infty$, lo que contradice que esté en $J$.
 
 ∎
 
@@ -43,7 +43,7 @@ El número $f'(x^*)$ se llama **multiplicador** (*multiplier*) del punto fijo. S
 
 **Proposición 9.3** (un mapa creciente no oscila). Si $f$ es creciente en $I$ y $f(I)\subset I$, toda órbita en $I$ es monótona y no hay ciclos de período mayor que 1.
 
-**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-monotona).** Si $x_1\ge x_0$, aplicar $f$ conserva el orden: $x_2=f(x_1)\ge f(x_0)=x_1$, y por inducción $x_{n+1}\ge x_n$ para todo $n$. Si $x_1\le x_0$, la sucesión es no creciente. Un ciclo volvería a $x_0$ tras una sucesión monótona, que solo puede ser constante. $\blacksquare$
+**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-monotona).** Si $x_1\ge x_0$, aplicar $f$ conserva el orden: $x_2=f(x_1)\ge f(x_0)=x_1$, y por inducción $x_{n+1}\ge x_n$ para todo $n$. Si $x_1\le x_0$, la sucesión es no creciente. Un ciclo volvería a $x_0$ tras una sucesión monótona, que solo puede ser constante.
 
 ∎
 
@@ -77,7 +77,7 @@ El mapa logístico viene de pedirle a la población dos cosas. Mientras es peque
 
 **Proposición 9.4** (por qué $0\le r\le4$). Si $0\le r\le4$, $f$ envía $[0,1]$ en $[0,1]$. Si $r>4$, hay puntos de $[0,1]$ cuya órbita sale del intervalo y tiende a $-\infty$.
 
-**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-invariancia).** En $[0,1]$, $f\ge0$ y su máximo es $f(\tfrac12)=\tfrac r4\le1$. Si $r>4$, $f(\tfrac12)>1$; para $y>1$, $f(y)=ry(1-y)<0$. Y para $y<0$, $\lvert f(y)\rvert=r\lvert y\rvert(1+\lvert y\rvert)>\lvert y\rvert$ porque $r>1$: la órbita se aleja de cero cada vez más rápido. $\blacksquare$
+**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-invariancia).** En $[0,1]$, $f\ge0$ y su máximo es $f(\tfrac12)=\tfrac r4\le1$. Si $r>4$, $f(\tfrac12)>1$; para $y>1$, $f(y)=ry(1-y)<0$. Y para $y<0$, $\lvert f(y)\rvert=r\lvert y\rvert(1+\lvert y\rvert)>\lvert y\rvert$ porque $r>1$: la órbita se aleja de cero cada vez más rápido.
 
 ∎
 
@@ -87,7 +87,7 @@ Desde ahora, $0<r\le4$ y $x\in[0,1]$. Los puntos fijos salen de $rx(1-x)=x$: son
 
 **Teorema 9.5** (los puntos fijos del logístico). (a) Si $0<r\le1$, todo $x_0\in[0,1]$ tiene órbita que tiende a $0$. (b) Si $1<r<3$, el punto $0$ es inestable y $x^*=1-\tfrac1r$ es estable: $\lvert f'(x^*)\rvert=\lvert2-r\rvert<1$. (c) En $r=1$ los dos puntos fijos se cruzan e intercambian estabilidad (**bifurcación transcrítica**, *transcritical bifurcation*, [cap. 3](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html)). (d) En $r=3$, $f'(x^*)=-1$ y para $r>3$ es inestable, con $f'(x^*)<-1$.
 
-**Demostración · [Teorema 9.5](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-logistico).** (a) Como $1-x\le1$, $x_{n+1}\le r\,x_n$, y $x_n\le r^nx_0$, que tiende a $0$ si $r<1$. Si $r=1$, $x_{n+1}=x_n(1-x_n)\le x_n$: la sucesión es decreciente y acotada, converge, y su límite es un punto fijo (cap. 1) en $[0,x_0]$, es decir, $0$. (b), (c) y (d) son el [Teorema 9.2](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-estab) con $f'(0)=r$ y $f'(x^*)=2-r$: para $r<1$ el origen atrae, para $r>1$ repele, y $x^*$ atrae cuando $-1<2-r<1$, es decir, $1<r<3$. $\blacksquare$
+**Demostración · [Teorema 9.5](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-logistico).** (a) Como $1-x\le1$, $x_{n+1}\le r\,x_n$, y $x_n\le r^nx_0$, que tiende a $0$ si $r<1$. Si $r=1$, $x_{n+1}=x_n(1-x_n)\le x_n$: la sucesión es decreciente y acotada, converge, y su límite es un punto fijo (cap. 1) en $[0,x_0]$, es decir, $0$. (b), (c) y (d) son el [Teorema 9.2](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-estab) con $f'(0)=r$ y $f'(x^*)=2-r$: para $r<1$ el origen atrae, para $r>1$ repele, y $x^*$ atrae cuando $-1<2-r<1$, es decir, $1<r<3$.
 
 ∎
 
@@ -130,7 +130,7 @@ $$
 \end{aligned}
 $$
 
-Como el producto recorre todo el ciclo, cambiar el punto de partida solo reordena los factores. Cada $x_i$ es punto fijo de $g=f^p$ con $g'(x_i)=\lambda$, y el [Teorema 9.2](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-estab) da estabilidad si $\lvert\lambda\rvert<1$ e inestabilidad si $\lvert\lambda\rvert>1$ para $g$. Para los demás puntos del ciclo, $f^j$ es continua y $f^j(x_i)=x_{i+j}$ (índices módulo $p$): si $g^n(x_0)\to x_1$, entonces $f^j\bigl(g^n(x_0)\bigr)\to x_{1+j}$, de modo que la órbita entera se acerca al ciclo. $\blacksquare$
+Como el producto recorre todo el ciclo, cambiar el punto de partida solo reordena los factores. Cada $x_i$ es punto fijo de $g=f^p$ con $g'(x_i)=\lambda$, y el [Teorema 9.2](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-estab) da estabilidad si $\lvert\lambda\rvert<1$ e inestabilidad si $\lvert\lambda\rvert>1$ para $g$. Para los demás puntos del ciclo, $f^j$ es continua y $f^j(x_i)=x_{i+j}$ (índices módulo $p$): si $g^n(x_0)\to x_1$, entonces $f^j\bigl(g^n(x_0)\bigr)\to x_{1+j}$, de modo que la órbita entera se acerca al ciclo.
 
 ∎
 
@@ -171,7 +171,7 @@ $$
 \end{aligned}
 $$
 
-Ahora, $\lvert\lambda\rvert<1$ equivale a $\lambda<1$ y $\lambda>-1$. La primera: $4+2r-r^2<1\iff r^2-2r-3>0\iff r>3$. La segunda: $4+2r-r^2>-1\iff r^2-2r-5<0\iff r<1+\sqrt6$. $\blacksquare$
+Ahora, $\lvert\lambda\rvert<1$ equivale a $\lambda<1$ y $\lambda>-1$. La primera: $4+2r-r^2<1\iff r^2-2r-3>0\iff r>3$. La segunda: $4+2r-r^2>-1\iff r^2-2r-5<0\iff r<1+\sqrt6$.
 
 ∎
 
@@ -224,7 +224,7 @@ $$
 
 Para $r>0$, $r^2-5r+7$ (discriminante $-3$) y $r^2+r+1$ no se anulan, y $r^2-2r-7=0$ solo en $r=1+\sqrt8$. Luego el número de raíces reales es constante en $(0,1+\sqrt8)$ y en $(1+\sqrt8,\infty)$. En $r=3$ hay $0$ y en $r=4$ hay $6$, todas en $[0,1]$. Ninguna es punto fijo (una raíz de $S_r$ en $x^*$ exigiría $(f^3)'(x^*)=(2-r)^3=1$, es decir, $r=1$). Si $f^3(x)=x$, también $f^3(f(x))=f(x)$: las seis raíces se reparten en órbitas de tres puntos, o sea, en dos ciclos.
 
-En $r=1$ no hay nada que decidir: $x^*=0$ y $S_1(0)=3\ne0$, así que $0$ no es raíz de $S_1$. En $r_c=1+\sqrt8$ las raíces complejas llegan al eje real de a pares: el exponente $3$ del discriminante lo sugiere, y se comprueba con `sympy` que $S_{r_c}=c\,Q(x)^2$, con $c=1593+1100\sqrt2$ y $Q$ una cúbica mónica de raíces simples (aprox. $0{,}1599$, $0{,}5144$ y $0{,}9563$): tres raíces dobles exactas. De modo que $h(x)=f^3(x)-x$ tiene una raíz doble $x_1$: $h'(x_1)=0$, es decir, $(f^3)'(x_1)=1$. Para $r$ un poco mayor, las dos raíces vecinas son simples y $h$ cambia de signo en ambas en sentido contrario, de modo que $(f^3)'-1$ tiene signos opuestos en ellas: una pendiente mayor que 1 (ciclo inestable) y otra menor que 1 y cercana a 1 (ciclo estable). Las dos raíces vecinas pertenecen a ciclos distintos, porque sus multiplicadores son distintos (uno mayor que 1 y otro menor), y un mismo ciclo tiene un solo multiplicador. $\blacksquare$
+En $r=1$ no hay nada que decidir: $x^*=0$ y $S_1(0)=3\ne0$, así que $0$ no es raíz de $S_1$. En $r_c=1+\sqrt8$ las raíces complejas llegan al eje real de a pares: el exponente $3$ del discriminante lo sugiere, y se comprueba con `sympy` que $S_{r_c}=c\,Q(x)^2$, con $c=1593+1100\sqrt2$ y $Q$ una cúbica mónica de raíces simples (aprox. $0{,}1599$, $0{,}5144$ y $0{,}9563$): tres raíces dobles exactas. De modo que $h(x)=f^3(x)-x$ tiene una raíz doble $x_1$: $h'(x_1)=0$, es decir, $(f^3)'(x_1)=1$. Para $r$ un poco mayor, las dos raíces vecinas son simples y $h$ cambia de signo en ambas en sentido contrario, de modo que $(f^3)'-1$ tiene signos opuestos en ellas: una pendiente mayor que 1 (ciclo inestable) y otra menor que 1 y cercana a 1 (ciclo estable). Las dos raíces vecinas pertenecen a ciclos distintos, porque sus multiplicadores son distintos (uno mayor que 1 y otro menor), y un mismo ciclo tiene un solo multiplicador.
 
 ∎
 

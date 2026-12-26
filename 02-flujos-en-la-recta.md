@@ -86,7 +86,7 @@ $$
 
 Luego $(w\,e^{2ct})'\le0$, es decir $w(t)\le w(0)e^{-2ct}$. Como $w$ no crece, si $x_0$ está en el intervalo la solución no sale de él, existe para todo $t\ge0$ y la cota vale siempre. Sacando raíz, $|x(t)-x^*|\le|x_0-x^*|e^{-ct}$: eso da estabilidad (con $\delta$ y $\varepsilon$) y convergencia.
 
-*2.* Sea $b=f'(x^*)/2>0$ y $\delta>0$ con $f'(y)\ge b$ si $|y-x^*|\le\delta$. El mismo argumento da $w'\ge2b\,w$ mientras $|x-x^*|\le\delta$, y entonces $w(t)\ge w(0)e^{2bt}$. Si $x_0\ne x^*$, por cerca que esté, $w$ crece sin límite dentro del intervalo, así que la solución termina saliendo de él. No hay ningún $\delta'$ que mantenga cerca las soluciones: es inestable. $\blacksquare$
+*2.* Sea $b=f'(x^*)/2>0$ y $\delta>0$ con $f'(y)\ge b$ si $|y-x^*|\le\delta$. El mismo argumento da $w'\ge2b\,w$ mientras $|x-x^*|\le\delta$, y entonces $w(t)\ge w(0)e^{2bt}$. Si $x_0\ne x^*$, por cerca que esté, $w$ crece sin límite dentro del intervalo, así que la solución termina saliendo de él. No hay ningún $\delta'$ que mantenga cerca las soluciones: es inestable.
 
 ∎
 
@@ -122,7 +122,7 @@ Lo que se vio es que la derivada nula no permite concluir nada: con el mismo val
 2. Si $f<0$ a la izquierda y $f>0$ a la derecha, es inestable y repele por ambos lados.
 3. Si $f$ tiene el mismo signo a ambos lados, es semiestable.
 
-**Demostración · [Proposición 2.4](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-signos).** Sea $[x^*-r,\,x^*+r]$ un intervalo donde $x^*$ es el único cero. *1.* Para $x_0\in(x^*-r,x^*)$ la solución crece mientras esté en el intervalo ($x'>0$), y no puede alcanzar $x^*$ porque por unicidad no cruza la solución constante. Así que se queda en $[x_0,x^*)$: está acotada, es creciente y tiene un límite $L\in(x_0,x^*]$. Un límite de una solución es un punto fijo ([cap. 1](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html)), y el único posible es $x^*$. Del otro lado es simétrico. Además $|x(t)-x^*|$ no aumenta, así que es estable. *2.* Cerca de $x^*$ la solución se aleja en monotonía: si $x_0>x^*$ crece, y no puede converger a ningún punto de $(x^*,x^*+r]$ porque allí no hay ceros, así que sale del intervalo; lo mismo a la izquierda. *3.* Con $f>0$ a ambos lados, desde la izquierda la solución sube hacia $x^*$ (como en 1) y desde la derecha se aleja (como en 2); con $f<0$, al revés. $\blacksquare$
+**Demostración · [Proposición 2.4](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-signos).** Sea $[x^*-r,\,x^*+r]$ un intervalo donde $x^*$ es el único cero. *1.* Para $x_0\in(x^*-r,x^*)$ la solución crece mientras esté en el intervalo ($x'>0$), y no puede alcanzar $x^*$ porque por unicidad no cruza la solución constante. Así que se queda en $[x_0,x^*)$: está acotada, es creciente y tiene un límite $L\in(x_0,x^*]$. Un límite de una solución es un punto fijo ([cap. 1](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html)), y el único posible es $x^*$. Del otro lado es simétrico. Además $|x(t)-x^*|$ no aumenta, así que es estable. *2.* Cerca de $x^*$ la solución se aleja en monotonía: si $x_0>x^*$ crece, y no puede converger a ningún punto de $(x^*,x^*+r]$ porque allí no hay ceros, así que sale del intervalo; lo mismo a la izquierda. *3.* Con $f>0$ a ambos lados, desde la izquierda la solución sube hacia $x^*$ (como en 1) y desde la derecha se aleja (como en 2); con $f<0$, al revés.
 
 ∎
 
@@ -158,7 +158,7 @@ $$
 
 Si la solución no es constante, $V(x(t))$ es estrictamente decreciente.
 
-**Demostración · [Teorema 2.6](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-baja).** Por la regla de la cadena ([Cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/04-gradiente-y-regla-de-la-cadena.html)), $\frac{d}{dt}V(x(t))=V'(x(t))\,x'(t)=V'\cdot(-V')=-(V')^2$. Si la solución no es constante, nunca pasa por un punto fijo (por unicidad no toca la solución constante), así que $V'(x(t))\ne0$ para todo $t$ y la derivada es estrictamente negativa. $\blacksquare$
+**Demostración · [Teorema 2.6](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-baja).** Por la regla de la cadena ([Cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/04-gradiente-y-regla-de-la-cadena.html)), $\frac{d}{dt}V(x(t))=V'(x(t))\,x'(t)=V'\cdot(-V')=-(V')^2$. Si la solución no es constante, nunca pasa por un punto fijo (por unicidad no toca la solución constante), así que $V'(x(t))\ne0$ para todo $t$ y la derivada es estrictamente negativa.
 
 ∎
 
@@ -182,7 +182,7 @@ El potencial vale para todo campo continuo, así que la ausencia de vaivén no d
 
 **Teorema 2.7** (las órbitas de la recta son monótonas). Sea $f\in C^1$ y $x(t)$ una solución de [(2.1)](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#eq:sd02-auto). Entonces $x$ es constante o estrictamente **monótona** (*monotone*: siempre creciente o siempre decreciente).
 
-**Demostración · [Teorema 2.7](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-monotona).** Supón que $x'(t_1)=0$ en algún instante $t_1$. Entonces $f(x(t_1))=0$: $x(t_1)$ es un punto fijo, y la función constante igual a $x(t_1)$ es solución. Por unicidad, $x(t)$ coincide con ella para todo $t$. Si en cambio $x'(t)$ no se anula nunca, como $x'(t)=f(x(t))$ es continua, por el teorema del valor intermedio no puede cambiar de signo: $x$ es siempre creciente o siempre decreciente. $\blacksquare$
+**Demostración · [Teorema 2.7](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-monotona).** Supón que $x'(t_1)=0$ en algún instante $t_1$. Entonces $f(x(t_1))=0$: $x(t_1)$ es un punto fijo, y la función constante igual a $x(t_1)$ es solución. Por unicidad, $x(t)$ coincide con ella para todo $t$. Si en cambio $x'(t)$ no se anula nunca, como $x'(t)=f(x(t))$ es continua, por el teorema del valor intermedio no puede cambiar de signo: $x$ es siempre creciente o siempre decreciente.
 
 ∎
 
@@ -195,7 +195,7 @@ El potencial vale para todo campo continuo, así que la ausencia de vaivén no d
 1. Si $b$ es el primer cero de $f$ a la derecha de $x_0$, la solución existe para todo $t\ge0$, se queda en $[x_0,b)$ y $x(t)\to b$.
 2. Si no hay ceros a la derecha, $x(t)\to\infty$, quizá en tiempo finito.
 
-**Demostración · [Teorema 2.9](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-destino).** *1.* La solución no puede tocar la solución constante $b$, así que $x(t)<b$; y crece por el [Teorema 2.7](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-monotona). Acotada, existe para todo $t\ge0$ y tiene un límite $L\in(x_0,b]$, que es punto fijo ([cap. 1](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html)). El único disponible es $b$. *2.* Si $x(t)$ fuera acotada, tendría un límite $L>x_0$ que sería un punto fijo a la derecha, y no hay. Así que crece sin cota; que el tiempo para llegar al infinito sea finito depende de si $\int dx/f(x)$ converge (ejercicio 7). $\blacksquare$
+**Demostración · [Teorema 2.9](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-destino).** *1.* La solución no puede tocar la solución constante $b$, así que $x(t)<b$; y crece por el [Teorema 2.7](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-monotona). Acotada, existe para todo $t\ge0$ y tiene un límite $L\in(x_0,b]$, que es punto fijo ([cap. 1](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html)). El único disponible es $b$. *2.* Si $x(t)$ fuera acotada, tendría un límite $L>x_0$ que sería un punto fijo a la derecha, y no hay. Así que crece sin cota; que el tiempo para llegar al infinito sea finito depende de si $\int dx/f(x)$ converge (ejercicio 7).
 
 ∎
 
@@ -255,7 +255,7 @@ Aquí $x$ se mide en fracción de la capacidad de carga, y $h$ no depende de cu�
 
 **Proposición 2.14** (la cuota crítica). Para $0<h<\tfrac14$ hay dos puntos fijos $x_\pm=\tfrac12\pm\tfrac12\sqrt{1-4h}$, con $x_-$ inestable y $x_+$ estable. Para $h=\tfrac14$ hay uno, $x^*=\tfrac12$, semiestable. Para $h>\tfrac14$ no hay ninguno, y toda población se extingue en tiempo finito.
 
-**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-pesca-prop).** $x^2-x+h=0$ da $x=\tfrac12\pm\tfrac12\sqrt{1-4h}$, con dos raíces reales si $h<\tfrac14$, una si $h=\tfrac14$ y ninguna si $h>\tfrac14$. Como $f'(x)=1-2x$, $f'(x_\pm)=\mp\sqrt{1-4h}$: $x_+$ es estable y $x_-$ inestable por el [Teorema 2.3](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-derivada). En $h=\tfrac14$, $f(x)=-(x-\tfrac12)^2\le0$: mismo signo a ambos lados, semiestable por [Proposición 2.4](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-signos). Si $h>\tfrac14$, $x(1-x)\le\tfrac14$ da $x'\le-(h-\tfrac14)<0$, así que $x(t)\le x_0-(h-\tfrac14)t$ y la población llega a cero en un tiempo de a lo sumo $x_0/(h-\tfrac14)$. $\blacksquare$
+**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-pesca-prop).** $x^2-x+h=0$ da $x=\tfrac12\pm\tfrac12\sqrt{1-4h}$, con dos raíces reales si $h<\tfrac14$, una si $h=\tfrac14$ y ninguna si $h>\tfrac14$. Como $f'(x)=1-2x$, $f'(x_\pm)=\mp\sqrt{1-4h}$: $x_+$ es estable y $x_-$ inestable por el [Teorema 2.3](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-derivada). En $h=\tfrac14$, $f(x)=-(x-\tfrac12)^2\le0$: mismo signo a ambos lados, semiestable por [Proposición 2.4](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-signos). Si $h>\tfrac14$, $x(1-x)\le\tfrac14$ da $x'\le-(h-\tfrac14)<0$, así que $x(t)\le x_0-(h-\tfrac14)t$ y la población llega a cero en un tiempo de a lo sumo $x_0/(h-\tfrac14)$.
 
 ∎
 

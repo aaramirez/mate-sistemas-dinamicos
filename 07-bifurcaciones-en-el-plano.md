@@ -29,7 +29,7 @@ Sea $\mathbf x'=\mathbf f(\mathbf x,\mu)$ con $\mathbf x\in\mathbb R^2$, $\mu\in
 
 **Proposición 7.1** (sin valor propio en el eje imaginario no hay bifurcación local de equilibrios). Sea $\mathbf x_0$ un punto fijo para $\mu=\mu_0$ tal que ningún valor propio de $D\mathbf f(\mathbf x_0,\mu_0)$ tiene parte real nula. Entonces, para $\mu$ cerca de $\mu_0$, hay un único punto fijo $\mathbf x^*(\mu)$ cerca de $\mathbf x_0$, depende de $\mu$ de forma $C^1$ y tiene el mismo tipo de estabilidad.
 
-**Demostración · [Proposición 7.1](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-persiste).** Cero no es valor propio, así que $D\mathbf f(\mathbf x_0,\mu_0)$ es invertible. Por el [teorema de la función implícita](https://aaramirez.github.io/mate-calculo-varias-variables/06-implicita-e-inversa.html), cerca de $(\mathbf x_0,\mu_0)$ las soluciones de $\mathbf f(\mathbf x,\mu)=0$ forman la gráfica de una única función $C^1$, $\mathbf x^*(\mu)$. La matriz $D\mathbf f(\mathbf x^*(\mu),\mu)$ depende continuamente de $\mu$, y con ella las raíces $\lambda=\tfrac12\big(\tau\pm\sqrt{\tau^2-4\Delta}\big)$, donde $\tau$ es la traza y $\Delta$ el determinante. Las partes reales, que no eran nulas en $\mu_0$, conservan el signo cerca de $\mu_0$. $\blacksquare$
+**Demostración · [Proposición 7.1](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-persiste).** Cero no es valor propio, así que $D\mathbf f(\mathbf x_0,\mu_0)$ es invertible. Por el [teorema de la función implícita](https://aaramirez.github.io/mate-calculo-varias-variables/06-implicita-e-inversa.html), cerca de $(\mathbf x_0,\mu_0)$ las soluciones de $\mathbf f(\mathbf x,\mu)=0$ forman la gráfica de una única función $C^1$, $\mathbf x^*(\mu)$. La matriz $D\mathbf f(\mathbf x^*(\mu),\mu)$ depende continuamente de $\mu$, y con ella las raíces $\lambda=\tfrac12\big(\tau\pm\sqrt{\tau^2-4\Delta}\big)$, donde $\tau$ es la traza y $\Delta$ el determinante. Las partes reales, que no eran nulas en $\mu_0$, conservan el signo cerca de $\mu_0$.
 
 ∎
 
@@ -74,7 +74,7 @@ El número $l$ es el **primer coeficiente de Lyapunov** (*first Lyapunov coeffic
 
 (b) La ecuación de $\rho$ no depende de $\theta$: es un flujo en la recta. En $\rho>0$ sus puntos fijos cumplen $\alpha\mu+l\rho^2=0$, que tiene solución positiva, única, si y solo si $\alpha\mu/l<0$. Si $\rho(0)$ no es punto fijo, $\rho(t)$ es estrictamente monótona ([cap. 2](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html)) y no vuelve a su valor inicial: fuera del círculo no hay órbitas periódicas. Sobre él, $\theta'$ es constante, igual a $\omega+\kappa\rho^{*2}$, que no es cero para $\mu$ pequeño.
 
-(c) Con $g(\rho)=\alpha\mu\rho+l\rho^3$, $g'(\rho^*)=\alpha\mu+3l\rho^{*2}=-2\alpha\mu$, cuyo signo es el de $l$ porque $\alpha\mu/l<0$ y $\alpha>0$. Si $l<0$, el radio converge a $\rho^*$; si $l>0$, se aleja. (d) Es el tiempo en que $\theta$ avanza $2\pi$. $\blacksquare$
+(c) Con $g(\rho)=\alpha\mu\rho+l\rho^3$, $g'(\rho^*)=\alpha\mu+3l\rho^{*2}=-2\alpha\mu$, cuyo signo es el de $l$ porque $\alpha\mu/l<0$ y $\alpha>0$. Si $l<0$, el radio converge a $\rho^*$; si $l>0$, se aleja. (d) Es el tiempo en que $\theta$ avanza $2\pi$.
 
 ∎
 
@@ -104,7 +104,7 @@ $$
 
 Si $\mu<-\tfrac14$ no hay ninguno. Si $-\tfrac14<\mu<0$ hay dos: $\rho_-$ inestable y $\rho_+$ estable, y el origen es estable. Si $\mu>0$ hay uno, $\rho_+$, estable, y el origen es inestable.
 
-**Demostración · [Teorema 7.7](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-ciclos-sub).** Como en la [Teorema 7.5](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-hopf-polar), los ciclos son los ceros positivos de $g$. Con $u=\rho^2$ queda $u^2-u-\mu=0$, de donde [(7.2)](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#eq:sd07-radios). Para $\mu<-\tfrac14$ el discriminante es negativo; para $-\tfrac14<\mu<0$ las dos raíces son positivas y distintas; para $\mu>0$, $u_-<0$. La estabilidad sale del signo de $g$: se factoriza $g(\rho)=-\rho\,(\rho^2-u_-)(\rho^2-u_+)$. Con dos raíces, $g<0$ en $(0,\rho_-)$, $g>0$ en $(\rho_-,\rho_+)$ y $g<0$ después. Con $\mu>0$, $g>0$ en $(0,\rho_+)$ y $g<0$ después. $\blacksquare$
+**Demostración · [Teorema 7.7](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-ciclos-sub).** Como en la [Teorema 7.5](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-hopf-polar), los ciclos son los ceros positivos de $g$. Con $u=\rho^2$ queda $u^2-u-\mu=0$, de donde [(7.2)](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#eq:sd07-radios). Para $\mu<-\tfrac14$ el discriminante es negativo; para $-\tfrac14<\mu<0$ las dos raíces son positivas y distintas; para $\mu>0$, $u_-<0$. La estabilidad sale del signo de $g$: se factoriza $g(\rho)=-\rho\,(\rho^2-u_-)(\rho^2-u_+)$. Con dos raíces, $g<0$ en $(0,\rho_-)$, $g>0$ en $(\rho_-,\rho_+)$ y $g<0$ después. Con $\mu>0$, $g>0$ en $(0,\rho_+)$ y $g<0$ después.
 
 ∎
 
@@ -155,7 +155,7 @@ $$
 T=\int_{-\infty}^{\infty}\frac{2\,du}{\mu(1+u^2)-2u}=\frac2\mu\int_{-\infty}^{\infty}\frac{du}{(u-1/\mu)^2+b^2},\qquad b=\frac{\sqrt{\mu^2-1}}{\mu}.
 $$
 
-La última integral vale $\pi/b$, así que $T=2\pi/(\mu b)=2\pi/\sqrt{\mu^2-1}$. Para la asintótica, $\mu^2-1=(\mu-1)(\mu+1)$ y $\mu+1\to2$. $\blacksquare$
+La última integral vale $\pi/b$, así que $T=2\pi/(\mu b)=2\pi/\sqrt{\mu^2-1}$. Para la asintótica, $\mu^2-1=(\mu-1)(\mu+1)$ y $\mu+1\to2$.
 
 ∎
 
@@ -186,7 +186,7 @@ $$
 
 *El retorno.* Componiendo con la vuelta, la aplicación de la sección $v=\delta$ en sí misma es $P(u)=\beta+a\delta(u/\delta)^\nu+o(u^\nu)$. Como $\nu>1$, $P(u)-\beta=o(u)$ y $P'(u)\to0$ cuando $u\to0$. Entonces, para $\beta>0$ pequeño, $P$ lleva el intervalo $[\beta/2,2\beta]$ dentro de sí mismo y es una contracción: tiene un único punto fijo $u^*$, que es atractor, y $u^*=\beta+o(\beta)$.
 
-*El período.* Es el paso por la silla más la vuelta: $T=\lambda_u^{-1}\ln(\delta/u^*)+O(1)$. Como $u^*/\beta\to1$ y $\beta/(\mu-\mu_c)\to\beta'(\mu_c)\ne0$, $\ln(1/u^*)=\ln(1/|\mu-\mu_c|)+O(1)$. $\blacksquare$
+*El período.* Es el paso por la silla más la vuelta: $T=\lambda_u^{-1}\ln(\delta/u^*)+O(1)$. Como $u^*/\beta\to1$ y $\beta/(\mu-\mu_c)\to\beta'(\mu_c)\ne0$, $\ln(1/u^*)=\ln(1/|\mu-\mu_c|)+O(1)$.
 
 ∎
 
@@ -235,7 +235,7 @@ El teorema se enuncia sin demostración (Andronov y colaboradores; Hopf, 1942): 
 
 **Proposición 7.12** (la parte cúbica de l es un promedio). Si $f$ y $g$ son polinomios homogéneos cúbicos, el promedio sobre $\theta$ de la velocidad radial $(xf+yg)/\rho$ es $l\rho^3$, con $l$ dado por [(7.6)](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#eq:sd07-gh).
 
-**Demostración · [Proposición 7.12](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-promedio).** Con $x=\rho c$, $y=\rho s$ (donde $c=\cos\theta$, $s=\operatorname{sen}\theta$), los términos $\pm\omega$ se cancelan en $\rho'=(xx'+yy')/\rho=(xf+yg)/\rho$. Por Taylor, $f=\tfrac16f_{xxx}x^3+\tfrac12f_{xxy}x^2y+\tfrac12f_{xyy}xy^2+\tfrac16f_{yyy}y^3$, y lo mismo $g$. Los promedios sobre una vuelta son $\langle c^4\rangle=\langle s^4\rangle=\tfrac38$, $\langle c^2s^2\rangle=\tfrac18$ y $\langle c^3s\rangle=\langle cs^3\rangle=0$. Entonces $\langle xf\rangle/\rho^4=\tfrac16\tfrac38f_{xxx}+\tfrac12\tfrac18f_{xyy}=\tfrac1{16}(f_{xxx}+f_{xyy})$, y por simetría $\langle yg\rangle/\rho^4=\tfrac1{16}(g_{xxy}+g_{yyy})$. $\blacksquare$
+**Demostración · [Proposición 7.12](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-promedio).** Con $x=\rho c$, $y=\rho s$ (donde $c=\cos\theta$, $s=\operatorname{sen}\theta$), los términos $\pm\omega$ se cancelan en $\rho'=(xx'+yy')/\rho=(xf+yg)/\rho$. Por Taylor, $f=\tfrac16f_{xxx}x^3+\tfrac12f_{xxy}x^2y+\tfrac12f_{xyy}xy^2+\tfrac16f_{yyy}y^3$, y lo mismo $g$. Los promedios sobre una vuelta son $\langle c^4\rangle=\langle s^4\rangle=\tfrac38$, $\langle c^2s^2\rangle=\tfrac18$ y $\langle c^3s\rangle=\langle cs^3\rangle=0$. Entonces $\langle xf\rangle/\rho^4=\tfrac16\tfrac38f_{xxx}+\tfrac12\tfrac18f_{xyy}=\tfrac1{16}(f_{xxx}+f_{xyy})$, y por simetría $\langle yg\rangle/\rho^4=\tfrac1{16}(g_{xxy}+g_{yyy})$.
 
 ∎
 
@@ -283,7 +283,7 @@ $$
 l=-\frac6{16}+\frac{f_{xy}f_{xx}}{16a}=-\frac38-\frac{1-a^2}{4a^2}=-\frac{a^2+2}{8a^2}<0.
 $$
 
-Por la [Teorema 7.11](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-hopf), la bifurcación es supercrítica. $\blacksquare$
+Por la [Teorema 7.11](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-hopf), la bifurcación es supercrítica.
 
 ∎
 
@@ -295,7 +295,7 @@ El teorema de Hopf solo habla de $b$ cerca de $2$. Poincaré-Bendixson ([cap. 6]
 
 **Demostración · [Proposición 7.18](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-atrapante).** Se mira el campo en cada lado. En $y=0$: $y'=bx>0$. En $x=x_0$: $x'=a-(b+1)x_0+x_0^2y=x_0^2y\ge0$, y donde vale cero ($y=0$) el campo apunta hacia arriba. En $y=Y_0$ con $x_0\le x\le a$: $y'=x(b-xY_0)\le x(b-x_0Y_0)=0$. En el lado oblicuo $x+y=a+Y_0$, con $x\ge a$: $(x+y)'=a-x\le0$. En ningún lado el campo apunta hacia fuera, así que las órbitas no salen de $D$.
 
-El punto fijo está en el interior de $D$ y, si $b>1+a^2$, es un repulsor ($\tau>0$, $\Delta>0$). Se quita un disco pequeño alrededor de él cuyo borde el flujo cruza hacia fuera: queda una región compacta, atrapante y sin puntos fijos, y Poincaré-Bendixson da una órbita periódica. $\blacksquare$
+El punto fijo está en el interior de $D$ y, si $b>1+a^2$, es un repulsor ($\tau>0$, $\Delta>0$). Se quita un disco pequeño alrededor de él cuyo borde el flujo cruza hacia fuera: queda una región compacta, atrapante y sin puntos fijos, y Poincaré-Bendixson da una órbita periódica.
 
 ∎
 

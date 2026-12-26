@@ -41,7 +41,7 @@ En la recta no había oscilaciones ([cap. 2](https://aaramirez.github.io/mate-si
 
 **Proposición 6.3** (los sistemas lineales no tienen ciclos límite). Ninguna órbita cerrada de $\mathbf x'=A\mathbf x$ está aislada.
 
-**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-lineal).** Sea $\gamma(t)$ una solución periódica no constante y $c>0$. Por linealidad, $c\,\gamma(t)$ también es solución periódica. Si $c\ne1$, su órbita es distinta de la de $\gamma$: el máximo de $\|c\gamma(t)\|$ es $c$ veces el de $\|\gamma(t)\|$, que es positivo. Y con $c$ cerca de $1$ la nueva órbita está tan cerca de la original como se quiera. $\blacksquare$
+**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-lineal).** Sea $\gamma(t)$ una solución periódica no constante y $c>0$. Por linealidad, $c\,\gamma(t)$ también es solución periódica. Si $c\ne1$, su órbita es distinta de la de $\gamma$: el máximo de $\|c\gamma(t)\|$ es $c$ veces el de $\|\gamma(t)\|$, que es positivo. Y con $c$ cerca de $1$ la nueva órbita está tan cerca de la original como se quiera.
 
 ∎
 
@@ -51,7 +51,7 @@ Antes de buscar ciclos conviene saber dónde pueden estar.
 
 **Proposición 6.4** (toda órbita cerrada encierra un punto fijo). Sea $\Gamma$ una órbita cerrada cuyo interior $D$ está contenido en $U$. Entonces hay un punto fijo en $D$.
 
-**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-encierra).** Por el **teorema de la curva de Jordan** (*Jordan curve theorem*), una curva cerrada simple divide el plano en una parte acotada (el interior) y otra no acotada, y es la frontera de ambas; además, $\overline D=D\cup\Gamma$ es homeomorfo a un disco cerrado (teorema de Schoenflies). Una órbita que empieza en $D$ no puede cruzar $\Gamma$, porque dos órbitas distintas no se tocan: se queda en $\overline D$ y existe para todo $t$. Así, cada $\varphi_t$ lleva $\overline D$ en sí mismo y, por el **teorema del punto fijo de Brouwer** (*Brouwer fixed-point theorem*: toda función continua de un disco cerrado en sí mismo deja algún punto quieto), tiene un punto fijo. Sea $\mathbf p_n$ un punto fijo de $\varphi_{2^{-n}}$; una subsucesión tiende a $\mathbf p\in\overline D$. Si $n\ge m$, $\varphi_{2^{-m}}$ es una potencia de $\varphi_{2^{-n}}$ y fija a $\mathbf p_n$; pasando al límite, fija a $\mathbf p$. Entonces $\varphi_t(\mathbf p)=\mathbf p$ para todo $t=k2^{-m}$ y, por continuidad, para todo $t$: $\mathbf p$ es un punto fijo. No está en $\Gamma$, que no tiene ninguno. $\blacksquare$
+**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-encierra).** Por el **teorema de la curva de Jordan** (*Jordan curve theorem*), una curva cerrada simple divide el plano en una parte acotada (el interior) y otra no acotada, y es la frontera de ambas; además, $\overline D=D\cup\Gamma$ es homeomorfo a un disco cerrado (teorema de Schoenflies). Una órbita que empieza en $D$ no puede cruzar $\Gamma$, porque dos órbitas distintas no se tocan: se queda en $\overline D$ y existe para todo $t$. Así, cada $\varphi_t$ lleva $\overline D$ en sí mismo y, por el **teorema del punto fijo de Brouwer** (*Brouwer fixed-point theorem*: toda función continua de un disco cerrado en sí mismo deja algún punto quieto), tiene un punto fijo. Sea $\mathbf p_n$ un punto fijo de $\varphi_{2^{-n}}$; una subsucesión tiende a $\mathbf p\in\overline D$. Si $n\ge m$, $\varphi_{2^{-m}}$ es una potencia de $\varphi_{2^{-n}}$ y fija a $\mathbf p_n$; pasando al límite, fija a $\mathbf p$. Entonces $\varphi_t(\mathbf p)=\mathbf p$ para todo $t=k2^{-m}$ y, por continuidad, para todo $t$: $\mathbf p$ es un punto fijo. No está en $\Gamma$, que no tiene ninguno.
 
 ∎
 
@@ -71,7 +71,7 @@ $$
 0=V(\mathbf x(T))-V(\mathbf x(0))=\int_0^T\dot V(\mathbf x(t))\,dt .
 $$
 
-El integrando es continuo y no positivo, así que es cero en todo $[0,T]$: la solución es constante, contra lo supuesto. Si $\mathbf f=-\nabla V$, $\dot V=-\|\nabla V\|^2=-\|\mathbf x'\|^2$, que es cero en un intervalo solo si la solución no se mueve. $\blacksquare$
+El integrando es continuo y no positivo, así que es cero en todo $[0,T]$: la solución es constante, contra lo supuesto. Si $\mathbf f=-\nabla V$, $\dot V=-\|\nabla V\|^2=-\|\mathbf x'\|^2$, que es cero en un intervalo solo si la solución no se mueve.
 
 ∎
 
@@ -87,7 +87,7 @@ $$
 \iint_\Omega \nabla\cdot(g\mathbf f)\,dA=\oint_\Gamma g\,(\mathbf f\cdot\mathbf n)\,ds ,\tag{6.2}
 $$
 
-con $\mathbf n$ la normal exterior. Sobre $\Gamma$ el campo es tangente a la curva, así que $\mathbf f\cdot\mathbf n=0$ y el lado derecho vale $0$. El izquierdo no: el integrando tiene un solo signo y no es idénticamente cero en el abierto $\Omega$. Contradicción. $\blacksquare$
+con $\mathbf n$ la normal exterior. Sobre $\Gamma$ el campo es tangente a la curva, así que $\mathbf f\cdot\mathbf n=0$ y el lado derecho vale $0$. El izquierdo no: el integrando tiene un solo signo y no es idénticamente cero en el abierto $\Omega$. Contradicción.
 
 ∎
 
@@ -133,7 +133,7 @@ Para ver que una región es atrapante basta mirar su borde. Si es una curva de n
 
 **Lema 6.9** (propiedades del ω-límite). Si la órbita positiva de $\mathbf x$ está en un compacto $K\subset U$, entonces $\omega(\mathbf x)$ es no vacío, compacto, conexo, invariante, y $\operatorname{dist}(\varphi_t(\mathbf x),\omega(\mathbf x))\to0$.
 
-**Demostración · [Lema 6.9](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-omega).** Es no vacío porque toda sucesión en $K$ tiene una subsucesión convergente; es compacto por ser la intersección, sobre $\tau\ge0$, de las clausuras de $\{\varphi_t\mathbf x:t\ge\tau\}$. **Invariante:** si $\varphi_{t_n}\mathbf x\to\mathbf p$, por continuidad del flujo $\varphi_{t_n+s}\mathbf x\to\varphi_s\mathbf p$, así que $\varphi_s\mathbf p\in\omega(\mathbf x)$ (la solución por $\mathbf p$ no sale de $K$ y existe para todo $s$). **Distancia:** si no tendiera a $0$, un límite de puntos a distancia $\ge\delta>0$ estaría en $\omega(\mathbf x)$, imposible. **Conexo:** si $\omega(\mathbf x)=A\cup B$ con $A,B$ compactos no vacíos a distancia $\delta>0$, la órbita pasa una y otra vez cerca de $A$ y cerca de $B$; por el [valor intermedio](https://aaramirez.github.io/mate-analisis-real/05-continuidad.html), hay tiempos arbitrariamente grandes a distancia exactamente $\delta/2$ de $A$. Un límite de esos puntos está en $\omega(\mathbf x)$, a distancia $\delta/2$ de $A$ y al menos $\delta/2$ de $B$. Contradicción. $\blacksquare$
+**Demostración · [Lema 6.9](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-omega).** Es no vacío porque toda sucesión en $K$ tiene una subsucesión convergente; es compacto por ser la intersección, sobre $\tau\ge0$, de las clausuras de $\{\varphi_t\mathbf x:t\ge\tau\}$. **Invariante:** si $\varphi_{t_n}\mathbf x\to\mathbf p$, por continuidad del flujo $\varphi_{t_n+s}\mathbf x\to\varphi_s\mathbf p$, así que $\varphi_s\mathbf p\in\omega(\mathbf x)$ (la solución por $\mathbf p$ no sale de $K$ y existe para todo $s$). **Distancia:** si no tendiera a $0$, un límite de puntos a distancia $\ge\delta>0$ estaría en $\omega(\mathbf x)$, imposible. **Conexo:** si $\omega(\mathbf x)=A\cup B$ con $A,B$ compactos no vacíos a distancia $\delta>0$, la órbita pasa una y otra vez cerca de $A$ y cerca de $B$; por el [valor intermedio](https://aaramirez.github.io/mate-analisis-real/05-continuidad.html), hay tiempos arbitrariamente grandes a distancia exactamente $\delta/2$ de $A$. Un límite de esos puntos está en $\omega(\mathbf x)$, a distancia $\delta/2$ de $A$ y al menos $\delta/2$ de $B$. Contradicción.
 
 ∎
 
@@ -145,7 +145,7 @@ Lo propio del plano es que un segmento corta el paso. Sea $\mathbf p$ un punto *
 
 **Lema 6.10** (caja de flujo). Hay $\varepsilon>0$ tal que: (a) entre dos visitas de una órbita a $\Sigma$ pasa un tiempo mayor que $\varepsilon$; (b) si $\mathbf p_0$ es un punto interior de $\Sigma$, todo $\mathbf q$ suficientemente cercano a $\mathbf p_0$ tiene un tiempo pequeño $\tau(\mathbf q)$ con $\varphi_{\tau(\mathbf q)}\mathbf q\in\Sigma$, y $\varphi_{\tau(\mathbf q)}\mathbf q\to\mathbf p_0$ cuando $\mathbf q\to\mathbf p_0$.
 
-**Demostración · [Lema 6.10](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-seccion).** Sea $h(t,\mathbf q)=(\varphi_t\mathbf q-\mathbf p)\cdot\mathbf n$, que vale $0$ cuando $t=0$ y $\mathbf q\in\Sigma$. Su derivada en $t$ es $\mathbf f(\varphi_t\mathbf q)\cdot\mathbf n$, positiva para $\mathbf q$ cerca de $\Sigma$ y $|t|\le\varepsilon$. Entonces, desde $\mathbf q\in\Sigma$, $h>0$ para $0<t\le\varepsilon$ y $h<0$ para $-\varepsilon\le t<0$: eso da (a). (b) Dado $0<\eta\le\varepsilon$, $h(-\eta,\mathbf p_0)<0<h(\eta,\mathbf p_0)$, y por continuidad lo mismo vale para $\mathbf q$ cerca de $\mathbf p_0$. Como $h$ crece en $t$, hay un único $\tau\in(-\eta,\eta)$ con $h(\tau,\mathbf q)=0$. El punto $\varphi_\tau\mathbf q$ está en la recta de $\Sigma$, cerca de $\mathbf p_0$, así que está en el segmento. $\blacksquare$
+**Demostración · [Lema 6.10](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-seccion).** Sea $h(t,\mathbf q)=(\varphi_t\mathbf q-\mathbf p)\cdot\mathbf n$, que vale $0$ cuando $t=0$ y $\mathbf q\in\Sigma$. Su derivada en $t$ es $\mathbf f(\varphi_t\mathbf q)\cdot\mathbf n$, positiva para $\mathbf q$ cerca de $\Sigma$ y $|t|\le\varepsilon$. Entonces, desde $\mathbf q\in\Sigma$, $h>0$ para $0<t\le\varepsilon$ y $h<0$ para $-\varepsilon\le t<0$: eso da (a). (b) Dado $0<\eta\le\varepsilon$, $h(-\eta,\mathbf p_0)<0<h(\eta,\mathbf p_0)$, y por continuidad lo mismo vale para $\mathbf q$ cerca de $\mathbf p_0$. Como $h$ crece en $t$, hay un único $\tau\in(-\eta,\eta)$ con $h(\tau,\mathbf q)=0$. El punto $\varphi_\tau\mathbf q$ está en la recta de $\Sigma$, cerca de $\mathbf p_0$, así que está en el segmento.
 
 ∎
 
@@ -161,7 +161,7 @@ Lo propio del plano es que un segmento corta el paso. Sea $\mathbf p$ un punto *
 
 **La trampa.** Justo después de $t_2$ la órbita está en $I$, y para salir tendría que tocar $C$: no puede tocar el arco (sería periódica) ni cruzar $J$, porque los cruces van de $E$ hacia $I$. Queda en $I$ para siempre.
 
-**El siguiente cruce.** Con el mismo argumento, el trozo de $\Sigma$ del lado de $\mathbf q_1$ está en $E$ y el del lado de $\mathbf q_2$, en $I$. Luego $\mathbf q_3$ está más allá de $\mathbf q_2$. Se repite con cada par de cruces. $\blacksquare$
+**El siguiente cruce.** Con el mismo argumento, el trozo de $\Sigma$ del lado de $\mathbf q_1$ está en $E$ y el del lado de $\mathbf q_2$, en $I$. Luego $\mathbf q_3$ está más allá de $\mathbf q_2$. Se repite con cada par de cruces.
 
 ∎
 
@@ -169,7 +169,7 @@ Lo propio del plano es que un segmento corta el paso. Sea $\mathbf p$ un punto *
 
 **Lema 6.12** (el ω-límite toca una sección a lo sumo una vez). $\omega(\mathbf x)$ tiene a lo sumo un punto en el interior de $\Sigma$.
 
-**Demostración · [Lema 6.12](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-un-punto).** Si $\mathbf p\in\omega(\mathbf x)$ está en el interior de $\Sigma$, la órbita pasa cerca de $\mathbf p$ en tiempos arbitrariamente grandes y, por la caja de flujo, corta a $\Sigma$ en puntos que tienden a $\mathbf p$. Por la monotonía, los cruces forman una sucesión monótona (o constante) en un segmento compacto, que tiene un solo límite. Dos puntos distintos de $\omega(\mathbf x)$ serían dos límites. $\blacksquare$
+**Demostración · [Lema 6.12](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-un-punto).** Si $\mathbf p\in\omega(\mathbf x)$ está en el interior de $\Sigma$, la órbita pasa cerca de $\mathbf p$ en tiempos arbitrariamente grandes y, por la caja de flujo, corta a $\Sigma$ en puntos que tienden a $\mathbf p$. Por la monotonía, los cruces forman una sucesión monótona (o constante) en un segmento compacto, que tiene un solo límite. Dos puntos distintos de $\omega(\mathbf x)$ serían dos límites.
 
 ∎
 
@@ -181,13 +181,13 @@ Lo propio del plano es que un segmento corta el paso. Sea $\mathbf p$ un punto *
 
 **Demostración · [Teorema 6.13](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-pb).** **1. Hay una órbita periódica dentro.** Sea $\mathbf y\in\omega(\mathbf x)$. Por invariancia su órbita está en $\omega(\mathbf x)$, y también $\omega(\mathbf y)$, que es no vacío. Sea $\mathbf z\in\omega(\mathbf y)$; no es un punto fijo, así que hay una sección $\Sigma$ centrada en $\mathbf z$. La órbita de $\mathbf y$ pasa cerca de $\mathbf z$ una y otra vez, y por tanto cruza $\Sigma$ infinitas veces. Todos esos cruces están en $\omega(\mathbf x)\cap\Sigma$, que tiene un solo punto. Entonces la órbita de $\mathbf y$ pasa dos veces por el mismo punto: es periódica. Llamémosla $\Gamma\subseteq\omega(\mathbf x)$; contiene a $\mathbf z$.
 
-**2. No hay nada más.** Supongamos $\omega(\mathbf x)\ne\Gamma$. Como $\omega(\mathbf x)$ es conexo y $\Gamma$ es cerrada, $\Gamma$ no puede estar separada del resto: hay puntos $\mathbf y_n\in\omega(\mathbf x)\setminus\Gamma$ que tienden a un $\mathbf z\in\Gamma$. Con la sección en $\mathbf z$ y la caja de flujo, $\varphi_{\tau_n}\mathbf y_n\in\Sigma$. Ese punto está en $\omega(\mathbf x)\cap\Sigma$, así que es $\mathbf z$. Entonces $\mathbf y_n$ está en la órbita de $\mathbf z$, que es $\Gamma$. Contradicción. $\blacksquare$
+**2. No hay nada más.** Supongamos $\omega(\mathbf x)\ne\Gamma$. Como $\omega(\mathbf x)$ es conexo y $\Gamma$ es cerrada, $\Gamma$ no puede estar separada del resto: hay puntos $\mathbf y_n\in\omega(\mathbf x)\setminus\Gamma$ que tienden a un $\mathbf z\in\Gamma$. Con la sección en $\mathbf z$ y la caja de flujo, $\varphi_{\tau_n}\mathbf y_n\in\Sigma$. Ese punto está en $\omega(\mathbf x)\cap\Sigma$, así que es $\mathbf z$. Entonces $\mathbf y_n$ está en la órbita de $\mathbf z$, que es $\Gamma$. Contradicción.
 
 ∎
 
 **Corolario 6.14** (la región atrapante sin puntos fijos). Una región atrapante sin puntos fijos contiene una órbita periódica.
 
-**Demostración · [Corolario 6.14](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-region).** Para cualquier $\mathbf x\in K$, $\omega(\mathbf x)\subseteq K$ no tiene puntos fijos: es una órbita periódica por el [Teorema 6.13](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-pb). $\blacksquare$
+**Demostración · [Corolario 6.14](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-region).** Para cualquier $\mathbf x\in K$, $\omega(\mathbf x)\subseteq K$ no tiene puntos fijos: es una órbita periódica por el [Teorema 6.13](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-pb).
 
 ∎
 
@@ -201,7 +201,7 @@ $$
 \dot V=(\mathbf x-\mathbf p)^{\mathsf T}(A^{\mathsf T}Q+QA)(\mathbf x-\mathbf p)+o(\|\mathbf x-\mathbf p\|^2)=\|\mathbf x-\mathbf p\|^2+o(\|\mathbf x-\mathbf p\|^2),
 $$
 
-positiva en una vecindad perforada de $\mathbf p$. $\blacksquare$
+positiva en una vecindad perforada de $\mathbf p$.
 
 ∎
 
@@ -241,7 +241,7 @@ $$
 
 **Proposición 6.19** (el ciclo sale de la franja). Toda órbita periódica de van der Pol llega a $|x|>\sqrt3$. En particular, ninguna cabe en el disco de radio $\sqrt3$ del plano de Liénard.
 
-**Demostración · [Proposición 6.19](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-sale).** Sobre una órbita de período $T$, $\int_0^TE'\,dt=0$. Si fuera siempre $|x|\le\sqrt3$, tendríamos $E'\ge0$, y por tanto $E'=0$ en todo instante, es decir $x\in\{0,\pm\sqrt3\}$. Por continuidad $x$ sería constante, y entonces [(6.3)](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#eq:sd06-lienard) obliga a $y$ a ser constante: no hay oscilación. $\blacksquare$
+**Demostración · [Proposición 6.19](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-sale).** Sobre una órbita de período $T$, $\int_0^TE'\,dt=0$. Si fuera siempre $|x|\le\sqrt3$, tendríamos $E'\ge0$, y por tanto $E'=0$ en todo instante, es decir $x\in\{0,\pm\sqrt3\}$. Por continuidad $x$ sería constante, y entonces [(6.3)](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#eq:sd06-lienard) obliga a $y$ a ser constante: no hay oscilación.
 
 ∎
 
@@ -285,7 +285,7 @@ $$
 t_{\text{lento}}=\mu\int_1^2\Big(x-\frac1x\Big)dx=\mu\Big(\frac32-\ln2\Big).
 $$
 
-La rama izquierda es simétrica: en total $(3-2\ln2)\mu$. En un salto, mientras $|y-F(x)|\ge\delta>0$ se cumple $|x'|\ge\mu\delta$, y como $x$ recorre una longitud de a lo sumo $4$, ese trozo dura a lo sumo $4/(\mu\delta)$. $\blacksquare$
+La rama izquierda es simétrica: en total $(3-2\ln2)\mu$. En un salto, mientras $|y-F(x)|\ge\delta>0$ se cumple $|x'|\ge\mu\delta$, y como $x$ recorre una longitud de a lo sumo $4$, ese trozo dura a lo sumo $4/(\mu\delta)$.
 
 ∎
 
@@ -415,7 +415,7 @@ $$
 \operatorname{tr}=-\frac{b^4+(2a-1)b^2+a(1+a)}{a+b^2}.
 $$
 
-Si vale [(6.6)](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#eq:sd06-selkov), la traza es positiva y el punto es un repulsor. Quitando una elipse chica ([Lema 6.15](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-repulsor)) queda una región atrapante sin puntos fijos, y se aplica el [Corolario 6.14](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-region). $\blacksquare$
+Si vale [(6.6)](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#eq:sd06-selkov), la traza es positiva y el punto es un repulsor. Quitando una elipse chica ([Lema 6.15](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-repulsor)) queda una región atrapante sin puntos fijos, y se aplica el [Corolario 6.14](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-region).
 
 ∎
 

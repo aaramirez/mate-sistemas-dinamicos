@@ -77,7 +77,7 @@ La lectura es $|\delta_n|\approx|\delta_0|\,e^{\lambda n}$ mientras el error sea
 
 **Proposición 10.5** (el exponente de un ciclo). Si $f$ es de clase $C^1$ y $x_0,\dots,x_{p-1}$ es un ciclo de período $p$, todas sus órbitas tienen $\lambda=\frac1p\ln|(f^p)'(x_0)|$, es decir, el logaritmo del módulo del multiplicador repartido en los $p$ pasos.
 
-**Demostración · [Proposición 10.5](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-ciclo).** Si el ciclo pasa por un punto con $f'=0$, el multiplicador es $0$ y los dos lados valen $-\infty$. Si no, sea $S=\sum_{k<p}\ln|f'(x_k)|=\ln|(f^p)'(x_0)|$ y $n=qp+s$ con $0\le s<p$. Por la periodicidad, $\sum_{k<n}\ln|f'(x_k)|=qS+R_s$, donde $R_s$ toma solo $p$ valores. Dividiendo por $n$, $qS/n\to S/p$ y $R_s/n\to0$. $\blacksquare$
+**Demostración · [Proposición 10.5](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-ciclo).** Si el ciclo pasa por un punto con $f'=0$, el multiplicador es $0$ y los dos lados valen $-\infty$. Si no, sea $S=\sum_{k<p}\ln|f'(x_k)|=\ln|(f^p)'(x_0)|$ y $n=qp+s$ con $0\le s<p$. Por la periodicidad, $\sum_{k<n}\ln|f'(x_k)|=qS+R_s$, donde $R_s$ toma solo $p$ valores. Dividiendo por $n$, $qS/n\to S/p$ y $R_s/n\to0$.
 
 ∎
 
@@ -87,7 +87,7 @@ Así, un ciclo estable ($|(f^p)'|<1$) tiene exponente negativo. En $r=4$ pasa lo
 
 **Proposición 10.6** (horizonte de predicción en la regla que dobla). Sea $T$ un mapa con $|T(y)-T(z)|=2|y-z|$ mientras $y$ y $z$ estén del mismo lado de un **punto de quiebre** (*breakpoint*, donde el mapa cambia de rama: en la tienda, $\tfrac12$). Si las órbitas de $y$ e $y+\delta$ quedan del mismo lado en los primeros $n$ pasos, entonces $|T^n y-T^n(y+\delta)|=2^n\delta$. En particular, el error no pasa de la tolerancia $\Delta$ mientras $n\le\log_2(\Delta/\delta)$.
 
-**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-horizonte).** Inducción: en cada paso la distancia se multiplica por $2$. Y $2^n\delta\le\Delta$ equivale a $n\le\log_2(\Delta/\delta)$. $\blacksquare$
+**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-horizonte).** Inducción: en cada paso la distancia se multiplica por $2$. Y $2^n\delta\le\Delta$ equivale a $n\le\log_2(\Delta/\delta)$.
 
 ∎
 
@@ -215,7 +215,7 @@ Las tres condiciones dicen cosas distintas. La transitividad es **mezcla**: ning
 
 **Proposición 10.9** (una órbita densa basta para transitividad). Una **órbita densa** (*dense orbit*) es la que pasa tan cerca como se quiera de cada punto del espacio. Si $X$ no tiene puntos aislados y la órbita de algún $z$ es densa, entonces $f$ es transitivo.
 
-**Demostración · [Proposición 10.9](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-orbitadensa).** Sean $U,V$ abiertos no vacíos. Hay $m$ con $f^m z\in U$. Como no hay puntos aislados, $V$ menos el conjunto finito $\{z,f z,\dots,f^m z\}$ sigue siendo un abierto no vacío, y la órbita lo visita: existe $k>m$ con $f^k z\in V$. Entonces $f^{k-m}(f^m z)=f^k z\in V$, es decir $f^{k-m}(U)\cap V\ne\varnothing$. $\blacksquare$
+**Demostración · [Proposición 10.9](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-orbitadensa).** Sean $U,V$ abiertos no vacíos. Hay $m$ con $f^m z\in U$. Como no hay puntos aislados, $V$ menos el conjunto finito $\{z,f z,\dots,f^m z\}$ sigue siendo un abierto no vacío, y la órbita lo visita: existe $k>m$ con $f^k z\in V$. Entonces $f^{k-m}(f^m z)=f^k z\in V$, es decir $f^{k-m}(U)\cap V\ne\varnothing$.
 
 ∎
 
@@ -247,7 +247,7 @@ $$
 d(f^{nj}p,f^{nj}z)=d(p,f^{nj}z)\ge d(x,w)-d(w,f^{nj}z)-d(p,x)>4\delta-\delta-\delta=2\delta.
 $$
 
-Por la desigualdad triangular, al menos uno de $d(f^{nj}x,f^{nj}p)$ o $d(f^{nj}x,f^{nj}z)$ es mayor que $\delta$. Tanto $p$ como $z$ están en $N$. Como $\delta$ no depende de $x$ ni de $N$, hay sensibilidad. $\blacksquare$
+Por la desigualdad triangular, al menos uno de $d(f^{nj}x,f^{nj}p)$ o $d(f^{nj}x,f^{nj}z)$ es mayor que $\delta$. Tanto $p$ como $z$ están en $N$. Como $\delta$ no depende de $x$ ni de $N$, hay sensibilidad.
 
 ∎
 
@@ -269,7 +269,7 @@ Si se cumple $h\circ f=g\circ h$, entonces $h\circ f^n=g^n\circ h$: $h$ traduce 
 
 **Proposición 10.14** (lo que conserva una conjugación). Si $h$ conjuga $f$ con $g$, entonces (a) $h$ lleva puntos periódicos de período $p$ a puntos de período $p$; (b) $f$ es transitivo si y solo si lo es $g$; (c) los periódicos de $f$ son densos si y solo si lo son los de $g$; (d) si además $X$ e $Y$ son compactos, $f$ es sensible si y solo si lo es $g$. En consecuencia, en compactos, el caos de Devaney es invariante por conjugación.
 
-**Demostración · [Proposición 10.14](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-preserva).** (a) $g^p(hx)=h(f^p x)$, que es $hx$ si y solo si $f^p x=x$ por ser $h$ inyectiva. (b) Si $U,V$ son abiertos no vacíos de $Y$, $h^{-1}U$ y $h^{-1}V$ lo son de $X$; si $f^n(h^{-1}U)$ corta a $h^{-1}V$, aplicando $h$ queda que $g^n(U)$ corta a $V$. (c) $h$ es un homeomorfismo y lleva conjuntos densos a densos, y periódicos a periódicos. El recíproco de (b) y (c) es lo mismo con $h^{-1}$. (d) Sea $g$ sensible con constante $\delta$. Como $h$ es uniformemente continua en el compacto $X$, hay $\eta>0$ tal que $d(a,b)<\eta$ implica $d(ha,hb)<\delta$. Dado $x$ y un entorno $N$, $h(N)$ es entorno de $hx$: hay $y\in N$ y $n$ con $d(g^n hx,g^n hy)>\delta$, es decir $d(h f^n x,h f^n y)>\delta$, así que $d(f^n x,f^n y)\ge\eta$. Luego $f$ es sensible con constante $\eta/2$. $\blacksquare$
+**Demostración · [Proposición 10.14](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-preserva).** (a) $g^p(hx)=h(f^p x)$, que es $hx$ si y solo si $f^p x=x$ por ser $h$ inyectiva. (b) Si $U,V$ son abiertos no vacíos de $Y$, $h^{-1}U$ y $h^{-1}V$ lo son de $X$; si $f^n(h^{-1}U)$ corta a $h^{-1}V$, aplicando $h$ queda que $g^n(U)$ corta a $V$. (c) $h$ es un homeomorfismo y lleva conjuntos densos a densos, y periódicos a periódicos. El recíproco de (b) y (c) es lo mismo con $h^{-1}$. (d) Sea $g$ sensible con constante $\delta$. Como $h$ es uniformemente continua en el compacto $X$, hay $\eta>0$ tal que $d(a,b)<\eta$ implica $d(ha,hb)<\delta$. Dado $x$ y un entorno $N$, $h(N)$ es entorno de $hx$: hay $y\in N$ y $n$ con $d(g^n hx,g^n hy)>\delta$, es decir $d(h f^n x,h f^n y)>\delta$, así que $d(f^n x,f^n y)\ge\eta$. Luego $f$ es sensible con constante $\eta/2$.
 
 ∎
 
@@ -281,7 +281,7 @@ $$
 f_4(h(y))=4s^2(1-s^2)=(2sc)^2=\operatorname{sen}^2(\pi y).\tag{10.4}
 $$
 
-Por otro lado, si $y\le\tfrac12$, $h(T y)=\operatorname{sen}^2(\pi y)$; y si $y>\tfrac12$, $h(Ty)=\operatorname{sen}^2(\pi-\pi y)=\operatorname{sen}^2(\pi y)$. Coinciden en los dos casos. $\blacksquare$
+Por otro lado, si $y\le\tfrac12$, $h(T y)=\operatorname{sen}^2(\pi y)$; y si $y>\tfrac12$, $h(Ty)=\operatorname{sen}^2(\pi-\pi y)=\operatorname{sen}^2(\pi y)$. Coinciden en los dos casos.
 
 ∎
 
@@ -299,7 +299,7 @@ Con $y_0=0{,}3$ y aritmética de punto flotante, la tienda llega a **cero en el 
 
 **Proposición 10.16** (las fracciones binarias mueren en cero). Si $y=k/2^m\in(0,1)$ con $k$ impar y $m\ge1$, entonces $T^{m}(y)=1$ y $T^{m+1}(y)=0$.
 
-**Demostración · [Proposición 10.16](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-diadico).** Inducción en $m$. Si $m=1$, $y=\tfrac12$, $T(y)=1$ y $T^2(y)=0$. Si $m\ge2$, $T(y)$ es $k/2^{m-1}$ o $(2^m-k)/2^{m-1}$, según el lado; en los dos casos el numerador es impar, y $T(y)\in(0,1)$. Se aplica la hipótesis a $T(y)$. $\blacksquare$
+**Demostración · [Proposición 10.16](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-diadico).** Inducción en $m$. Si $m=1$, $y=\tfrac12$, $T(y)=1$ y $T^2(y)=0$. Si $m\ge2$, $T(y)$ es $k/2^{m-1}$ o $(2^m-k)/2^{m-1}$, según el lado; en los dos casos el numerador es impar, y $T(y)\in(0,1)$. Se aplica la hipótesis a $T(y)$.
 
 ∎
 
@@ -317,7 +317,7 @@ $$
 e_k=|g_{(k)}(z_{k+1})-g_{(k)}(Ty_k)|=\tfrac12|z_{k+1}-Ty_k|\le\tfrac12\big(e_{k+1}+\varepsilon\big).
 $$
 
-Como $e_N=0$, por inducción hacia atrás $e_k\le\varepsilon$. $\blacksquare$
+Como $e_N=0$, por inducción hacia atrás $e_k\le\varepsilon$.
 
 ∎
 
@@ -327,7 +327,7 @@ Es el **sombreado** (*shadowing*): la órbita calculada es «la sombra» de una 
 
 **Teorema 10.18** (caos en la tienda y en el logístico). $T$ es caótico según Devaney en $[0,1]$, y por tanto $f_4$ también.
 
-**Demostración · [Teorema 10.18](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-tiendacaos).** Para cada $n$, $T^n$ lleva cada intervalo **diádico** (*dyadic*, de extremos $j/2^n$) $J=[j/2^n,(j+1)/2^n]$ linealmente sobre todo $[0,1]$ (inducción: $T$ lleva un diádico de nivel $n$ sobre uno de nivel $n-1$). Todo abierto no vacío $U$ contiene un $J$ para $n$ grande. *Transitividad:* $T^n(U)\supseteq T^n(J)=[0,1]$, que corta a cualquier $V$. *Periódicos densos:* la función $T^n(y)-y$ cambia de signo en $J$ (o se anula en un extremo), porque $T^n(J)=[0,1]\supseteq J$; por el [valor intermedio](https://aaramirez.github.io/mate-analisis-real/05-continuidad.html) hay un punto fijo de $T^n$ en $J$. *Sensibilidad:* se sigue del [Teorema 10.11](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-banks), o directamente: $T^n(J)=[0,1]$, así que hay dos puntos de $J$ cuyas imágenes distan $1$. Por el [Teorema 10.15](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-conj) y la [Proposición 10.14](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-preserva), $f_4$ hereda las tres propiedades. $\blacksquare$
+**Demostración · [Teorema 10.18](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-tiendacaos).** Para cada $n$, $T^n$ lleva cada intervalo **diádico** (*dyadic*, de extremos $j/2^n$) $J=[j/2^n,(j+1)/2^n]$ linealmente sobre todo $[0,1]$ (inducción: $T$ lleva un diádico de nivel $n$ sobre uno de nivel $n-1$). Todo abierto no vacío $U$ contiene un $J$ para $n$ grande. *Transitividad:* $T^n(U)\supseteq T^n(J)=[0,1]$, que corta a cualquier $V$. *Periódicos densos:* la función $T^n(y)-y$ cambia de signo en $J$ (o se anula en un extremo), porque $T^n(J)=[0,1]\supseteq J$; por el [valor intermedio](https://aaramirez.github.io/mate-analisis-real/05-continuidad.html) hay un punto fijo de $T^n$ en $J$. *Sensibilidad:* se sigue del [Teorema 10.11](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-banks), o directamente: $T^n(J)=[0,1]$, así que hay dos puntos de $J$ cuyas imágenes distan $1$. Por el [Teorema 10.15](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-conj) y la [Proposición 10.14](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-preserva), $f_4$ hereda las tres propiedades.
 
 ∎
 
@@ -339,7 +339,7 @@ $$
 |(f_4^n)'(x_0)|=\frac{h'(y_n)}{h'(y_0)}\,2^n,\qquad h'(y)=\tfrac\pi2\operatorname{sen}(\pi y),
 $$
 
-de modo que $\frac1n\ln|(f_4^n)'(x_0)|=\ln2+\frac1n\ln\operatorname{sen}(\pi y_n)-\frac1n\ln\operatorname{sen}(\pi y_0)$. Falta ver que $\frac1n\ln\operatorname{sen}(\pi y_n)\to0$. La tienda conserva la [medida de Lebesgue](https://aaramirez.github.io/medida/04-medida-de-lebesgue.html) (la preimagen de un intervalo son dos intervalos de la mitad de longitud), así que $\{y_0:\operatorname{sen}(\pi y_n)<e^{-\varepsilon n}\}$ mide lo mismo que $\{y:\operatorname{sen}(\pi y)<e^{-\varepsilon n}\}$. Como $\operatorname{sen}(\pi y)\ge2\min(y,1-y)$, ese conjunto mide a lo sumo $e^{-\varepsilon n}$. La suma sobre $n$ converge, y por el lema de Borel-Cantelli casi todo $y_0$ cumple $\operatorname{sen}(\pi y_n)\ge e^{-\varepsilon n}$ desde cierto $n$. Como vale para todo $\varepsilon>0$ (basta $\varepsilon=1/m$), el término tiende a $0$. $\blacksquare$
+de modo que $\frac1n\ln|(f_4^n)'(x_0)|=\ln2+\frac1n\ln\operatorname{sen}(\pi y_n)-\frac1n\ln\operatorname{sen}(\pi y_0)$. Falta ver que $\frac1n\ln\operatorname{sen}(\pi y_n)\to0$. La tienda conserva la [medida de Lebesgue](https://aaramirez.github.io/medida/04-medida-de-lebesgue.html) (la preimagen de un intervalo son dos intervalos de la mitad de longitud), así que $\{y_0:\operatorname{sen}(\pi y_n)<e^{-\varepsilon n}\}$ mide lo mismo que $\{y:\operatorname{sen}(\pi y)<e^{-\varepsilon n}\}$. Como $\operatorname{sen}(\pi y)\ge2\min(y,1-y)$, ese conjunto mide a lo sumo $e^{-\varepsilon n}$. La suma sobre $n$ converge, y por el lema de Borel-Cantelli casi todo $y_0$ cumple $\operatorname{sen}(\pi y_n)\ge e^{-\varepsilon n}$ desde cierto $n$. Como vale para todo $\varepsilon>0$ (basta $\varepsilon=1/m$), el término tiende a $0$.
 
 ∎
 
@@ -353,13 +353,13 @@ Para entender una órbita caótica de la tienda basta anotar, en cada paso, en q
 
 **Lema 10.21** (cerca significa que empiezan igual). Si $s_i=t_i$ para $i\le n$, entonces $d(s,t)\le 2^{-n}$. Si $d(s,t)<2^{-n}$, entonces $s_i=t_i$ para $i\le n$.
 
-**Demostración · [Lema 10.21](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-cerca).** Lo primero es $\sum_{i>n}2^{-i}=2^{-n}$. Para lo segundo, si $s_i\ne t_i$ con $i\le n$, ya ese término vale $2^{-i}\ge2^{-n}$. $\blacksquare$
+**Demostración · [Lema 10.21](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-cerca).** Lo primero es $\sum_{i>n}2^{-i}=2^{-n}$. Para lo segundo, si $s_i\ne t_i$ con $i\le n$, ya ese término vale $2^{-i}\ge2^{-n}$.
 
 ∎
 
 **Teorema 10.22** (el desplazamiento es caótico según Devaney). $\sigma$ es continuo y caótico en $\Sigma_2$.
 
-**Demostración · [Teorema 10.22](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-shiftcaos).** *Continuo:* si $d(s,t)<2^{-(n+1)}$ coinciden hasta $n+1$, y $\sigma s,\sigma t$ hasta $n$. *Periódicos densos:* dado $s$ y $n$, la sucesión que repite el bloque $s_0\dots s_n$ es periódica y coincide con $s$ hasta $n$, así que dista de $s$ a lo sumo $2^{-n}$. *Transitividad:* sea $w$ la sucesión que escribe todas las palabras finitas una tras otra, $0\,1\,00\,01\,10\,11\,000\,001\dots$ Dado $s$ y $n$, la palabra $s_0\dots s_n$ aparece en $w$ en alguna posición $m$, y $\sigma^m w$ coincide con $s$ hasta $n$: la órbita de $w$ es densa, y $\Sigma_2$ no tiene puntos aislados (se aplica la [Proposición 10.9](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-orbitadensa)). *Sensibilidad:* con $\delta=\tfrac12$. Dado $s$ y $n$, toma $t$ que coincide con $s$ hasta $n$ y difiere en el índice $n+1$; entonces $\sigma^{n+1}s$ y $\sigma^{n+1}t$ difieren en el primer símbolo y distan al menos $1>\delta$. $\blacksquare$
+**Demostración · [Teorema 10.22](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-shiftcaos).** *Continuo:* si $d(s,t)<2^{-(n+1)}$ coinciden hasta $n+1$, y $\sigma s,\sigma t$ hasta $n$. *Periódicos densos:* dado $s$ y $n$, la sucesión que repite el bloque $s_0\dots s_n$ es periódica y coincide con $s$ hasta $n$, así que dista de $s$ a lo sumo $2^{-n}$. *Transitividad:* sea $w$ la sucesión que escribe todas las palabras finitas una tras otra, $0\,1\,00\,01\,10\,11\,000\,001\dots$ Dado $s$ y $n$, la palabra $s_0\dots s_n$ aparece en $w$ en alguna posición $m$, y $\sigma^m w$ coincide con $s$ hasta $n$: la órbita de $w$ es densa, y $\Sigma_2$ no tiene puntos aislados (se aplica la [Proposición 10.9](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-orbitadensa)). *Sensibilidad:* con $\delta=\tfrac12$. Dado $s$ y $n$, toma $t$ que coincide con $s$ hasta $n$ y difiere en el índice $n+1$; entonces $\sigma^{n+1}s$ y $\sigma^{n+1}t$ difieren en el primer símbolo y distan al menos $1>\delta$.
 
 ∎
 
@@ -369,7 +369,7 @@ La sensibilidad aquí es transparente: conocer $n$ símbolos no dice nada del $n
 
 **Teorema 10.23** (la tienda es un desplazamiento pegado). Existe una función continua y sobreyectiva $\pi:\Sigma_2\to[0,1]$ con $\pi\circ\sigma=T\circ\pi$, donde $\pi(s)$ es el único punto $y$ con $T^k y\in I_{s_k}$ para todo $k$, con $I_0=[0,\tfrac12]$ e $I_1=[\tfrac12,1]$.
 
-**Demostración · [Teorema 10.23](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-semi).** Sea $J(s_0\dots s_n)=\{y:T^k y\in I_{s_k},\,k\le n\}$. Se cumple $J(s_0\dots s_n)=I_{s_0}\cap T^{-1}\big(J(s_1\dots s_n)\big)$. Como $T$ lleva $I_{s_0}$ linealmente sobre $[0,1]$ con pendiente $\pm2$, por inducción es un intervalo cerrado de longitud $2^{-(n+1)}$. Están encajados, así que su intersección es un único punto: ese es $\pi(s)$. *Continua:* si $s,t$ coinciden hasta $n$, $\pi(s),\pi(t)$ están en el mismo intervalo de longitud $2^{-(n+1)}$. *Sobreyectiva:* dado $y$, elige $s_k$ con $T^k y\in I_{s_k}$; entonces $\pi(s)=y$. *Conmuta:* $T^k(T\pi s)=T^{k+1}\pi s\in I_{s_{k+1}}=I_{(\sigma s)_k}$, así que $T\pi s=\pi\sigma s$. $\blacksquare$
+**Demostración · [Teorema 10.23](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-semi).** Sea $J(s_0\dots s_n)=\{y:T^k y\in I_{s_k},\,k\le n\}$. Se cumple $J(s_0\dots s_n)=I_{s_0}\cap T^{-1}\big(J(s_1\dots s_n)\big)$. Como $T$ lleva $I_{s_0}$ linealmente sobre $[0,1]$ con pendiente $\pm2$, por inducción es un intervalo cerrado de longitud $2^{-(n+1)}$. Están encajados, así que su intersección es un único punto: ese es $\pi(s)$. *Continua:* si $s,t$ coinciden hasta $n$, $\pi(s),\pi(t)$ están en el mismo intervalo de longitud $2^{-(n+1)}$. *Sobreyectiva:* dado $y$, elige $s_k$ con $T^k y\in I_{s_k}$; entonces $\pi(s)=y$. *Conmuta:* $T^k(T\pi s)=T^{k+1}\pi s\in I_{s_{k+1}}=I_{(\sigma s)_k}$, así que $T\pi s=\pi\sigma s$.
 
 ∎
 
@@ -397,19 +397,19 @@ En 1975, Tien-Yien Li y James Yorke publicaron en *American Mathematical Monthly
 
 **Lema 10.24** (cubrirse da un punto fijo). Sea $I$ un intervalo cerrado y $f$ continua en $I$ con $f(I)\supseteq I$. Entonces $f$ tiene un punto fijo en $I$.
 
-**Demostración · [Lema 10.24](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l1).** Sea $I=[a,b]$. Hay $c,d\in I$ con $f(c)=a\le c$ y $f(d)=b\ge d$. Entonces $f(x)-x$ es $\le0$ en $c$ y $\ge0$ en $d$, y por el valor intermedio se anula entre ellos. $\blacksquare$
+**Demostración · [Lema 10.24](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l1).** Sea $I=[a,b]$. Hay $c,d\in I$ con $f(c)=a\le c$ y $f(d)=b\ge d$. Entonces $f(x)-x$ es $\le0$ en $c$ y $\ge0$ en $d$, y por el valor intermedio se anula entre ellos.
 
 ∎
 
 **Lema 10.25** (recortar para cubrir justo). Si $K,L$ son intervalos cerrados y $f(K)\supseteq L$, existe un intervalo cerrado $K'\subseteq K$ con $f(K')=L$.
 
-**Demostración · [Lema 10.25](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l2).** Sea $L=[c,d]$ (si $c=d$, basta un punto). Toma $a',b'\in K$ con $f(a')=c$, $f(b')=d$, y supón $a'<b'$ (el otro caso es simétrico). Sea $u=\sup\{x\in[a',b']:f(x)=c\}$ y $v=\inf\{x\in[u,b']:f(x)=d\}$. Entonces $f(u)=c$, $f(v)=d$, así que por el valor intermedio $f([u,v])\supseteq L$. Si algún $x\in(u,v)$ tuviera $f(x)>d$, habría un punto con valor $d$ antes de $v$; si tuviera $f(x)<c$, habría uno con valor $c$ después de $u$. Ambos contradicen la elección. Luego $f([u,v])=L$. $\blacksquare$
+**Demostración · [Lema 10.25](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l2).** Sea $L=[c,d]$ (si $c=d$, basta un punto). Toma $a',b'\in K$ con $f(a')=c$, $f(b')=d$, y supón $a'<b'$ (el otro caso es simétrico). Sea $u=\sup\{x\in[a',b']:f(x)=c\}$ y $v=\inf\{x\in[u,b']:f(x)=d\}$. Entonces $f(u)=c$, $f(v)=d$, así que por el valor intermedio $f([u,v])\supseteq L$. Si algún $x\in(u,v)$ tuviera $f(x)>d$, habría un punto con valor $d$ antes de $v$; si tuviera $f(x)<c$, habría uno con valor $c$ después de $u$. Ambos contradicen la elección. Luego $f([u,v])=L$.
 
 ∎
 
 **Lema 10.26** (un lazo de intervalos da un punto periódico). Sean $I_0,\dots,I_{n-1}$ intervalos cerrados con $I_n=I_0$ y $f(I_i)\supseteq I_{i+1}$ para $i<n$. Existe $x\in I_0$ con $f^n x=x$ y $f^i x\in I_i$ para $i<n$.
 
-**Demostración · [Lema 10.26](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l3).** Define hacia atrás $K_n=I_0$ y, para $i=n-1,\dots,0$, un $K_i\subseteq I_i$ con $f(K_i)=K_{i+1}$: existe por el [Lema 10.25](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l2) porque $f(I_i)\supseteq I_{i+1}\supseteq K_{i+1}$. Entonces $f^n(K_0)=I_0\supseteq K_0$, y el [Lema 10.24](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l1) aplicado a $f^n$ da $x\in K_0$ con $f^n x=x$. Además $f^i x\in K_i\subseteq I_i$. $\blacksquare$
+**Demostración · [Lema 10.26](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l3).** Define hacia atrás $K_n=I_0$ y, para $i=n-1,\dots,0$, un $K_i\subseteq I_i$ con $f(K_i)=K_{i+1}$: existe por el [Lema 10.25](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l2) porque $f(I_i)\supseteq I_{i+1}\supseteq K_{i+1}$. Entonces $f^n(K_0)=I_0\supseteq K_0$, y el [Lema 10.24](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l1) aplicado a $f^n$ da $x\in K_0$ con $f^n x=x$. Además $f^i x\in K_i\subseteq I_i$.
 
 ∎
 
@@ -417,7 +417,7 @@ En 1975, Tien-Yien Li y James Yorke publicaron en *American Mathematical Monthly
 
 **Demostración · [Teorema 10.27](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-periodo3).** Sean $a<b<c$ los puntos de la órbita. $f$ los permuta cíclicamente: $a\to b\to c\to a$ o $a\to c\to b\to a$. El segundo caso es el primero visto en el espejo $x\mapsto-x$, así que basta $f(a)=b$, $f(b)=c$, $f(c)=a$. Sean $A=[a,b]$ y $B=[b,c]$. Como $f(a)=b$ y $f(b)=c$, $f(A)\supseteq B$. Como $f(b)=c$ y $f(c)=a$, $f(B)\supseteq[a,c]=A\cup B$. Es decir, $A$ cubre a $B$, y $B$ cubre a $A$ y a sí mismo.
 
-**$n=1$:** $B$ cubre a $B$: hay punto fijo. **$n=2$:** el lazo $A\to B\to A$ da $x\in A$ con $f^2x=x$ y $fx\in B$. Si $fx=x$, sería $x\in A\cap B=\{b\}$, que no es fijo; luego el período es $2$. **$n=3$:** es la órbita dada. **$n\ge4$:** el lazo $I_0=\dots=I_{n-2}=B$, $I_{n-1}=A$, $I_n=B$ (usa $B\to B$, $n-2$ veces; $B\to A$ y $A\to B$) da $x$ con $f^n x=x$, $f^i x\in B$ para $i\le n-2$ y $f^{n-1}x\in A$. Falta ver que el período no es menor. Si $x$ tuviera período $m<n$, como $m$ divide a $n$, $m\le n/2\le n-2$, así que $f^{n-1}x=f^j x$ para algún $j\le m-1\le n-2$, y por tanto está en $B$. Entonces $f^{n-1}x\in A\cap B=\{b\}$ y $x=f^n x=f(b)=c$. Pero entonces $fx=a\notin B$, aunque $1\le n-2$. Contradicción. $\blacksquare$
+**$n=1$:** $B$ cubre a $B$: hay punto fijo. **$n=2$:** el lazo $A\to B\to A$ da $x\in A$ con $f^2x=x$ y $fx\in B$. Si $fx=x$, sería $x\in A\cap B=\{b\}$, que no es fijo; luego el período es $2$. **$n=3$:** es la órbita dada. **$n\ge4$:** el lazo $I_0=\dots=I_{n-2}=B$, $I_{n-1}=A$, $I_n=B$ (usa $B\to B$, $n-2$ veces; $B\to A$ y $A\to B$) da $x$ con $f^n x=x$, $f^i x\in B$ para $i\le n-2$ y $f^{n-1}x\in A$. Falta ver que el período no es menor. Si $x$ tuviera período $m<n$, como $m$ divide a $n$, $m\le n/2\le n-2$, así que $f^{n-1}x=f^j x$ para algún $j\le m-1\le n-2$, y por tanto está en $B$. Entonces $f^{n-1}x\in A\cap B=\{b\}$ y $x=f^n x=f(b)=c$. Pero entonces $fx=a\notin B$, aunque $1\le n-2$. Contradicción.
 
 ∎
 

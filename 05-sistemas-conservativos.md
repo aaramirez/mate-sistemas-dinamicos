@@ -35,7 +35,7 @@ La última condición es imprescindible: sin ella, $E\equiv0$ haría conservativ
 
 **Proposición 5.3** (el criterio de la derivada). $E$ es constante a lo largo de las soluciones si y solo si $\nabla E(\mathbf x)\cdot\mathbf f(\mathbf x)=0$ en todo $U$. En ese caso cada órbita está contenida en un **conjunto de nivel** (*level set*) $\{E=c\}$.
 
-**Demostración · [Proposición 5.3](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-derivada).** Por la regla de la cadena ([cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/04-gradiente-y-regla-de-la-cadena.html)), si $\mathbf x(t)$ es solución, $\frac d{dt}E(\mathbf x(t))=\nabla E(\mathbf x(t))\cdot\mathbf f(\mathbf x(t))$. Si el producto es cero en todo $U$, la derivada es cero y $E(\mathbf x(t))$ es constante. Recíprocamente, si $E(\mathbf x(t))$ es constante, la derivada en $t=0$ de la solución que sale de $\mathbf x$ da $\nabla E(\mathbf x)\cdot\mathbf f(\mathbf x)=0$. $\blacksquare$
+**Demostración · [Proposición 5.3](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-derivada).** Por la regla de la cadena ([cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/04-gradiente-y-regla-de-la-cadena.html)), si $\mathbf x(t)$ es solución, $\frac d{dt}E(\mathbf x(t))=\nabla E(\mathbf x(t))\cdot\mathbf f(\mathbf x(t))$. Si el producto es cero en todo $U$, la derivada es cero y $E(\mathbf x(t))$ es constante. Recíprocamente, si $E(\mathbf x(t))$ es constante, la derivada en $t=0$ de la solución que sale de $\mathbf x$ da $\nabla E(\mathbf x)\cdot\mathbf f(\mathbf x)=0$.
 
 ∎
 
@@ -65,7 +65,7 @@ Un sistema conservativo tiene una limitación estricta, que la analogía del map
 
 **Teorema 5.4** (no hay atractores). Sea $E$ una cantidad conservada de $\mathbf x'=\mathbf f(\mathbf x)$ y sea $\Gamma$ un punto fijo o una órbita periódica. No existe un abierto de condiciones iniciales cuyas órbitas tiendan todas a $\Gamma$ cuando $t\to\infty$. En particular, un sistema conservativo no tiene puntos fijos asintóticamente estables.
 
-**Demostración · [Teorema 5.4](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-sin-atractores).** Supón que $W$ es un abierto y que $\operatorname{dist}(\varphi_t(\mathbf x),\Gamma)\to0$ para todo $\mathbf x\in W$. $E$ es constante en $\Gamma$ (es un punto o una sola órbita), con valor $c$, y $\Gamma$ es compacto, así que $E$ es uniformemente continua en un entorno compacto de $\Gamma$. Por lo tanto $E(\varphi_t\mathbf x)\to c$. Como $E(\varphi_t\mathbf x)=E(\mathbf x)$ para todo $t$, resulta $E(\mathbf x)=c$ en todo $W$: $E$ sería constante en un abierto, contra la definición. Si $\mathbf x^*$ fuera asintóticamente estable, un entorno suyo sería ese abierto. $\blacksquare$
+**Demostración · [Teorema 5.4](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-sin-atractores).** Supón que $W$ es un abierto y que $\operatorname{dist}(\varphi_t(\mathbf x),\Gamma)\to0$ para todo $\mathbf x\in W$. $E$ es constante en $\Gamma$ (es un punto o una sola órbita), con valor $c$, y $\Gamma$ es compacto, así que $E$ es uniformemente continua en un entorno compacto de $\Gamma$. Por lo tanto $E(\varphi_t\mathbf x)\to c$. Como $E(\varphi_t\mathbf x)=E(\mathbf x)$ para todo $t$, resulta $E(\mathbf x)=c$ en todo $W$: $E$ sería constante en un abierto, contra la definición. Si $\mathbf x^*$ fuera asintóticamente estable, un entorno suyo sería ese abierto.
 
 ∎
 
@@ -87,7 +87,7 @@ Toma $\mathbf x_0\in W$, $\mathbf x_0\ne\mathbf x^*$, y $c=E(\mathbf x_0)\in(E(\
 
 Cerca de $\mathbf y\in C$, los puntos $\varphi_\tau\mathbf y$ con $\lvert\tau\rvert$ pequeño están en $K$ (porque $E$ se conserva) y, como $\mathbf f(\mathbf y)\ne0$ es tangente al arco, cubren un entorno de $\mathbf y$ en el arco. Así, **cada órbita contenida en $C$ es abierta en $C$**. Las órbitas reparten $C$ en abiertos disjuntos y $C$ es conexo: $C$ es una sola órbita.
 
-Falta ver que es periódica. Los conjuntos $A_n=\{\varphi_t\mathbf x_0:\lvert t\rvert<n\}$ son abiertos en $C$ (por el argumento anterior), crecen y cubren $C$. Como $C$ es compacto, $C=A_N$ para algún $N$. Entonces $\varphi_{2N}\mathbf x_0\in C=A_N$, es decir $\varphi_{2N}\mathbf x_0=\varphi_s\mathbf x_0$ con $\lvert s\rvert<N$, y la órbita tiene período $2N-s>0$. $\blacksquare$
+Falta ver que es periódica. Los conjuntos $A_n=\{\varphi_t\mathbf x_0:\lvert t\rvert<n\}$ son abiertos en $C$ (por el argumento anterior), crecen y cubren $C$. Como $C$ es compacto, $C=A_N$ para algún $N$. Entonces $\varphi_{2N}\mathbf x_0\in C=A_N$, es decir $\varphi_{2N}\mathbf x_0=\varphi_s\mathbf x_0$ con $\lvert s\rvert<N$, y la órbita tiene período $2N-s>0$.
 
 ∎
 
@@ -117,7 +117,7 @@ Aquí $q$ es la posición y $p$ el momento; para el péndulo, $q=\theta$, $p=\om
 
 **Corolario 5.9** (silla o centro). Un punto fijo de un sistema hamiltoniano del plano con $\det\operatorname{Hess}H\ne0$ es una silla (si el determinante es negativo) o un centro (si es positivo).
 
-**Demostración · [Corolario 5.9](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-silla-centro).** Con determinante negativo los valores propios son reales de signos opuestos: silla hiperbólica ([cap. 4](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html)). Con determinante positivo, el Hessiano es definido y, por Taylor ([extremos](https://aaramirez.github.io/mate-calculo-varias-variables/05-taylor-y-extremos.html)), $H$ tiene un extremo estricto y aislado en ese punto, que además es un punto crítico aislado. Aplica el [Teorema 5.6](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-centro-energia). $\blacksquare$
+**Demostración · [Corolario 5.9](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-silla-centro).** Con determinante negativo los valores propios son reales de signos opuestos: silla hiperbólica ([cap. 4](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html)). Con determinante positivo, el Hessiano es definido y, por Taylor ([extremos](https://aaramirez.github.io/mate-calculo-varias-variables/05-taylor-y-extremos.html)), $H$ tiene un extremo estricto y aislado en ese punto, que además es un punto crítico aislado. Aplica el [Teorema 5.6](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-centro-energia).
 
 ∎
 
@@ -137,7 +137,7 @@ $$
 \det(I+hA+o(h))=(1+ha_{11})(1+ha_{22})-h^2a_{12}a_{21}+o(h)=1+h\,\text{tr}\,A+o(h).
 $$
 
-Luego $\frac d{dt}\det J=\text{tr}A\,\det J=\operatorname{div}\mathbf f(\varphi_t\mathbf x)\det J$. Integrando con $\det J(0)=1$ queda $\det J=\exp\int_0^t\operatorname{div}\mathbf f(\varphi_s\mathbf x)\,ds>0$, y con ello [(5.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#eq:sd05-liouville). Para un hamiltoniano, $\operatorname{div}\mathbf f=\partial_q H_p-\partial_p H_q=0$. $\blacksquare$
+Luego $\frac d{dt}\det J=\text{tr}A\,\det J=\operatorname{div}\mathbf f(\varphi_t\mathbf x)\det J$. Integrando con $\det J(0)=1$ queda $\det J=\exp\int_0^t\operatorname{div}\mathbf f(\varphi_s\mathbf x)\,ds>0$, y con ello [(5.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#eq:sd05-liouville). Para un hamiltoniano, $\operatorname{div}\mathbf f=\partial_q H_p-\partial_p H_q=0$.
 
 ∎
 
@@ -285,7 +285,7 @@ Para $R(x,y)=(x,-y)$ la condición dice que $f_1$ es impar en $y$ y $f_2$ es par
 
 **Proposición 5.12** (la película al revés). Si el sistema es reversible y $\mathbf x(t)$ es solución, entonces $\mathbf y(t)=R\,\mathbf x(-t)$ también. En términos del flujo, $\varphi_t(R\mathbf x)=R\,\varphi_{-t}(\mathbf x)$.
 
-**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-simetria).** $\mathbf y'(t)=-R\,\mathbf x'(-t)=-R\,\mathbf f(\mathbf x(-t))=\mathbf f(R\,\mathbf x(-t))=\mathbf f(\mathbf y(t))$. La segunda fórmula sale de comparar las condiciones iniciales y usar la unicidad. $\blacksquare$
+**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-simetria).** $\mathbf y'(t)=-R\,\mathbf x'(-t)=-R\,\mathbf f(\mathbf x(-t))=\mathbf f(R\,\mathbf x(-t))=\mathbf f(\mathbf y(t))$. La segunda fórmula sale de comparar las condiciones iniciales y usar la unicidad.
 
 ∎
 
@@ -305,7 +305,7 @@ $$
 
 Elige $\rho_0$ tal que, si $0<\rho<\rho_0$, sea $\theta'<-\nu/2$ y $\lvert\rho'/\theta'\rvert\le\rho$. Entonces $\theta$ decrece y $\rho$, como función de $\theta$, cumple $\lvert d\rho/d\theta\rvert\le\rho$: al girar un ángulo $\alpha$ crece a lo sumo $e^{\alpha}$ veces. Toma $\mathbf p_0$ en el semieje $x>0$ con $\rho<\rho_0e^{-2\pi}$. Su órbita gira $\pi$ sin salir del disco de radio $\rho_0$ y llega en un tiempo $T>0$ a un punto $\mathbf p_1$ del semieje $x<0$.
 
-Ahora usa la simetría: $\mathbf p_0$ y $\mathbf p_1$ están sobre el eje, así que $R\mathbf p_i=\mathbf p_i$. Por la [Proposición 5.12](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-simetria), $\varphi_T(\mathbf p_1)=\varphi_T(R\mathbf p_1)=R\,\varphi_{-T}(\mathbf p_1)=R\,\mathbf p_0=\mathbf p_0$. Entonces $\varphi_{2T}(\mathbf p_0)=\mathbf p_0$: la órbita es periódica. Y toda órbita que empieza con $\rho<\rho_0e^{-4\pi}$ cruza el semieje $x>0$ antes de girar $2\pi$, todavía con $\rho<\rho_0e^{-2\pi}$, de modo que es una de esas. $\blacksquare$
+Ahora usa la simetría: $\mathbf p_0$ y $\mathbf p_1$ están sobre el eje, así que $R\mathbf p_i=\mathbf p_i$. Por la [Proposición 5.12](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-simetria), $\varphi_T(\mathbf p_1)=\varphi_T(R\mathbf p_1)=R\,\varphi_{-T}(\mathbf p_1)=R\,\mathbf p_0=\mathbf p_0$. Entonces $\varphi_{2T}(\mathbf p_0)=\mathbf p_0$: la órbita es periódica. Y toda órbita que empieza con $\rho<\rho_0e^{-4\pi}$ cruza el semieje $x>0$ antes de girar $2\pi$, todavía con $\rho<\rho_0e^{-2\pi}$, de modo que es una de esas.
 
 ∎
 
@@ -338,7 +338,7 @@ $$
 T=4\int_0^{\theta_0}\frac{d\theta}{2\sqrt{k^2-\operatorname{sen}^2(\theta/2)}} .
 $$
 
-Sustituye $\operatorname{sen}\frac\theta2=k\operatorname{sen}u$, con $u\in[0,\tfrac\pi2]$. Entonces $\tfrac12\cos\frac\theta2\,d\theta=k\cos u\,du$, es decir $d\theta=\dfrac{2k\cos u\,du}{\sqrt{1-k^2\operatorname{sen}^2u}}$, y el denominador es $2k\cos u$. El cociente es $\dfrac{du}{\sqrt{1-k^2\operatorname{sen}^2u}}$: queda $T=4K(k)$. Si $k\to0$, el integrando tiende a $1$ uniformemente y $T\to4\cdot\frac\pi2=2\pi$. Si $k\to1$, el integrando crece hacia $1/\cos u$, cuya integral diverge; por convergencia monótona $T\to\infty$. $\blacksquare$
+Sustituye $\operatorname{sen}\frac\theta2=k\operatorname{sen}u$, con $u\in[0,\tfrac\pi2]$. Entonces $\tfrac12\cos\frac\theta2\,d\theta=k\cos u\,du$, es decir $d\theta=\dfrac{2k\cos u\,du}{\sqrt{1-k^2\operatorname{sen}^2u}}$, y el denominador es $2k\cos u$. El cociente es $\dfrac{du}{\sqrt{1-k^2\operatorname{sen}^2u}}$: queda $T=4K(k)$. Si $k\to0$, el integrando tiende a $1$ uniformemente y $T\to4\cdot\frac\pi2=2\pi$. Si $k\to1$, el integrando crece hacia $1/\cos u$, cuya integral diverge; por convergencia monótona $T\to\infty$.
 
 ∎
 
@@ -358,7 +358,7 @@ La separatriz es una de las pocas órbitas que se escriben con funciones element
 
 **Proposición 5.15** (la separatriz explícita). Las soluciones de energía $E=1$ con $\theta(0)=0$ son $\theta(t)=\pm(4\arctan e^{t}-\pi)$, con $\omega(t)=\pm2\operatorname{sech}t$.
 
-**Demostración · [Proposición 5.15](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-separatriz).** Con $E=1$, $\omega^2=2(1+\cos\theta)=4\cos^2\frac\theta2$. Toma $\omega=2\cos\frac\theta2$ y verifica $\theta=4\arctan e^t-\pi$: derivando, $\theta'=\dfrac{4e^t}{1+e^{2t}}=2\operatorname{sech}t$. Con $\alpha=\arctan e^t$, $\cos\frac\theta2=\cos(2\alpha-\tfrac\pi2)=\operatorname{sen}2\alpha=\dfrac{2e^t}{1+e^{2t}}=\operatorname{sech}t$. Así $\theta'=2\cos\frac\theta2=\omega$, y de $\omega=2\operatorname{sech}t$, $\omega'=-2\operatorname{sech}t\tanh t=-\operatorname{sen}\theta$, como debe. La otra rama es la imagen por $(\theta,\omega)\mapsto(-\theta,-\omega)$. $\blacksquare$
+**Demostración · [Proposición 5.15](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-separatriz).** Con $E=1$, $\omega^2=2(1+\cos\theta)=4\cos^2\frac\theta2$. Toma $\omega=2\cos\frac\theta2$ y verifica $\theta=4\arctan e^t-\pi$: derivando, $\theta'=\dfrac{4e^t}{1+e^{2t}}=2\operatorname{sech}t$. Con $\alpha=\arctan e^t$, $\cos\frac\theta2=\cos(2\alpha-\tfrac\pi2)=\operatorname{sen}2\alpha=\dfrac{2e^t}{1+e^{2t}}=\operatorname{sech}t$. Así $\theta'=2\cos\frac\theta2=\omega$, y de $\omega=2\operatorname{sech}t$, $\omega'=-2\operatorname{sech}t\tanh t=-\operatorname{sen}\theta$, como debe. La otra rama es la imagen por $(\theta,\omega)\mapsto(-\theta,-\omega)$.
 
 ∎
 
@@ -390,7 +390,7 @@ Los puntos fijos son $(0,0)$, silla, y $(\pm1,0)$, centros por el [Teorema 5.6](
 
 **Proposición 5.18** (las dos homoclínicas). En el doble pozo sin rozamiento, $x(t)=\pm\sqrt2\operatorname{sech}t$, $y(t)=x'(t)=\mp\sqrt2\operatorname{sech}t\tanh t$ son dos órbitas homoclínicas del origen.
 
-**Demostración · [Proposición 5.18](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-pozo).** Con $x=\sqrt2\operatorname{sech}t$, $x''=\sqrt2\operatorname{sech}t\,(\tanh^2t-\operatorname{sech}^2t)=\sqrt2\operatorname{sech}t\,(1-2\operatorname{sech}^2t)=x-x^3$, porque $x^3=2\sqrt2\operatorname{sech}^3t$. Luego $(x,x')$ es solución, con $x,x'\to0$ si $t\to\pm\infty$, así que es homoclínica. La otra es su imagen por $(x,y)\mapsto(-x,-y)$, que también es simetría del sistema. $\blacksquare$
+**Demostración · [Proposición 5.18](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-pozo).** Con $x=\sqrt2\operatorname{sech}t$, $x''=\sqrt2\operatorname{sech}t\,(\tanh^2t-\operatorname{sech}^2t)=\sqrt2\operatorname{sech}t\,(1-2\operatorname{sech}^2t)=x-x^3$, porque $x^3=2\sqrt2\operatorname{sech}^3t$. Luego $(x,x')$ es solución, con $x,x'\to0$ si $t\to\pm\infty$, así que es homoclínica. La otra es su imagen por $(x,y)\mapsto(-x,-y)$, que también es simetría del sistema.
 
 ∎
 

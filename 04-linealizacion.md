@@ -40,7 +40,7 @@ $$
 
 En nodos y focos, $\tau<0$ da estabilidad y $\tau>0$ inestabilidad.
 
-**Demostración · [Proposición 4.1](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#sd04-clasif).** Todo sale de [(4.1)](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#eq:sd04-caract). Si $\Delta<0$, el discriminante $\tau^2-4\Delta$ es positivo y el producto de las raíces es negativo. Si $\Delta>0$ y las raíces son reales, tienen el mismo signo (su producto es positivo), que es el de su suma $\tau$. Si el discriminante es negativo, las raíces son $\tau/2\pm i\sqrt{4\Delta-\tau^2}/2$. Si $\Delta=0$, $\lambda=0$ es raíz y existe $\mathbf v\ne0$ con $A\mathbf v=0$: toda la recta $\mathbb R\mathbf v$ son puntos fijos. $\blacksquare$
+**Demostración · [Proposición 4.1](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#sd04-clasif).** Todo sale de [(4.1)](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#eq:sd04-caract). Si $\Delta<0$, el discriminante $\tau^2-4\Delta$ es positivo y el producto de las raíces es negativo. Si $\Delta>0$ y las raíces son reales, tienen el mismo signo (su producto es positivo), que es el de su suma $\tau$. Si el discriminante es negativo, las raíces son $\tau/2\pm i\sqrt{4\Delta-\tau^2}/2$. Si $\Delta=0$, $\lambda=0$ es raíz y existe $\mathbf v\ne0$ con $A\mathbf v=0$: toda la recta $\mathbb R\mathbf v$ son puntos fijos.
 
 ∎
 
@@ -221,7 +221,7 @@ $$
 Por [(4.2)](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#eq:sd04-taylor) hay $\delta>0$ con $|\mathbf r(\mathbf u)|\le|\mathbf u|/(4\mu_M)$ si $|\mathbf u|\le\delta$; allí $V'\le-|\mathbf u|^2/2\le-V/(2\mu_M)$. Sea $c=\mu_m\delta^2$: el conjunto $\{V\le c\}$ está dentro del disco $|\mathbf u|\le\delta$. Una solución que empieza en él no puede salir, porque $V$ no crece mientras está dentro; en consecuencia existe para todo $t\ge0$. Integrando, $V(t)\le V(0)e^{-t/(2\mu_M)}$, y entonces
 
 $$
-|\mathbf u(t)|\le\sqrt{\mu_M/\mu_m}\;|\mathbf u(0)|\,e^{-t/(4\mu_M)} .\qquad\blacksquare
+|\mathbf u(t)|\le\sqrt{\mu_M/\mu_m}\;|\mathbf u(0)|\,e^{-t/(4\mu_M)} .
 $$
 
 ∎
@@ -252,7 +252,7 @@ $$
 
 y de modo simétrico $h(x)=-\delta e^{aT_-(x)}$ para $x<0$, con $T_-(x)=\int_{-\delta}^xds/f(s)$. Como $a<0$ y $T\to\infty$, $h$ es continua en $0$. Fuera de $0$ es derivable con $h'(x)=a\,h(x)/f(x)>0$, porque $ah$ y $f$ tienen el mismo signo. Así $h$ es estrictamente creciente, con $h(\pm\delta)=\pm\delta$: es un homeomorfismo de $[-\delta,\delta]$.
 
-Conjugación: para $t\ge0$ y $x>0$, la solución desde $x$ sigue en $(0,\delta]$ y el tiempo desde $\delta$ hasta $\varphi_t(x)$ es $T(x)+t$. Luego $h(\varphi_t(x))=\delta e^{a(T(x)+t)}=e^{at}h(x)$. Con $x<0$ es igual, y para $t<0$ vale mientras la órbita siga en el intervalo. $\blacksquare$
+Conjugación: para $t\ge0$ y $x>0$, la solución desde $x$ sigue en $(0,\delta]$ y el tiempo desde $\delta$ hasta $\varphi_t(x)$ es $T(x)+t$. Luego $h(\varphi_t(x))=\delta e^{a(T(x)+t)}=e^{at}h(x)$. Con $x<0$ es igual, y para $t<0$ vale mientras la órbita siga en el intervalo.
 
 ∎
 
@@ -292,7 +292,7 @@ $$
 \rho\rho'=a\rho^4\ \Rightarrow\ \rho'=a\rho^3,\qquad\theta'=1 .
 $$
 
-Se separan variables: $\rho(t)=\rho_0/\sqrt{1-2a\rho_0^2t}$. Si $a<0$, $\rho\to0$ con $\theta$ creciendo sin parar (espiral hacia dentro). Si $a=0$, $\rho=\rho_0$. Si $a>0$, $\rho$ crece y escapa a infinito en $t^*=1/(2a\rho_0^2)$. $\blacksquare$
+Se separan variables: $\rho(t)=\rho_0/\sqrt{1-2a\rho_0^2t}$. Si $a<0$, $\rho\to0$ con $\theta$ creciendo sin parar (espiral hacia dentro). Si $a=0$, $\rho=\rho_0$. Si $a>0$, $\rho$ crece y escapa a infinito en $t^*=1/(2a\rho_0^2)$.
 
 ∎
 
@@ -346,7 +346,7 @@ Como las órbitas no se cruzan ([cap. 1](https://aaramirez.github.io/mate-sistem
 
 **Proposición 4.17** (las cuencas son abiertas e invariantes). $B(\mathbf x^*)$ es un conjunto abierto e invariante.
 
-**Demostración · [Proposición 4.17](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#sd04-abierta).** Invariante: $\varphi_t(\varphi_s\mathbf x)=\varphi_{t+s}\mathbf x$, así que el límite en $t\to\infty$ no cambia. Abierta: por la estabilidad asintótica hay un disco $D$ alrededor de $\mathbf x^*$ contenido en $B(\mathbf x^*)$. Si $\mathbf x\in B(\mathbf x^*)$, hay $T$ con $\varphi_T(\mathbf x)$ en el interior de $D$. Como $\varphi_T$ es continua respecto de la condición inicial, $\varphi_T(\mathbf y)\in D$ para todo $\mathbf y$ cerca de $\mathbf x$, y entonces $\mathbf y\in B(\mathbf x^*)$. $\blacksquare$
+**Demostración · [Proposición 4.17](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#sd04-abierta).** Invariante: $\varphi_t(\varphi_s\mathbf x)=\varphi_{t+s}\mathbf x$, así que el límite en $t\to\infty$ no cambia. Abierta: por la estabilidad asintótica hay un disco $D$ alrededor de $\mathbf x^*$ contenido en $B(\mathbf x^*)$. Si $\mathbf x\in B(\mathbf x^*)$, hay $T$ con $\varphi_T(\mathbf x)$ en el interior de $D$. Como $\varphi_T$ es continua respecto de la condición inicial, $\varphi_T(\mathbf y)\in D$ para todo $\mathbf y$ cerca de $\mathbf x$, y entonces $\mathbf y\in B(\mathbf x^*)$.
 
 ∎
 

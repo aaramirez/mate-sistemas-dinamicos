@@ -35,7 +35,7 @@ No cualquier punto puede bifurcar. La siguiente proposición dice dónde no hace
 
 **Proposición 3.2** (los puntos fijos simples persisten). Sean $f$ de clase $C^1$ y $I=[-M,M]$. Si todos los ceros de $f(\cdot,r_0)$ en $I$ cumplen $f_x\neq0$ y además $f(\pm M,r_0)\neq0$, entonces, para $r$ cerca de $r_0$, $f(\cdot,r)$ tiene en $I$ la misma cantidad de ceros, cada uno cerca de uno original y con el mismo signo de $f_x$.
 
-**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hiperbolico).** Los ceros simples son aislados y, como $I$ es compacto, hay una cantidad finita: $x_1,\dots,x_n$. Por el [teorema de la función implícita](https://aaramirez.github.io/mate-calculo-varias-variables/06-implicita-e-inversa.html), cerca de cada $(x_i,r_0)$ los ceros forman una curva continua $x=X_i(r)$, única en un entorno pequeño $J_i$, y por continuidad $f_x(X_i(r),r)$ conserva el signo. Fuera de $\bigcup J_i$, en el conjunto compacto restante de $I$, $|f(x,r_0)|$ tiene un mínimo positivo (los extremos $\pm M$ no son ceros), y por continuidad uniforme $f(x,r)$ sigue sin anularse para $r$ cercano. Quedan exactamente $n$ ceros. $\blacksquare$
+**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hiperbolico).** Los ceros simples son aislados y, como $I$ es compacto, hay una cantidad finita: $x_1,\dots,x_n$. Por el [teorema de la función implícita](https://aaramirez.github.io/mate-calculo-varias-variables/06-implicita-e-inversa.html), cerca de cada $(x_i,r_0)$ los ceros forman una curva continua $x=X_i(r)$, única en un entorno pequeño $J_i$, y por continuidad $f_x(X_i(r),r)$ conserva el signo. Fuera de $\bigcup J_i$, en el conjunto compacto restante de $I$, $|f(x,r_0)|$ tiene un mínimo positivo (los extremos $\pm M$ no son ceros), y por continuidad uniforme $f(x,r)$ sigue sin anularse para $r$ cercano. Quedan exactamente $n$ ceros.
 
 ∎
 
@@ -69,7 +69,7 @@ La idea es resolver al revés: como $f$ depende de verdad de $r$, en lugar de de
 
 Como $R''(x_0)\neq0$, $R'$ cambia de signo en $x_0$: $R$ es estrictamente monótona a cada lado y tiene en $x_0$ un extremo estricto, un mínimo si $-2a/b>0$ y un máximo si es negativo. Por el valor intermedio, cada $r$ cercano a $r_0$ del lado del recorrido de $R$ se toma exactamente dos veces, en $x_-<x_0<x_+$; del otro lado, nunca. Ese lado es el de $(r-r_0)$ con el signo de $-a/b$, es decir $(r-r_0)ab<0$.
 
-Estabilidad: de la primera derivada, $f_x(x,R(x))=-f_r(x,R(x))\,R'(x)$. Cerca del punto, $f_r$ tiene el signo constante de $b$ y $R'$ tiene signos opuestos a cada lado de $x_0$: un punto fijo tiene $f_x<0$ (estable) y el otro $f_x>0$ (inestable). En $r=r_0$, $f(x,r_0)=a(x-x_0)^2+o((x-x_0)^2)$ no cambia de signo: es semiestable. La fórmula de $x^*_\pm$ sale de $R(x)-r_0\approx-(a/b)(x-x_0)^2$. $\blacksquare$
+Estabilidad: de la primera derivada, $f_x(x,R(x))=-f_r(x,R(x))\,R'(x)$. Cerca del punto, $f_r$ tiene el signo constante de $b$ y $R'$ tiene signos opuestos a cada lado de $x_0$: un punto fijo tiene $f_x<0$ (estable) y el otro $f_x>0$ (inestable). En $r=r_0$, $f(x,r_0)=a(x-x_0)^2+o((x-x_0)^2)$ no cambia de signo: es semiestable. La fórmula de $x^*_\pm$ sale de $R(x)-r_0\approx-(a/b)(x-x_0)^2$.
 
 ∎
 
@@ -86,7 +86,7 @@ Pasado el valor crítico no queda ningún punto fijo, pero el sistema no lo olvi
 **Demostración · [Proposición 3.5](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-cuello).** Como $x'>0$, se puede medir el tiempo en función de $x$: $dt=dx/(r+x^2)$. Entonces
 
 $$
-T=\int_{-\infty}^{\infty}\frac{dx}{r+x^2}=\frac1{\sqrt r}\Big[\arctan\frac{x}{\sqrt r}\Big]_{-\infty}^{\infty}=\frac{\pi}{\sqrt r}.\qquad\blacksquare
+T=\int_{-\infty}^{\infty}\frac{dx}{r+x^2}=\frac1{\sqrt r}\Big[\arctan\frac{x}{\sqrt r}\Big]_{-\infty}^{\infty}=\frac{\pi}{\sqrt r}.
 $$
 
 ∎
@@ -111,7 +111,7 @@ Entonces cerca del punto hay exactamente dos ramas de equilibrios: $x=x_0$ y $x=
 
 **Demostración · [Teorema 3.7](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-tc).** Tomemos $x_0=0$ y $r_0=0$. Como $f(0,r)=0$, se puede sacar un factor $x$: $f(x,r)=x\,g(x,r)$, con $g(x,r)=\int_0^1f_x(tx,r)\,dt$, de clase $C^1$. Además $g(0,0)=f_x(0,0)=0$, $g_x(0,0)=\int_0^1 t f_{xx}\,dt=a$ y $g_r(0,0)=b$. Los equilibrios son $x=0$ o $g=0$. Como $g_x=a\neq0$, la función implícita da $x=X(r)$ única con $g(X(r),r)=0$, y $X'(0)=-g_r/g_x=-b/a\neq0$: para $r\neq0$, $X(r)\neq0$.
 
-Estabilidad. En $x=0$: $f_x(0,r)=g(0,r)=br+o(r)$. En $x=X(r)$: $f_x=g+x\,g_x=X(r)\,g_x(X(r),r)$, que es $(-br/a)\cdot a+o(r)=-br+o(r)$. Los dos signos son opuestos, y se dan vuelta al cruzar $r=0$. $\blacksquare$
+Estabilidad. En $x=0$: $f_x(0,r)=g(0,r)=br+o(r)$. En $x=X(r)$: $f_x=g+x\,g_x=X(r)\,g_x(X(r),r)$, que es $(-br/a)\cdot a+o(r)=-br+o(r)$. Los dos signos son opuestos, y se dan vuelta al cruzar $r=0$.
 
 ∎
 
@@ -135,7 +135,7 @@ Entonces, cerca del punto, los equilibrios son $x=0$ y una curva simétrica $r=R
 
 **Demostración · [Teorema 3.8](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-pf).** Sea $r_0=0$. Como antes, $f=x\,g(x,r)$ con $g=\int_0^1f_x(tx,r)\,dt$, ahora de clase $C^2$ y **par** en $x$ (porque $f_x$ lo es). Se tiene $g(0,0)=0$, $g_r(0,0)=b$, $g_x(0,0)=0$ y $g_{xx}(0,0)=\int_0^1t^2f_{xxx}\,dt=2c$. Como $g_r\neq0$, la ecuación $g=0$ define $r=R(x)$, par porque $g$ lo es, con $R(0)=0$, $R'(0)=0$ y, derivando dos veces, $R''(0)=-g_{xx}/g_r=-2c/b$. De ahí $R(x)=-(c/b)x^2+o(x^2)$: los equilibrios no nulos existen solo del lado $r\,(c/b)<0$, y vienen de a pares $\pm x$.
 
-En el cero, $f_x(0,r)=g(0,r)=br+o(r)$ cambia de signo. En la rama, $f_x=g+x\,g_x=x\,g_x$. Derivando $g(x,R(x))=0$ sale $g_x=-g_rR'(x)=2cx+o(x)$, así que $f_x=2cx^2+o(x^2)$: tiene el signo de $c$. $\blacksquare$
+En el cero, $f_x(0,r)=g(0,r)=br+o(r)$ cambia de signo. En la rama, $f_x=g+x\,g_x=x\,g_x$. Derivando $g(x,R(x))=0$ sale $g_x=-g_rR'(x)=2cx+o(x)$, así que $f_x=2cx^2+o(x^2)$: tiene el signo de $c$.
 
 ∎
 
@@ -168,7 +168,7 @@ Se ve cómo se llega a ellas con $\mu=r-r_0$ y $x$ medido desde $x_0$. Para la s
 - **$rx-x^3$:** si $r\le0$, solo $0$, estable; si $r>0$, $0$ inestable y $\pm\sqrt r$ estables.
 - **$rx+x^3$:** si $r<0$, $0$ estable y $\pm\sqrt{-r}$ inestables; si $r\ge0$, solo $0$, inestable.
 
-**Demostración · [Proposición 3.10](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-normales).** Los equilibrios salen de factorizar, y la estabilidad del signo de $f'$. Silla-nodo: $x^2=-r$, con $f'=2x$. Transcrítica: $x(r-x)=0$, con $f'=r-2x$, que vale $r$ en $0$ y $-r$ en $x=r$. Horquillas: $x(r\mp x^2)=0$, con $f'=r\mp3x^2$, que vale $r$ en $0$ y $-2r$ en $x^2=\pm r$. Cuando $f'=0$ (los casos $r=0$) se mira el signo de $f$: $x^2$ y $-x^2$ no cambian de signo (semiestable); $-x^3$ empuja hacia el cero (estable) y $x^3$ lo aleja (inestable). $\blacksquare$
+**Demostración · [Proposición 3.10](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-normales).** Los equilibrios salen de factorizar, y la estabilidad del signo de $f'$. Silla-nodo: $x^2=-r$, con $f'=2x$. Transcrítica: $x(r-x)=0$, con $f'=r-2x$, que vale $r$ en $0$ y $-r$ en $x=r$. Horquillas: $x(r\mp x^2)=0$, con $f'=r\mp3x^2$, que vale $r$ en $0$ y $-2r$ en $x^2=\pm r$. Cuando $f'=0$ (los casos $r=0$) se mira el signo de $f$: $x^2$ y $-x^2$ no cambian de signo (semiestable); $-x^3$ empuja hacia el cero (estable) y $x^3$ lo aleja (inestable).
 
 ∎
 
@@ -190,7 +190,7 @@ Una horquilla subcrítica sola es un modelo incompleto: deja escapar el estado h
 
 **Proposición 3.11** (las ramas de r x + x³ − x⁵). Los puntos fijos no nulos cumplen $x^2=\tfrac{1\pm\sqrt{1+4r}}2$. Las ramas con $x^2>\tfrac12$ son estables, las de $0<x^2<\tfrac12$ inestables, y $x=0$ es estable si $r<0$. Hay dos sillas-nodo en $r=-\tfrac14$, $x=\pm1/\sqrt2\approx\pm0{,}707107$, y una horquilla subcrítica en $r=0$.
 
-**Demostración · [Proposición 3.11](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hist).** Para $x\neq0$, $f=0$ equivale a $x^4-x^2-r=0$, de donde sale la fórmula en $x^2$. Sobre esas ramas $r=x^4-x^2$, así que $f'=r+3x^2-5x^4=2x^2-4x^4=2x^2(1-2x^2)$: negativa si $x^2>\tfrac12$ y positiva si $x^2<\tfrac12$. En $x=0$, $f'=r$. La curva $r=x^4-x^2$ tiene su mínimo $-\tfrac14$ en $x^2=\tfrac12$, donde $f_{xx}\neq0$ y $f_r=x\neq0$: silla-nodo. En $(0,0)$, $f$ es impar, $f_{xr}=1$ y $c=1>0$: subcrítica. $\blacksquare$
+**Demostración · [Proposición 3.11](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hist).** Para $x\neq0$, $f=0$ equivale a $x^4-x^2-r=0$, de donde sale la fórmula en $x^2$. Sobre esas ramas $r=x^4-x^2$, así que $f'=r+3x^2-5x^4=2x^2-4x^4=2x^2(1-2x^2)$: negativa si $x^2>\tfrac12$ y positiva si $x^2<\tfrac12$. En $x=0$, $f'=r$. La curva $r=x^4-x^2$ tiene su mínimo $-\tfrac14$ en $x^2=\tfrac12$, donde $f_{xx}\neq0$ y $f_r=x\neq0$: silla-nodo. En $(0,0)$, $f$ es impar, $f_{xr}=1$ y $c=1>0$: subcrítica.
 
 ∎
 
@@ -222,7 +222,7 @@ $$
 
 Hay tres puntos fijos si $|h|<h_c(r)$ (estable, inestable, estable), uno si $|h|>h_c(r)$ y dos si $|h|=h_c(r)$.
 
-**Demostración · [Proposición 3.12](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hc).** $f'(x)=r-3x^2$. Si $r\le0$, $f$ es estrictamente decreciente y va de $+\infty$ a $-\infty$: un solo cero. Si $r>0$, $f$ baja hasta $x=-\sqrt{r/3}$, sube hasta $x=\sqrt{r/3}$ y vuelve a bajar. En el mínimo, $f=h-\tfrac{2r}{3}\sqrt{r/3}=h-h_c$; en el máximo, $f=h+h_c$. Hay tres ceros si el mínimo es negativo y el máximo positivo, o sea $|h|<h_c$; en cada tramo decreciente el cero es estable y en el creciente, inestable. Si $|h|>h_c$ el mínimo y el máximo tienen el mismo signo y queda uno. Si $|h|=h_c$, uno de los extremos toca el eje: es un cero doble, además del cero simple del otro lado. $\blacksquare$
+**Demostración · [Proposición 3.12](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hc).** $f'(x)=r-3x^2$. Si $r\le0$, $f$ es estrictamente decreciente y va de $+\infty$ a $-\infty$: un solo cero. Si $r>0$, $f$ baja hasta $x=-\sqrt{r/3}$, sube hasta $x=\sqrt{r/3}$ y vuelve a bajar. En el mínimo, $f=h-\tfrac{2r}{3}\sqrt{r/3}=h-h_c$; en el máximo, $f=h+h_c$. Hay tres ceros si el mínimo es negativo y el máximo positivo, o sea $|h|<h_c$; en cada tramo decreciente el cero es estable y en el creciente, inestable. Si $|h|>h_c$ el mínimo y el máximo tienen el mismo signo y queda uno. Si $|h|=h_c$, uno de los extremos toca el eje: es un cero doble, además del cero simple del otro lado.
 
 ∎
 
@@ -345,7 +345,7 @@ Su cúspide está en $x=\sqrt3$, con $k=3\sqrt3\approx5{,}196152$ y $r=3\sqrt3/8
 
 **Demostración · [Proposición 3.14](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-pliegues).** Para $0<x<k$ define $p(x)=\dfrac{x}{(1+x^2)(1-x/k)}$. Entonces $f(x)=x(1-x/k)\,\big(r-p(x)\big)$: los equilibrios son las soluciones de $p(x)=r$ (no puede haber ninguno con $x\ge k$), y $f>0$ donde $p<r$. Derivando, el signo de $p'$ es el de $k-kx^2+2x^3$. Si $x\le1$ es positivo. Si $x>1$, es positivo justo cuando $k<\kappa(x)=2x^3/(x^2-1)$. Como $\kappa'(x)=2x^2(x^2-3)/(x^2-1)^2$, $\kappa$ tiene su mínimo $3\sqrt3$ en $x=\sqrt3$.
 
-Si $k\le3\sqrt3$, $p$ es estrictamente creciente de $0$ a $\infty$: un solo equilibrio. Si $k>3\sqrt3$, $p$ sube en $(0,a)$, baja en $(a,b)$ y sube en $(b,k)$, así que hay tres soluciones si y solo si $p(b)<r<p(a)$; como $f$ tiene el signo de $r-p$, el primero y el tercero son estables y el del medio inestable. En un pliegue $p'=0$ (o sea $k=\kappa(x)$) y $r=p(x)$; sustituyendo $k$ en $p$ sale $r=2x^3/(1+x^2)^2$. Las dos ramas $x<\sqrt3$ y $x>\sqrt3$ se juntan donde $\kappa'=0$. $\blacksquare$
+Si $k\le3\sqrt3$, $p$ es estrictamente creciente de $0$ a $\infty$: un solo equilibrio. Si $k>3\sqrt3$, $p$ sube en $(0,a)$, baja en $(a,b)$ y sube en $(b,k)$, así que hay tres soluciones si y solo si $p(b)<r<p(a)$; como $f$ tiene el signo de $r-p$, el primero y el tercero son estables y el del medio inestable. En un pliegue $p'=0$ (o sea $k=\kappa(x)$) y $r=p(x)$; sustituyendo $k$ en $p$ sale $r=2x^3/(1+x^2)^2$. Las dos ramas $x<\sqrt3$ y $x>\sqrt3$ se juntan donde $\kappa'=0$.
 
 ∎
 

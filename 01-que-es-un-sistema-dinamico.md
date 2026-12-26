@@ -103,7 +103,7 @@ En un flujo solo hay tres clases de órbitas.
 
 Sea $T=\inf\{t\in P:t>0\}$ (infinito si no hay ninguno). Si $T=\infty$, $P=\{0\}$. Si $0<T<\infty$, $T\in P$ por ser cerrado, y para $t\in P$ se escribe $t=kT+r$ con $k$ entero y $0\le r<T$; entonces $r=t-kT\in P$, así que $r=0$ por ser $T$ el ínfimo: $P=T\mathbb Z$. Si $T=0$, hay elementos positivos de $P$ tan pequeños como se quiera, sus múltiplos enteros forman un conjunto denso en $\mathbb R$ y, como $P$ es cerrado, $P=\mathbb R$.
 
-Los tres casos son (a) $P=\mathbb R$, (b) $P=T\mathbb Z$ y (c) $P=\{0\}$. En (c), si $\varphi_a(x)=\varphi_b(x)$, aplicando $\varphi_{-a}$ queda $\varphi_{b-a}(x)=x$, así que $b=a$. $\blacksquare$
+Los tres casos son (a) $P=\mathbb R$, (b) $P=T\mathbb Z$ y (c) $P=\{0\}$. En (c), si $\varphi_a(x)=\varphi_b(x)$, aplicando $\varphi_{-a}$ queda $\varphi_{b-a}(x)=x$, así que $b=a$.
 
 ∎
 
@@ -123,7 +123,7 @@ Con las reglas del laboratorio se ve lo que se puede esperar de una órbita. A v
 
 **Proposición 1.8** (el límite de una órbita de un mapa es un punto fijo). Sea $f$ continua en $X\subseteq\mathbb R^n$. Si $x_n=f^n(x_0)\to L$ con $L\in X$, entonces $f(L)=L$.
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-limite-mapa).** Por continuidad, $f(x_n)\to f(L)$. Pero $f(x_n)=x_{n+1}\to L$. Los límites son únicos, así que $f(L)=L$. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-limite-mapa).** Por continuidad, $f(x_n)\to f(L)$. Pero $f(x_n)=x_{n+1}\to L$. Los límites son únicos, así que $f(L)=L$.
 
 ∎
 
@@ -143,7 +143,7 @@ Un conjunto invariante es una unión de órbitas completas: un punto fijo, una �
 
 **Proposición 1.10** (la energía del péndulo no sube). En el péndulo, $\dfrac{dE}{dt}=-b\,\omega^2$ a lo largo de las soluciones. Por tanto, si $b=0$, $E$ es constante; si $b>0$, $E$ no aumenta y los conjuntos $\{E\le c\}$ son positivamente invariantes.
 
-**Demostración · [Proposición 1.10](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-energia).** Por la regla de la cadena, $E'=\omega\,\omega'+\operatorname{sen}(\theta)\,\theta'=\omega(-\operatorname{sen}\theta-b\omega)+\operatorname{sen}(\theta)\,\omega=-b\,\omega^2\le0$. Con $b=0$ la derivada es cero. Con $b>0$, $E(\varphi_t x)\le E(x)$ para $t\ge0$, así que si $E(x)\le c$ también $E(\varphi_t x)\le c$. $\blacksquare$
+**Demostración · [Proposición 1.10](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-energia).** Por la regla de la cadena, $E'=\omega\,\omega'+\operatorname{sen}(\theta)\,\theta'=\omega(-\operatorname{sen}\theta-b\omega)+\operatorname{sen}(\theta)\,\omega=-b\,\omega^2\le0$. Con $b=0$ la derivada es cero. Con $b>0$, $E(\varphi_t x)\le E(x)$ para $t\ge0$, así que si $E(x)\le c$ también $E(\varphi_t x)\le c$.
 
 ∎
 
@@ -161,13 +161,13 @@ La referencia es [el teorema de Picard-Lindelöf](https://en.wikipedia.org/wiki/
 
 **Demostración · [Teorema 1.12](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-grupo).** *Idea:* si se detiene el reloj en $s$ y se vuelve a arrancar desde cero, el sistema no lo nota, porque $f$ no depende del tiempo.
 
-Sea $u(t)=\varphi(t+s,x)$, definida para $t\in I_x-s$. Cumple $u'(t)=f(u(t))$ y $u(0)=y$. Por la unicidad y la maximalidad, $I_x-s\subseteq I_y$ y $\varphi(t,y)=u(t)$ ahí. Para la otra inclusión, $v(t)=\varphi(t-s,y)$ está definida para $t\in I_y+s$, resuelve la ecuación y en $t=s$ vale $y=\varphi(s,x)$. Entonces $v$ y $\varphi(\cdot,x)$ coinciden en $s$, y por unicidad coinciden en todo su intervalo común; juntándolas se obtiene una solución que parte de $x$ definida en $I_x\cup(I_y+s)$, y por la maximalidad de $I_x$, $I_y+s\subseteq I_x$. $\blacksquare$
+Sea $u(t)=\varphi(t+s,x)$, definida para $t\in I_x-s$. Cumple $u'(t)=f(u(t))$ y $u(0)=y$. Por la unicidad y la maximalidad, $I_x-s\subseteq I_y$ y $\varphi(t,y)=u(t)$ ahí. Para la otra inclusión, $v(t)=\varphi(t-s,y)$ está definida para $t\in I_y+s$, resuelve la ecuación y en $t=s$ vale $y=\varphi(s,x)$. Entonces $v$ y $\varphi(\cdot,x)$ coinciden en $s$, y por unicidad coinciden en todo su intervalo común; juntándolas se obtiene una solución que parte de $x$ definida en $I_x\cup(I_y+s)$, y por la maximalidad de $I_x$, $I_y+s\subseteq I_x$.
 
 ∎
 
 **Corolario 1.13** (las órbitas no se cruzan). Dos órbitas de $x'=f(x)$ son iguales o no tienen ningún punto en común. En particular, una solución que no es un punto fijo no llega a ningún punto fijo en tiempo finito.
 
-**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-no-cruzan).** Si $\varphi_a(x)=\varphi_b(y)=z$, el [Teorema 1.12](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-grupo) aplicado a $x$ con $s=a$ dice que la órbita de $z$ es la órbita de $x$ (los mismos puntos, con el tiempo corrido), y aplicado a $y$ con $s=b$, que también es la de $y$. Si $x^*$ es fijo, su órbita es $\{x^*\}$; una órbita que contiene a $x^*$ es por tanto $\{x^*\}$. $\blacksquare$
+**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-no-cruzan).** Si $\varphi_a(x)=\varphi_b(y)=z$, el [Teorema 1.12](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-grupo) aplicado a $x$ con $s=a$ dice que la órbita de $z$ es la órbita de $x$ (los mismos puntos, con el tiempo corrido), y aplicado a $y$ con $s=b$, que también es la de $y$. Si $x^*$ es fijo, su órbita es $\{x^*\}$; una órbita que contiene a $x^*$ es por tanto $\{x^*\}$.
 
 ∎
 
@@ -203,7 +203,7 @@ El último resultado del repaso es el análogo continuo de la [Proposición 1.8]
 
 **Teorema 1.16** (si una solución converge, su límite es un punto fijo). Sea $f$ continua en $U$ y $x(t)$ una solución de $x'=f(x)$ definida para $t\ge0$. Si $x(t)\to L$ con $L\in U$ cuando $t\to\infty$, entonces $f(L)=0$.
 
-**Demostración · [Teorema 1.16](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-limite).** Integrando entre $t$ y $t+1$, $x(t+1)-x(t)=\int_t^{t+1}f(x(\tau))\,d\tau=\int_0^1f(x(t+u))\,du$. El lado izquierdo tiende a $L-L=0$. En el derecho, para $t$ grande $x(t+u)$ está tan cerca de $L$ como se quiera, uniformemente en $u\in[0,1]$, y por la continuidad de $f$ en $L$, $f(x(t+u))\to f(L)$ uniformemente. La integral tiende a $f(L)$, así que $f(L)=0$. $\blacksquare$
+**Demostración · [Teorema 1.16](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-limite).** Integrando entre $t$ y $t+1$, $x(t+1)-x(t)=\int_t^{t+1}f(x(\tau))\,d\tau=\int_0^1f(x(t+u))\,du$. El lado izquierdo tiende a $L-L=0$. En el derecho, para $t$ grande $x(t+u)$ está tan cerca de $L$ como se quiera, uniformemente en $u\in[0,1]$, y por la continuidad de $f$ en $L$, $f(x(t+u))\to f(L)$ uniformemente. La integral tiende a $f(L)$, así que $f(L)=0$.
 
 ∎
 

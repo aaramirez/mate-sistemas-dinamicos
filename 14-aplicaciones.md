@@ -57,7 +57,7 @@ $$
 
 Veamos que $S_\infty<1/R_0$. Si fuera $S_\infty\ge1/R_0$, entonces $S(t)>S_\infty\ge 1/R_0$ para todo $t$, así que $I'/I>0$ siempre y $I$ crecería sin acercarse a $0$. Para la unicidad, sea $h(s)=\ln s+R_0(1-s)-\ln S_0$. En $(0,1/R_0)$, $h'(s)=1/s-R_0>0$, $h\to-\infty$ cuando $s\to0^+$ y $h(1/R_0)=(R_0-1-\ln R_0)-\ln S_0>0$ porque $R_0-1-\ln R_0>0$ si $R_0\ne1$. Una función estrictamente creciente que cambia de signo tiene exactamente un cero.
 
-(d) La población susceptible inicial es $S_0=1-p$ (con $I_0\to0$). Por (a) no hay epidemia si y solo si $R_0(1-p)\le1$, es decir, $p\ge1-1/R_0$. $\blacksquare$
+(d) La población susceptible inicial es $S_0=1-p$ (con $I_0\to0$). Por (a) no hay epidemia si y solo si $R_0(1-p)\le1$, es decir, $p\ge1-1/R_0$.
 
 ∎
 
@@ -95,7 +95,7 @@ Con depredadores, el modelo de Lotka y Volterra, en una versión sin parámetros
 
 **Proposición 14.5** (Lotka-Volterra conserva una cantidad). $H(x,y)=x-\ln x+y-\ln y$ es constante a lo largo de las órbitas en el primer cuadrante, y tiene un mínimo estricto en $(1,1)$, donde vale $2$. Todas las órbitas con $H>2$ son curvas cerradas alrededor del centro.
 
-**Demostración · [Proposición 14.5](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-lv).** $\dot H=(1-\tfrac1x)x(1-y)+(1-\tfrac1y)y(x-1)=(x-1)(1-y)+(y-1)(x-1)=0$. El gradiente es $(1-1/x,\,1-1/y)$, nulo solo en $(1,1)$, y el hessiano $\operatorname{diag}(1/x^2,1/y^2)$ es definido positivo: es un mínimo. $H\to\infty$ en el borde y en el infinito, así que cada nivel $H=c>2$ es compacto y sin puntos fijos; es una curva cerrada, recorrida entera como en el [cap. 5](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html). $\blacksquare$
+**Demostración · [Proposición 14.5](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-lv).** $\dot H=(1-\tfrac1x)x(1-y)+(1-\tfrac1y)y(x-1)=(x-1)(1-y)+(y-1)(x-1)=0$. El gradiente es $(1-1/x,\,1-1/y)$, nulo solo en $(1,1)$, y el hessiano $\operatorname{diag}(1/x^2,1/y^2)$ es definido positivo: es un mínimo. $H\to\infty$ en el borde y en el infinito, así que cada nivel $H=c>2$ es compacto y sin puntos fijos; es una curva cerrada, recorrida entera como en el [cap. 5](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html).
 
 ∎
 
@@ -118,7 +118,7 @@ $$
 J=\begin{pmatrix}1-\dfrac{2x^*}K-\dfrac{y^*}{(1+x^*)^2}&-\dfrac{x^*}{1+x^*}\\[2mm]\dfrac{y^*}{(1+x^*)^2}&0\end{pmatrix}.
 $$
 
-Como $y^*/(1+x^*)^2=(1-x^*/K)/(1+x^*)$, el elemento superior izquierdo, que es la traza, se simplifica a $x^*(K-1-2x^*)/\big(K(1+x^*)\big)$. El determinante es $\frac{x^*}{1+x^*}\cdot\frac{y^*}{(1+x^*)^2}>0$. Con determinante positivo, la estabilidad la decide el signo de la traza, que cambia en $K-1-2x^*=0$, o sea $K=1+2m/(1-m)=(1+m)/(1-m)$. En ese valor los valores propios son $\pm i\sqrt{\det}$, el cruce transversal de la Hopf del [cap. 7](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html). $\blacksquare$
+Como $y^*/(1+x^*)^2=(1-x^*/K)/(1+x^*)$, el elemento superior izquierdo, que es la traza, se simplifica a $x^*(K-1-2x^*)/\big(K(1+x^*)\big)$. El determinante es $\frac{x^*}{1+x^*}\cdot\frac{y^*}{(1+x^*)^2}>0$. Con determinante positivo, la estabilidad la decide el signo de la traza, que cambia en $K-1-2x^*=0$, o sea $K=1+2m/(1-m)=(1+m)/(1-m)$. En ese valor los valores propios son $\pm i\sqrt{\det}$, el cruce transversal de la Hopf del [cap. 7](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html).
 
 ∎
 
@@ -130,7 +130,7 @@ Los insectos que se reproducen una vez al año se describen mejor con un mapa. E
 
 **Proposición 14.7** (la primera duplicación del modelo de Ricker). $x^*=1$ es punto fijo para todo $r>0$ y es estable si $0<r<2$. En $r=2$ el multiplicador vale $-1$ y se duplica el período.
 
-**Demostración · [Proposición 14.7](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-ricker).** $f(1)=1\cdot e^0=1$. La derivada es $f'(x)=e^{r(1-x)}(1-rx)$, y $f'(1)=1-r$. Por el [cap. 9](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html), el punto es estable si $|1-r|<1$, o sea $0<r<2$, y en $r=2$ el multiplicador es $-1$, la firma de una duplicación de período. $\blacksquare$
+**Demostración · [Proposición 14.7](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-ricker).** $f(1)=1\cdot e^0=1$. La derivada es $f'(x)=e^{r(1-x)}(1-rx)$, y $f'(1)=1-r$. Por el [cap. 9](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html), el punto es estable si $|1-r|<1$, o sea $0<r<2$, y en $r=2$ el multiplicador es $-1$, la firma de una duplicación de período.
 
 ∎
 
@@ -158,7 +158,7 @@ $$
 
 (b) Sea $\lambda=x+iy$ una raíz con $x\ge0$. Tomando módulos en [(14.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-car), $|\lambda|T=e^{-x\tau}\le1$, de donde $|y|\tau\le|\lambda|\tau\le a<\pi/2$ y $\cos(y\tau)>0$. La parte real de [(14.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-car) dice $x=-\frac1Te^{-x\tau}\cos(y\tau)<0$, una contradicción.
 
-(c) Una raíz $\lambda=i\omega$, $\omega>0$, cumple $i\omega T=-\cos\omega\tau+i\operatorname{sen}\omega\tau$. Luego $\cos\omega\tau=0$ y $\omega T=\operatorname{sen}\omega\tau>0$, lo que obliga a $\omega\tau=\pi/2+2n\pi$ y $\omega T=1$. Dividiendo, $a=\omega\tau/(\omega T)=\pi/2+2n\pi$: las raíces cruzan el eje imaginario solo en esos valores de $a$, y con $n=0$ el primero es $a=\pi/2$, con $\omega=1/T$. Para ver que el cruce es hacia la derecha, se deriva $\lambda+\frac1Te^{-\lambda\tau}=0$ respecto de $\tau$; usando $e^{-\lambda\tau}/T=-\lambda$ queda $d\lambda/d\tau=-\lambda^2/(1+\tau\lambda)$, que en $\lambda=i\omega$ vale $\omega^2/(1+i\omega\tau)$, con parte real $\omega^2/(1+\omega^2\tau^2)>0$: **todos** los cruces son hacia la derecha. Las raíces con $\operatorname{Re}\lambda\ge0$ cumplen $|\lambda|\le1/T$ (por el módulo de [(14.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-car)), así que no llegan desde el infinito y solo pueden entrar al semiplano derecho cruzando el eje, y por (b) no había ninguna para $a<\pi/2$. En $a=\pi/2$ entra un par, y como ningún cruce posterior es hacia la izquierda, para todo $a>\pi/2$ queda al menos un par con parte real positiva. $\blacksquare$
+(c) Una raíz $\lambda=i\omega$, $\omega>0$, cumple $i\omega T=-\cos\omega\tau+i\operatorname{sen}\omega\tau$. Luego $\cos\omega\tau=0$ y $\omega T=\operatorname{sen}\omega\tau>0$, lo que obliga a $\omega\tau=\pi/2+2n\pi$ y $\omega T=1$. Dividiendo, $a=\omega\tau/(\omega T)=\pi/2+2n\pi$: las raíces cruzan el eje imaginario solo en esos valores de $a$, y con $n=0$ el primero es $a=\pi/2$, con $\omega=1/T$. Para ver que el cruce es hacia la derecha, se deriva $\lambda+\frac1Te^{-\lambda\tau}=0$ respecto de $\tau$; usando $e^{-\lambda\tau}/T=-\lambda$ queda $d\lambda/d\tau=-\lambda^2/(1+\tau\lambda)$, que en $\lambda=i\omega$ vale $\omega^2/(1+i\omega\tau)$, con parte real $\omega^2/(1+\omega^2\tau^2)>0$: **todos** los cruces son hacia la derecha. Las raíces con $\operatorname{Re}\lambda\ge0$ cumplen $|\lambda|\le1/T$ (por el módulo de [(14.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-car)), así que no llegan desde el infinito y solo pueden entrar al semiplano derecho cruzando el eje, y por (b) no había ninguna para $a<\pi/2$. En $a=\pi/2$ entra un par, y como ningún cruce posterior es hacia la izquierda, para todo $a>\pi/2$ queda al menos un par con parte real positiva.
 
 ∎
 
@@ -220,7 +220,7 @@ $$
 e_{n+1}=\delta f_r+f_xe+\delta(1-2x^*)e-(r_0+\delta)e^2 .
 $$
 
-Si $\delta=ke$ y $kf_r=-f_x$, los dos primeros términos se cancelan, y el resto es $e^2\big[k(1-2x^*)-(r_0+\delta)\big]$, que es [(14.7)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-cuadr). Para el caso general, $e_{n+1}=(f_x+f_rk)e_n$ más términos de orden dos, y una recta $e\mapsto\mu e$ contrae si y solo si $|\mu|<1$. $\blacksquare$
+Si $\delta=ke$ y $kf_r=-f_x$, los dos primeros términos se cancelan, y el resto es $e^2\big[k(1-2x^*)-(r_0+\delta)\big]$, que es [(14.7)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-cuadr). Para el caso general, $e_{n+1}=(f_x+f_rk)e_n$ más términos de orden dos, y una recta $e\mapsto\mu e$ contrae si y solo si $|\mu|<1$.
 
 ∎
 
@@ -268,7 +268,7 @@ La reconstrucción es una imagen **deformada** del atractor, equivalente en lo q
 
 **Proposición 14.13** (la serie de $z$ no distingue las dos alas). En Lorenz, $S(x,y,z)=(-x,-y,z)$ es una simetría: si $(x(t),y(t),z(t))$ es solución, también lo es $(-x,-y,z)$, con la misma $z(t)$. Por tanto $\Phi$ con $s=z$ toma el mismo valor en un punto y en su simétrico, y no es inyectiva.
 
-**Demostración · [Proposición 14.13](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-z).** Se sustituye $(x,y,z)\to(-x,-y,z)$ en el campo: $x'$ y $y'$ cambian de signo con $x$ e $y$, $-\sigma(y-x)\to\sigma(-y+x)$, y $z'=xy-\beta z$ no cambia porque $xy=(-x)(-y)$. Entonces $S$ lleva soluciones en soluciones y $z(t)$ es igual en las dos. $\blacksquare$
+**Demostración · [Proposición 14.13](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-z).** Se sustituye $(x,y,z)\to(-x,-y,z)$ en el campo: $x'$ y $y'$ cambian de signo con $x$ e $y$, $-\sigma(y-x)\to\sigma(-y+x)$, y $z'=xy-\beta z$ no cambia porque $xy=(-x)(-y)$. Entonces $S$ lleva soluciones en soluciones y $z(t)$ es igual en las dos.
 
 ∎
 

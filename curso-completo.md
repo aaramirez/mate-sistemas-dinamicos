@@ -455,7 +455,7 @@ En un flujo solo hay tres clases de órbitas.
 
 Sea $T=\inf\{t\in P:t>0\}$ (infinito si no hay ninguno). Si $T=\infty$, $P=\{0\}$. Si $0<T<\infty$, $T\in P$ por ser cerrado, y para $t\in P$ se escribe $t=kT+r$ con $k$ entero y $0\le r<T$; entonces $r=t-kT\in P$, así que $r=0$ por ser $T$ el ínfimo: $P=T\mathbb Z$. Si $T=0$, hay elementos positivos de $P$ tan pequeños como se quiera, sus múltiplos enteros forman un conjunto denso en $\mathbb R$ y, como $P$ es cerrado, $P=\mathbb R$.
 
-Los tres casos son (a) $P=\mathbb R$, (b) $P=T\mathbb Z$ y (c) $P=\{0\}$. En (c), si $\varphi_a(x)=\varphi_b(x)$, aplicando $\varphi_{-a}$ queda $\varphi_{b-a}(x)=x$, así que $b=a$. $\blacksquare$
+Los tres casos son (a) $P=\mathbb R$, (b) $P=T\mathbb Z$ y (c) $P=\{0\}$. En (c), si $\varphi_a(x)=\varphi_b(x)$, aplicando $\varphi_{-a}$ queda $\varphi_{b-a}(x)=x$, así que $b=a$.
 
 ∎
 
@@ -475,7 +475,7 @@ Con las reglas del laboratorio se ve lo que se puede esperar de una órbita. A v
 
 **Proposición 1.8** (el límite de una órbita de un mapa es un punto fijo). Sea $f$ continua en $X\subseteq\mathbb R^n$. Si $x_n=f^n(x_0)\to L$ con $L\in X$, entonces $f(L)=L$.
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-limite-mapa).** Por continuidad, $f(x_n)\to f(L)$. Pero $f(x_n)=x_{n+1}\to L$. Los límites son únicos, así que $f(L)=L$. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-limite-mapa).** Por continuidad, $f(x_n)\to f(L)$. Pero $f(x_n)=x_{n+1}\to L$. Los límites son únicos, así que $f(L)=L$.
 
 ∎
 
@@ -495,7 +495,7 @@ Un conjunto invariante es una unión de órbitas completas: un punto fijo, una �
 
 **Proposición 1.10** (la energía del péndulo no sube). En el péndulo, $\dfrac{dE}{dt}=-b\,\omega^2$ a lo largo de las soluciones. Por tanto, si $b=0$, $E$ es constante; si $b>0$, $E$ no aumenta y los conjuntos $\{E\le c\}$ son positivamente invariantes.
 
-**Demostración · [Proposición 1.10](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-energia).** Por la regla de la cadena, $E'=\omega\,\omega'+\operatorname{sen}(\theta)\,\theta'=\omega(-\operatorname{sen}\theta-b\omega)+\operatorname{sen}(\theta)\,\omega=-b\,\omega^2\le0$. Con $b=0$ la derivada es cero. Con $b>0$, $E(\varphi_t x)\le E(x)$ para $t\ge0$, así que si $E(x)\le c$ también $E(\varphi_t x)\le c$. $\blacksquare$
+**Demostración · [Proposición 1.10](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-energia).** Por la regla de la cadena, $E'=\omega\,\omega'+\operatorname{sen}(\theta)\,\theta'=\omega(-\operatorname{sen}\theta-b\omega)+\operatorname{sen}(\theta)\,\omega=-b\,\omega^2\le0$. Con $b=0$ la derivada es cero. Con $b>0$, $E(\varphi_t x)\le E(x)$ para $t\ge0$, así que si $E(x)\le c$ también $E(\varphi_t x)\le c$.
 
 ∎
 
@@ -513,13 +513,13 @@ La referencia es [el teorema de Picard-Lindelöf](https://en.wikipedia.org/wiki/
 
 **Demostración · [Teorema 1.12](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-grupo).** *Idea:* si se detiene el reloj en $s$ y se vuelve a arrancar desde cero, el sistema no lo nota, porque $f$ no depende del tiempo.
 
-Sea $u(t)=\varphi(t+s,x)$, definida para $t\in I_x-s$. Cumple $u'(t)=f(u(t))$ y $u(0)=y$. Por la unicidad y la maximalidad, $I_x-s\subseteq I_y$ y $\varphi(t,y)=u(t)$ ahí. Para la otra inclusión, $v(t)=\varphi(t-s,y)$ está definida para $t\in I_y+s$, resuelve la ecuación y en $t=s$ vale $y=\varphi(s,x)$. Entonces $v$ y $\varphi(\cdot,x)$ coinciden en $s$, y por unicidad coinciden en todo su intervalo común; juntándolas se obtiene una solución que parte de $x$ definida en $I_x\cup(I_y+s)$, y por la maximalidad de $I_x$, $I_y+s\subseteq I_x$. $\blacksquare$
+Sea $u(t)=\varphi(t+s,x)$, definida para $t\in I_x-s$. Cumple $u'(t)=f(u(t))$ y $u(0)=y$. Por la unicidad y la maximalidad, $I_x-s\subseteq I_y$ y $\varphi(t,y)=u(t)$ ahí. Para la otra inclusión, $v(t)=\varphi(t-s,y)$ está definida para $t\in I_y+s$, resuelve la ecuación y en $t=s$ vale $y=\varphi(s,x)$. Entonces $v$ y $\varphi(\cdot,x)$ coinciden en $s$, y por unicidad coinciden en todo su intervalo común; juntándolas se obtiene una solución que parte de $x$ definida en $I_x\cup(I_y+s)$, y por la maximalidad de $I_x$, $I_y+s\subseteq I_x$.
 
 ∎
 
 **Corolario 1.13** (las órbitas no se cruzan). Dos órbitas de $x'=f(x)$ son iguales o no tienen ningún punto en común. En particular, una solución que no es un punto fijo no llega a ningún punto fijo en tiempo finito.
 
-**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-no-cruzan).** Si $\varphi_a(x)=\varphi_b(y)=z$, el [Teorema 1.12](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-grupo) aplicado a $x$ con $s=a$ dice que la órbita de $z$ es la órbita de $x$ (los mismos puntos, con el tiempo corrido), y aplicado a $y$ con $s=b$, que también es la de $y$. Si $x^*$ es fijo, su órbita es $\{x^*\}$; una órbita que contiene a $x^*$ es por tanto $\{x^*\}$. $\blacksquare$
+**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-no-cruzan).** Si $\varphi_a(x)=\varphi_b(y)=z$, el [Teorema 1.12](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-grupo) aplicado a $x$ con $s=a$ dice que la órbita de $z$ es la órbita de $x$ (los mismos puntos, con el tiempo corrido), y aplicado a $y$ con $s=b$, que también es la de $y$. Si $x^*$ es fijo, su órbita es $\{x^*\}$; una órbita que contiene a $x^*$ es por tanto $\{x^*\}$.
 
 ∎
 
@@ -555,7 +555,7 @@ El último resultado del repaso es el análogo continuo de la [Proposición 1.8]
 
 **Teorema 1.16** (si una solución converge, su límite es un punto fijo). Sea $f$ continua en $U$ y $x(t)$ una solución de $x'=f(x)$ definida para $t\ge0$. Si $x(t)\to L$ con $L\in U$ cuando $t\to\infty$, entonces $f(L)=0$.
 
-**Demostración · [Teorema 1.16](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-limite).** Integrando entre $t$ y $t+1$, $x(t+1)-x(t)=\int_t^{t+1}f(x(\tau))\,d\tau=\int_0^1f(x(t+u))\,du$. El lado izquierdo tiende a $L-L=0$. En el derecho, para $t$ grande $x(t+u)$ está tan cerca de $L$ como se quiera, uniformemente en $u\in[0,1]$, y por la continuidad de $f$ en $L$, $f(x(t+u))\to f(L)$ uniformemente. La integral tiende a $f(L)$, así que $f(L)=0$. $\blacksquare$
+**Demostración · [Teorema 1.16](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html#sd01-limite).** Integrando entre $t$ y $t+1$, $x(t+1)-x(t)=\int_t^{t+1}f(x(\tau))\,d\tau=\int_0^1f(x(t+u))\,du$. El lado izquierdo tiende a $L-L=0$. En el derecho, para $t$ grande $x(t+u)$ está tan cerca de $L$ como se quiera, uniformemente en $u\in[0,1]$, y por la continuidad de $f$ en $L$, $f(x(t+u))\to f(L)$ uniformemente. La integral tiende a $f(L)$, así que $f(L)=0$.
 
 ∎
 
@@ -882,7 +882,7 @@ $$
 
 Luego $(w\,e^{2ct})'\le0$, es decir $w(t)\le w(0)e^{-2ct}$. Como $w$ no crece, si $x_0$ está en el intervalo la solución no sale de él, existe para todo $t\ge0$ y la cota vale siempre. Sacando raíz, $|x(t)-x^*|\le|x_0-x^*|e^{-ct}$: eso da estabilidad (con $\delta$ y $\varepsilon$) y convergencia.
 
-*2.* Sea $b=f'(x^*)/2>0$ y $\delta>0$ con $f'(y)\ge b$ si $|y-x^*|\le\delta$. El mismo argumento da $w'\ge2b\,w$ mientras $|x-x^*|\le\delta$, y entonces $w(t)\ge w(0)e^{2bt}$. Si $x_0\ne x^*$, por cerca que esté, $w$ crece sin límite dentro del intervalo, así que la solución termina saliendo de él. No hay ningún $\delta'$ que mantenga cerca las soluciones: es inestable. $\blacksquare$
+*2.* Sea $b=f'(x^*)/2>0$ y $\delta>0$ con $f'(y)\ge b$ si $|y-x^*|\le\delta$. El mismo argumento da $w'\ge2b\,w$ mientras $|x-x^*|\le\delta$, y entonces $w(t)\ge w(0)e^{2bt}$. Si $x_0\ne x^*$, por cerca que esté, $w$ crece sin límite dentro del intervalo, así que la solución termina saliendo de él. No hay ningún $\delta'$ que mantenga cerca las soluciones: es inestable.
 
 ∎
 
@@ -918,7 +918,7 @@ Lo que se vio es que la derivada nula no permite concluir nada: con el mismo val
 2. Si $f<0$ a la izquierda y $f>0$ a la derecha, es inestable y repele por ambos lados.
 3. Si $f$ tiene el mismo signo a ambos lados, es semiestable.
 
-**Demostración · [Proposición 2.4](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-signos).** Sea $[x^*-r,\,x^*+r]$ un intervalo donde $x^*$ es el único cero. *1.* Para $x_0\in(x^*-r,x^*)$ la solución crece mientras esté en el intervalo ($x'>0$), y no puede alcanzar $x^*$ porque por unicidad no cruza la solución constante. Así que se queda en $[x_0,x^*)$: está acotada, es creciente y tiene un límite $L\in(x_0,x^*]$. Un límite de una solución es un punto fijo ([cap. 1](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html)), y el único posible es $x^*$. Del otro lado es simétrico. Además $|x(t)-x^*|$ no aumenta, así que es estable. *2.* Cerca de $x^*$ la solución se aleja en monotonía: si $x_0>x^*$ crece, y no puede converger a ningún punto de $(x^*,x^*+r]$ porque allí no hay ceros, así que sale del intervalo; lo mismo a la izquierda. *3.* Con $f>0$ a ambos lados, desde la izquierda la solución sube hacia $x^*$ (como en 1) y desde la derecha se aleja (como en 2); con $f<0$, al revés. $\blacksquare$
+**Demostración · [Proposición 2.4](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-signos).** Sea $[x^*-r,\,x^*+r]$ un intervalo donde $x^*$ es el único cero. *1.* Para $x_0\in(x^*-r,x^*)$ la solución crece mientras esté en el intervalo ($x'>0$), y no puede alcanzar $x^*$ porque por unicidad no cruza la solución constante. Así que se queda en $[x_0,x^*)$: está acotada, es creciente y tiene un límite $L\in(x_0,x^*]$. Un límite de una solución es un punto fijo ([cap. 1](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html)), y el único posible es $x^*$. Del otro lado es simétrico. Además $|x(t)-x^*|$ no aumenta, así que es estable. *2.* Cerca de $x^*$ la solución se aleja en monotonía: si $x_0>x^*$ crece, y no puede converger a ningún punto de $(x^*,x^*+r]$ porque allí no hay ceros, así que sale del intervalo; lo mismo a la izquierda. *3.* Con $f>0$ a ambos lados, desde la izquierda la solución sube hacia $x^*$ (como en 1) y desde la derecha se aleja (como en 2); con $f<0$, al revés.
 
 ∎
 
@@ -954,7 +954,7 @@ $$
 
 Si la solución no es constante, $V(x(t))$ es estrictamente decreciente.
 
-**Demostración · [Teorema 2.6](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-baja).** Por la regla de la cadena ([Cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/04-gradiente-y-regla-de-la-cadena.html)), $\frac{d}{dt}V(x(t))=V'(x(t))\,x'(t)=V'\cdot(-V')=-(V')^2$. Si la solución no es constante, nunca pasa por un punto fijo (por unicidad no toca la solución constante), así que $V'(x(t))\ne0$ para todo $t$ y la derivada es estrictamente negativa. $\blacksquare$
+**Demostración · [Teorema 2.6](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-baja).** Por la regla de la cadena ([Cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/04-gradiente-y-regla-de-la-cadena.html)), $\frac{d}{dt}V(x(t))=V'(x(t))\,x'(t)=V'\cdot(-V')=-(V')^2$. Si la solución no es constante, nunca pasa por un punto fijo (por unicidad no toca la solución constante), así que $V'(x(t))\ne0$ para todo $t$ y la derivada es estrictamente negativa.
 
 ∎
 
@@ -978,7 +978,7 @@ El potencial vale para todo campo continuo, así que la ausencia de vaivén no d
 
 **Teorema 2.7** (las órbitas de la recta son monótonas). Sea $f\in C^1$ y $x(t)$ una solución de [(2.1)](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#eq:sd02-auto). Entonces $x$ es constante o estrictamente **monótona** (*monotone*: siempre creciente o siempre decreciente).
 
-**Demostración · [Teorema 2.7](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-monotona).** Supón que $x'(t_1)=0$ en algún instante $t_1$. Entonces $f(x(t_1))=0$: $x(t_1)$ es un punto fijo, y la función constante igual a $x(t_1)$ es solución. Por unicidad, $x(t)$ coincide con ella para todo $t$. Si en cambio $x'(t)$ no se anula nunca, como $x'(t)=f(x(t))$ es continua, por el teorema del valor intermedio no puede cambiar de signo: $x$ es siempre creciente o siempre decreciente. $\blacksquare$
+**Demostración · [Teorema 2.7](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-monotona).** Supón que $x'(t_1)=0$ en algún instante $t_1$. Entonces $f(x(t_1))=0$: $x(t_1)$ es un punto fijo, y la función constante igual a $x(t_1)$ es solución. Por unicidad, $x(t)$ coincide con ella para todo $t$. Si en cambio $x'(t)$ no se anula nunca, como $x'(t)=f(x(t))$ es continua, por el teorema del valor intermedio no puede cambiar de signo: $x$ es siempre creciente o siempre decreciente.
 
 ∎
 
@@ -991,7 +991,7 @@ El potencial vale para todo campo continuo, así que la ausencia de vaivén no d
 1. Si $b$ es el primer cero de $f$ a la derecha de $x_0$, la solución existe para todo $t\ge0$, se queda en $[x_0,b)$ y $x(t)\to b$.
 2. Si no hay ceros a la derecha, $x(t)\to\infty$, quizá en tiempo finito.
 
-**Demostración · [Teorema 2.9](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-destino).** *1.* La solución no puede tocar la solución constante $b$, así que $x(t)<b$; y crece por el [Teorema 2.7](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-monotona). Acotada, existe para todo $t\ge0$ y tiene un límite $L\in(x_0,b]$, que es punto fijo ([cap. 1](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html)). El único disponible es $b$. *2.* Si $x(t)$ fuera acotada, tendría un límite $L>x_0$ que sería un punto fijo a la derecha, y no hay. Así que crece sin cota; que el tiempo para llegar al infinito sea finito depende de si $\int dx/f(x)$ converge (ejercicio 7). $\blacksquare$
+**Demostración · [Teorema 2.9](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-destino).** *1.* La solución no puede tocar la solución constante $b$, así que $x(t)<b$; y crece por el [Teorema 2.7](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-monotona). Acotada, existe para todo $t\ge0$ y tiene un límite $L\in(x_0,b]$, que es punto fijo ([cap. 1](https://aaramirez.github.io/mate-sistemas-dinamicos/01-que-es-un-sistema-dinamico.html)). El único disponible es $b$. *2.* Si $x(t)$ fuera acotada, tendría un límite $L>x_0$ que sería un punto fijo a la derecha, y no hay. Así que crece sin cota; que el tiempo para llegar al infinito sea finito depende de si $\int dx/f(x)$ converge (ejercicio 7).
 
 ∎
 
@@ -1051,7 +1051,7 @@ Aquí $x$ se mide en fracción de la capacidad de carga, y $h$ no depende de cu�
 
 **Proposición 2.14** (la cuota crítica). Para $0<h<\tfrac14$ hay dos puntos fijos $x_\pm=\tfrac12\pm\tfrac12\sqrt{1-4h}$, con $x_-$ inestable y $x_+$ estable. Para $h=\tfrac14$ hay uno, $x^*=\tfrac12$, semiestable. Para $h>\tfrac14$ no hay ninguno, y toda población se extingue en tiempo finito.
 
-**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-pesca-prop).** $x^2-x+h=0$ da $x=\tfrac12\pm\tfrac12\sqrt{1-4h}$, con dos raíces reales si $h<\tfrac14$, una si $h=\tfrac14$ y ninguna si $h>\tfrac14$. Como $f'(x)=1-2x$, $f'(x_\pm)=\mp\sqrt{1-4h}$: $x_+$ es estable y $x_-$ inestable por el [Teorema 2.3](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-derivada). En $h=\tfrac14$, $f(x)=-(x-\tfrac12)^2\le0$: mismo signo a ambos lados, semiestable por [Proposición 2.4](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-signos). Si $h>\tfrac14$, $x(1-x)\le\tfrac14$ da $x'\le-(h-\tfrac14)<0$, así que $x(t)\le x_0-(h-\tfrac14)t$ y la población llega a cero en un tiempo de a lo sumo $x_0/(h-\tfrac14)$. $\blacksquare$
+**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-pesca-prop).** $x^2-x+h=0$ da $x=\tfrac12\pm\tfrac12\sqrt{1-4h}$, con dos raíces reales si $h<\tfrac14$, una si $h=\tfrac14$ y ninguna si $h>\tfrac14$. Como $f'(x)=1-2x$, $f'(x_\pm)=\mp\sqrt{1-4h}$: $x_+$ es estable y $x_-$ inestable por el [Teorema 2.3](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-derivada). En $h=\tfrac14$, $f(x)=-(x-\tfrac12)^2\le0$: mismo signo a ambos lados, semiestable por [Proposición 2.4](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html#sd02-signos). Si $h>\tfrac14$, $x(1-x)\le\tfrac14$ da $x'\le-(h-\tfrac14)<0$, así que $x(t)\le x_0-(h-\tfrac14)t$ y la población llega a cero en un tiempo de a lo sumo $x_0/(h-\tfrac14)$.
 
 ∎
 
@@ -1314,7 +1314,7 @@ No cualquier punto puede bifurcar. La siguiente proposición dice dónde no hace
 
 **Proposición 3.2** (los puntos fijos simples persisten). Sean $f$ de clase $C^1$ y $I=[-M,M]$. Si todos los ceros de $f(\cdot,r_0)$ en $I$ cumplen $f_x\neq0$ y además $f(\pm M,r_0)\neq0$, entonces, para $r$ cerca de $r_0$, $f(\cdot,r)$ tiene en $I$ la misma cantidad de ceros, cada uno cerca de uno original y con el mismo signo de $f_x$.
 
-**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hiperbolico).** Los ceros simples son aislados y, como $I$ es compacto, hay una cantidad finita: $x_1,\dots,x_n$. Por el [teorema de la función implícita](https://aaramirez.github.io/mate-calculo-varias-variables/06-implicita-e-inversa.html), cerca de cada $(x_i,r_0)$ los ceros forman una curva continua $x=X_i(r)$, única en un entorno pequeño $J_i$, y por continuidad $f_x(X_i(r),r)$ conserva el signo. Fuera de $\bigcup J_i$, en el conjunto compacto restante de $I$, $|f(x,r_0)|$ tiene un mínimo positivo (los extremos $\pm M$ no son ceros), y por continuidad uniforme $f(x,r)$ sigue sin anularse para $r$ cercano. Quedan exactamente $n$ ceros. $\blacksquare$
+**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hiperbolico).** Los ceros simples son aislados y, como $I$ es compacto, hay una cantidad finita: $x_1,\dots,x_n$. Por el [teorema de la función implícita](https://aaramirez.github.io/mate-calculo-varias-variables/06-implicita-e-inversa.html), cerca de cada $(x_i,r_0)$ los ceros forman una curva continua $x=X_i(r)$, única en un entorno pequeño $J_i$, y por continuidad $f_x(X_i(r),r)$ conserva el signo. Fuera de $\bigcup J_i$, en el conjunto compacto restante de $I$, $|f(x,r_0)|$ tiene un mínimo positivo (los extremos $\pm M$ no son ceros), y por continuidad uniforme $f(x,r)$ sigue sin anularse para $r$ cercano. Quedan exactamente $n$ ceros.
 
 ∎
 
@@ -1348,7 +1348,7 @@ La idea es resolver al revés: como $f$ depende de verdad de $r$, en lugar de de
 
 Como $R''(x_0)\neq0$, $R'$ cambia de signo en $x_0$: $R$ es estrictamente monótona a cada lado y tiene en $x_0$ un extremo estricto, un mínimo si $-2a/b>0$ y un máximo si es negativo. Por el valor intermedio, cada $r$ cercano a $r_0$ del lado del recorrido de $R$ se toma exactamente dos veces, en $x_-<x_0<x_+$; del otro lado, nunca. Ese lado es el de $(r-r_0)$ con el signo de $-a/b$, es decir $(r-r_0)ab<0$.
 
-Estabilidad: de la primera derivada, $f_x(x,R(x))=-f_r(x,R(x))\,R'(x)$. Cerca del punto, $f_r$ tiene el signo constante de $b$ y $R'$ tiene signos opuestos a cada lado de $x_0$: un punto fijo tiene $f_x<0$ (estable) y el otro $f_x>0$ (inestable). En $r=r_0$, $f(x,r_0)=a(x-x_0)^2+o((x-x_0)^2)$ no cambia de signo: es semiestable. La fórmula de $x^*_\pm$ sale de $R(x)-r_0\approx-(a/b)(x-x_0)^2$. $\blacksquare$
+Estabilidad: de la primera derivada, $f_x(x,R(x))=-f_r(x,R(x))\,R'(x)$. Cerca del punto, $f_r$ tiene el signo constante de $b$ y $R'$ tiene signos opuestos a cada lado de $x_0$: un punto fijo tiene $f_x<0$ (estable) y el otro $f_x>0$ (inestable). En $r=r_0$, $f(x,r_0)=a(x-x_0)^2+o((x-x_0)^2)$ no cambia de signo: es semiestable. La fórmula de $x^*_\pm$ sale de $R(x)-r_0\approx-(a/b)(x-x_0)^2$.
 
 ∎
 
@@ -1365,7 +1365,7 @@ Pasado el valor crítico no queda ningún punto fijo, pero el sistema no lo olvi
 **Demostración · [Proposición 3.5](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-cuello).** Como $x'>0$, se puede medir el tiempo en función de $x$: $dt=dx/(r+x^2)$. Entonces
 
 $$
-T=\int_{-\infty}^{\infty}\frac{dx}{r+x^2}=\frac1{\sqrt r}\Big[\arctan\frac{x}{\sqrt r}\Big]_{-\infty}^{\infty}=\frac{\pi}{\sqrt r}.\qquad\blacksquare
+T=\int_{-\infty}^{\infty}\frac{dx}{r+x^2}=\frac1{\sqrt r}\Big[\arctan\frac{x}{\sqrt r}\Big]_{-\infty}^{\infty}=\frac{\pi}{\sqrt r}.
 $$
 
 ∎
@@ -1390,7 +1390,7 @@ Entonces cerca del punto hay exactamente dos ramas de equilibrios: $x=x_0$ y $x=
 
 **Demostración · [Teorema 3.7](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-tc).** Tomemos $x_0=0$ y $r_0=0$. Como $f(0,r)=0$, se puede sacar un factor $x$: $f(x,r)=x\,g(x,r)$, con $g(x,r)=\int_0^1f_x(tx,r)\,dt$, de clase $C^1$. Además $g(0,0)=f_x(0,0)=0$, $g_x(0,0)=\int_0^1 t f_{xx}\,dt=a$ y $g_r(0,0)=b$. Los equilibrios son $x=0$ o $g=0$. Como $g_x=a\neq0$, la función implícita da $x=X(r)$ única con $g(X(r),r)=0$, y $X'(0)=-g_r/g_x=-b/a\neq0$: para $r\neq0$, $X(r)\neq0$.
 
-Estabilidad. En $x=0$: $f_x(0,r)=g(0,r)=br+o(r)$. En $x=X(r)$: $f_x=g+x\,g_x=X(r)\,g_x(X(r),r)$, que es $(-br/a)\cdot a+o(r)=-br+o(r)$. Los dos signos son opuestos, y se dan vuelta al cruzar $r=0$. $\blacksquare$
+Estabilidad. En $x=0$: $f_x(0,r)=g(0,r)=br+o(r)$. En $x=X(r)$: $f_x=g+x\,g_x=X(r)\,g_x(X(r),r)$, que es $(-br/a)\cdot a+o(r)=-br+o(r)$. Los dos signos son opuestos, y se dan vuelta al cruzar $r=0$.
 
 ∎
 
@@ -1414,7 +1414,7 @@ Entonces, cerca del punto, los equilibrios son $x=0$ y una curva simétrica $r=R
 
 **Demostración · [Teorema 3.8](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-pf).** Sea $r_0=0$. Como antes, $f=x\,g(x,r)$ con $g=\int_0^1f_x(tx,r)\,dt$, ahora de clase $C^2$ y **par** en $x$ (porque $f_x$ lo es). Se tiene $g(0,0)=0$, $g_r(0,0)=b$, $g_x(0,0)=0$ y $g_{xx}(0,0)=\int_0^1t^2f_{xxx}\,dt=2c$. Como $g_r\neq0$, la ecuación $g=0$ define $r=R(x)$, par porque $g$ lo es, con $R(0)=0$, $R'(0)=0$ y, derivando dos veces, $R''(0)=-g_{xx}/g_r=-2c/b$. De ahí $R(x)=-(c/b)x^2+o(x^2)$: los equilibrios no nulos existen solo del lado $r\,(c/b)<0$, y vienen de a pares $\pm x$.
 
-En el cero, $f_x(0,r)=g(0,r)=br+o(r)$ cambia de signo. En la rama, $f_x=g+x\,g_x=x\,g_x$. Derivando $g(x,R(x))=0$ sale $g_x=-g_rR'(x)=2cx+o(x)$, así que $f_x=2cx^2+o(x^2)$: tiene el signo de $c$. $\blacksquare$
+En el cero, $f_x(0,r)=g(0,r)=br+o(r)$ cambia de signo. En la rama, $f_x=g+x\,g_x=x\,g_x$. Derivando $g(x,R(x))=0$ sale $g_x=-g_rR'(x)=2cx+o(x)$, así que $f_x=2cx^2+o(x^2)$: tiene el signo de $c$.
 
 ∎
 
@@ -1447,7 +1447,7 @@ Se ve cómo se llega a ellas con $\mu=r-r_0$ y $x$ medido desde $x_0$. Para la s
 - **$rx-x^3$:** si $r\le0$, solo $0$, estable; si $r>0$, $0$ inestable y $\pm\sqrt r$ estables.
 - **$rx+x^3$:** si $r<0$, $0$ estable y $\pm\sqrt{-r}$ inestables; si $r\ge0$, solo $0$, inestable.
 
-**Demostración · [Proposición 3.10](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-normales).** Los equilibrios salen de factorizar, y la estabilidad del signo de $f'$. Silla-nodo: $x^2=-r$, con $f'=2x$. Transcrítica: $x(r-x)=0$, con $f'=r-2x$, que vale $r$ en $0$ y $-r$ en $x=r$. Horquillas: $x(r\mp x^2)=0$, con $f'=r\mp3x^2$, que vale $r$ en $0$ y $-2r$ en $x^2=\pm r$. Cuando $f'=0$ (los casos $r=0$) se mira el signo de $f$: $x^2$ y $-x^2$ no cambian de signo (semiestable); $-x^3$ empuja hacia el cero (estable) y $x^3$ lo aleja (inestable). $\blacksquare$
+**Demostración · [Proposición 3.10](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-normales).** Los equilibrios salen de factorizar, y la estabilidad del signo de $f'$. Silla-nodo: $x^2=-r$, con $f'=2x$. Transcrítica: $x(r-x)=0$, con $f'=r-2x$, que vale $r$ en $0$ y $-r$ en $x=r$. Horquillas: $x(r\mp x^2)=0$, con $f'=r\mp3x^2$, que vale $r$ en $0$ y $-2r$ en $x^2=\pm r$. Cuando $f'=0$ (los casos $r=0$) se mira el signo de $f$: $x^2$ y $-x^2$ no cambian de signo (semiestable); $-x^3$ empuja hacia el cero (estable) y $x^3$ lo aleja (inestable).
 
 ∎
 
@@ -1469,7 +1469,7 @@ Una horquilla subcrítica sola es un modelo incompleto: deja escapar el estado h
 
 **Proposición 3.11** (las ramas de r x + x³ − x⁵). Los puntos fijos no nulos cumplen $x^2=\tfrac{1\pm\sqrt{1+4r}}2$. Las ramas con $x^2>\tfrac12$ son estables, las de $0<x^2<\tfrac12$ inestables, y $x=0$ es estable si $r<0$. Hay dos sillas-nodo en $r=-\tfrac14$, $x=\pm1/\sqrt2\approx\pm0{,}707107$, y una horquilla subcrítica en $r=0$.
 
-**Demostración · [Proposición 3.11](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hist).** Para $x\neq0$, $f=0$ equivale a $x^4-x^2-r=0$, de donde sale la fórmula en $x^2$. Sobre esas ramas $r=x^4-x^2$, así que $f'=r+3x^2-5x^4=2x^2-4x^4=2x^2(1-2x^2)$: negativa si $x^2>\tfrac12$ y positiva si $x^2<\tfrac12$. En $x=0$, $f'=r$. La curva $r=x^4-x^2$ tiene su mínimo $-\tfrac14$ en $x^2=\tfrac12$, donde $f_{xx}\neq0$ y $f_r=x\neq0$: silla-nodo. En $(0,0)$, $f$ es impar, $f_{xr}=1$ y $c=1>0$: subcrítica. $\blacksquare$
+**Demostración · [Proposición 3.11](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hist).** Para $x\neq0$, $f=0$ equivale a $x^4-x^2-r=0$, de donde sale la fórmula en $x^2$. Sobre esas ramas $r=x^4-x^2$, así que $f'=r+3x^2-5x^4=2x^2-4x^4=2x^2(1-2x^2)$: negativa si $x^2>\tfrac12$ y positiva si $x^2<\tfrac12$. En $x=0$, $f'=r$. La curva $r=x^4-x^2$ tiene su mínimo $-\tfrac14$ en $x^2=\tfrac12$, donde $f_{xx}\neq0$ y $f_r=x\neq0$: silla-nodo. En $(0,0)$, $f$ es impar, $f_{xr}=1$ y $c=1>0$: subcrítica.
 
 ∎
 
@@ -1501,7 +1501,7 @@ $$
 
 Hay tres puntos fijos si $|h|<h_c(r)$ (estable, inestable, estable), uno si $|h|>h_c(r)$ y dos si $|h|=h_c(r)$.
 
-**Demostración · [Proposición 3.12](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hc).** $f'(x)=r-3x^2$. Si $r\le0$, $f$ es estrictamente decreciente y va de $+\infty$ a $-\infty$: un solo cero. Si $r>0$, $f$ baja hasta $x=-\sqrt{r/3}$, sube hasta $x=\sqrt{r/3}$ y vuelve a bajar. En el mínimo, $f=h-\tfrac{2r}{3}\sqrt{r/3}=h-h_c$; en el máximo, $f=h+h_c$. Hay tres ceros si el mínimo es negativo y el máximo positivo, o sea $|h|<h_c$; en cada tramo decreciente el cero es estable y en el creciente, inestable. Si $|h|>h_c$ el mínimo y el máximo tienen el mismo signo y queda uno. Si $|h|=h_c$, uno de los extremos toca el eje: es un cero doble, además del cero simple del otro lado. $\blacksquare$
+**Demostración · [Proposición 3.12](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-hc).** $f'(x)=r-3x^2$. Si $r\le0$, $f$ es estrictamente decreciente y va de $+\infty$ a $-\infty$: un solo cero. Si $r>0$, $f$ baja hasta $x=-\sqrt{r/3}$, sube hasta $x=\sqrt{r/3}$ y vuelve a bajar. En el mínimo, $f=h-\tfrac{2r}{3}\sqrt{r/3}=h-h_c$; en el máximo, $f=h+h_c$. Hay tres ceros si el mínimo es negativo y el máximo positivo, o sea $|h|<h_c$; en cada tramo decreciente el cero es estable y en el creciente, inestable. Si $|h|>h_c$ el mínimo y el máximo tienen el mismo signo y queda uno. Si $|h|=h_c$, uno de los extremos toca el eje: es un cero doble, además del cero simple del otro lado.
 
 ∎
 
@@ -1624,7 +1624,7 @@ Su cúspide está en $x=\sqrt3$, con $k=3\sqrt3\approx5{,}196152$ y $r=3\sqrt3/8
 
 **Demostración · [Proposición 3.14](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html#sd03-pliegues).** Para $0<x<k$ define $p(x)=\dfrac{x}{(1+x^2)(1-x/k)}$. Entonces $f(x)=x(1-x/k)\,\big(r-p(x)\big)$: los equilibrios son las soluciones de $p(x)=r$ (no puede haber ninguno con $x\ge k$), y $f>0$ donde $p<r$. Derivando, el signo de $p'$ es el de $k-kx^2+2x^3$. Si $x\le1$ es positivo. Si $x>1$, es positivo justo cuando $k<\kappa(x)=2x^3/(x^2-1)$. Como $\kappa'(x)=2x^2(x^2-3)/(x^2-1)^2$, $\kappa$ tiene su mínimo $3\sqrt3$ en $x=\sqrt3$.
 
-Si $k\le3\sqrt3$, $p$ es estrictamente creciente de $0$ a $\infty$: un solo equilibrio. Si $k>3\sqrt3$, $p$ sube en $(0,a)$, baja en $(a,b)$ y sube en $(b,k)$, así que hay tres soluciones si y solo si $p(b)<r<p(a)$; como $f$ tiene el signo de $r-p$, el primero y el tercero son estables y el del medio inestable. En un pliegue $p'=0$ (o sea $k=\kappa(x)$) y $r=p(x)$; sustituyendo $k$ en $p$ sale $r=2x^3/(1+x^2)^2$. Las dos ramas $x<\sqrt3$ y $x>\sqrt3$ se juntan donde $\kappa'=0$. $\blacksquare$
+Si $k\le3\sqrt3$, $p$ es estrictamente creciente de $0$ a $\infty$: un solo equilibrio. Si $k>3\sqrt3$, $p$ sube en $(0,a)$, baja en $(a,b)$ y sube en $(b,k)$, así que hay tres soluciones si y solo si $p(b)<r<p(a)$; como $f$ tiene el signo de $r-p$, el primero y el tercero son estables y el del medio inestable. En un pliegue $p'=0$ (o sea $k=\kappa(x)$) y $r=p(x)$; sustituyendo $k$ en $p$ sale $r=2x^3/(1+x^2)^2$. Las dos ramas $x<\sqrt3$ y $x>\sqrt3$ se juntan donde $\kappa'=0$.
 
 ∎
 
@@ -1796,7 +1796,7 @@ $$
 
 En nodos y focos, $\tau<0$ da estabilidad y $\tau>0$ inestabilidad.
 
-**Demostración · [Proposición 4.1](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#sd04-clasif).** Todo sale de [(4.1)](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#eq:sd04-caract). Si $\Delta<0$, el discriminante $\tau^2-4\Delta$ es positivo y el producto de las raíces es negativo. Si $\Delta>0$ y las raíces son reales, tienen el mismo signo (su producto es positivo), que es el de su suma $\tau$. Si el discriminante es negativo, las raíces son $\tau/2\pm i\sqrt{4\Delta-\tau^2}/2$. Si $\Delta=0$, $\lambda=0$ es raíz y existe $\mathbf v\ne0$ con $A\mathbf v=0$: toda la recta $\mathbb R\mathbf v$ son puntos fijos. $\blacksquare$
+**Demostración · [Proposición 4.1](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#sd04-clasif).** Todo sale de [(4.1)](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#eq:sd04-caract). Si $\Delta<0$, el discriminante $\tau^2-4\Delta$ es positivo y el producto de las raíces es negativo. Si $\Delta>0$ y las raíces son reales, tienen el mismo signo (su producto es positivo), que es el de su suma $\tau$. Si el discriminante es negativo, las raíces son $\tau/2\pm i\sqrt{4\Delta-\tau^2}/2$. Si $\Delta=0$, $\lambda=0$ es raíz y existe $\mathbf v\ne0$ con $A\mathbf v=0$: toda la recta $\mathbb R\mathbf v$ son puntos fijos.
 
 ∎
 
@@ -1977,7 +1977,7 @@ $$
 Por [(4.2)](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#eq:sd04-taylor) hay $\delta>0$ con $|\mathbf r(\mathbf u)|\le|\mathbf u|/(4\mu_M)$ si $|\mathbf u|\le\delta$; allí $V'\le-|\mathbf u|^2/2\le-V/(2\mu_M)$. Sea $c=\mu_m\delta^2$: el conjunto $\{V\le c\}$ está dentro del disco $|\mathbf u|\le\delta$. Una solución que empieza en él no puede salir, porque $V$ no crece mientras está dentro; en consecuencia existe para todo $t\ge0$. Integrando, $V(t)\le V(0)e^{-t/(2\mu_M)}$, y entonces
 
 $$
-|\mathbf u(t)|\le\sqrt{\mu_M/\mu_m}\;|\mathbf u(0)|\,e^{-t/(4\mu_M)} .\qquad\blacksquare
+|\mathbf u(t)|\le\sqrt{\mu_M/\mu_m}\;|\mathbf u(0)|\,e^{-t/(4\mu_M)} .
 $$
 
 ∎
@@ -2008,7 +2008,7 @@ $$
 
 y de modo simétrico $h(x)=-\delta e^{aT_-(x)}$ para $x<0$, con $T_-(x)=\int_{-\delta}^xds/f(s)$. Como $a<0$ y $T\to\infty$, $h$ es continua en $0$. Fuera de $0$ es derivable con $h'(x)=a\,h(x)/f(x)>0$, porque $ah$ y $f$ tienen el mismo signo. Así $h$ es estrictamente creciente, con $h(\pm\delta)=\pm\delta$: es un homeomorfismo de $[-\delta,\delta]$.
 
-Conjugación: para $t\ge0$ y $x>0$, la solución desde $x$ sigue en $(0,\delta]$ y el tiempo desde $\delta$ hasta $\varphi_t(x)$ es $T(x)+t$. Luego $h(\varphi_t(x))=\delta e^{a(T(x)+t)}=e^{at}h(x)$. Con $x<0$ es igual, y para $t<0$ vale mientras la órbita siga en el intervalo. $\blacksquare$
+Conjugación: para $t\ge0$ y $x>0$, la solución desde $x$ sigue en $(0,\delta]$ y el tiempo desde $\delta$ hasta $\varphi_t(x)$ es $T(x)+t$. Luego $h(\varphi_t(x))=\delta e^{a(T(x)+t)}=e^{at}h(x)$. Con $x<0$ es igual, y para $t<0$ vale mientras la órbita siga en el intervalo.
 
 ∎
 
@@ -2048,7 +2048,7 @@ $$
 \rho\rho'=a\rho^4\ \Rightarrow\ \rho'=a\rho^3,\qquad\theta'=1 .
 $$
 
-Se separan variables: $\rho(t)=\rho_0/\sqrt{1-2a\rho_0^2t}$. Si $a<0$, $\rho\to0$ con $\theta$ creciendo sin parar (espiral hacia dentro). Si $a=0$, $\rho=\rho_0$. Si $a>0$, $\rho$ crece y escapa a infinito en $t^*=1/(2a\rho_0^2)$. $\blacksquare$
+Se separan variables: $\rho(t)=\rho_0/\sqrt{1-2a\rho_0^2t}$. Si $a<0$, $\rho\to0$ con $\theta$ creciendo sin parar (espiral hacia dentro). Si $a=0$, $\rho=\rho_0$. Si $a>0$, $\rho$ crece y escapa a infinito en $t^*=1/(2a\rho_0^2)$.
 
 ∎
 
@@ -2102,7 +2102,7 @@ Como las órbitas no se cruzan ([cap. 1](https://aaramirez.github.io/mate-sistem
 
 **Proposición 4.17** (las cuencas son abiertas e invariantes). $B(\mathbf x^*)$ es un conjunto abierto e invariante.
 
-**Demostración · [Proposición 4.17](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#sd04-abierta).** Invariante: $\varphi_t(\varphi_s\mathbf x)=\varphi_{t+s}\mathbf x$, así que el límite en $t\to\infty$ no cambia. Abierta: por la estabilidad asintótica hay un disco $D$ alrededor de $\mathbf x^*$ contenido en $B(\mathbf x^*)$. Si $\mathbf x\in B(\mathbf x^*)$, hay $T$ con $\varphi_T(\mathbf x)$ en el interior de $D$. Como $\varphi_T$ es continua respecto de la condición inicial, $\varphi_T(\mathbf y)\in D$ para todo $\mathbf y$ cerca de $\mathbf x$, y entonces $\mathbf y\in B(\mathbf x^*)$. $\blacksquare$
+**Demostración · [Proposición 4.17](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html#sd04-abierta).** Invariante: $\varphi_t(\varphi_s\mathbf x)=\varphi_{t+s}\mathbf x$, así que el límite en $t\to\infty$ no cambia. Abierta: por la estabilidad asintótica hay un disco $D$ alrededor de $\mathbf x^*$ contenido en $B(\mathbf x^*)$. Si $\mathbf x\in B(\mathbf x^*)$, hay $T$ con $\varphi_T(\mathbf x)$ en el interior de $D$. Como $\varphi_T$ es continua respecto de la condición inicial, $\varphi_T(\mathbf y)\in D$ para todo $\mathbf y$ cerca de $\mathbf x$, y entonces $\mathbf y\in B(\mathbf x^*)$.
 
 ∎
 
@@ -2293,7 +2293,7 @@ La última condición es imprescindible: sin ella, $E\equiv0$ haría conservativ
 
 **Proposición 5.3** (el criterio de la derivada). $E$ es constante a lo largo de las soluciones si y solo si $\nabla E(\mathbf x)\cdot\mathbf f(\mathbf x)=0$ en todo $U$. En ese caso cada órbita está contenida en un **conjunto de nivel** (*level set*) $\{E=c\}$.
 
-**Demostración · [Proposición 5.3](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-derivada).** Por la regla de la cadena ([cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/04-gradiente-y-regla-de-la-cadena.html)), si $\mathbf x(t)$ es solución, $\frac d{dt}E(\mathbf x(t))=\nabla E(\mathbf x(t))\cdot\mathbf f(\mathbf x(t))$. Si el producto es cero en todo $U$, la derivada es cero y $E(\mathbf x(t))$ es constante. Recíprocamente, si $E(\mathbf x(t))$ es constante, la derivada en $t=0$ de la solución que sale de $\mathbf x$ da $\nabla E(\mathbf x)\cdot\mathbf f(\mathbf x)=0$. $\blacksquare$
+**Demostración · [Proposición 5.3](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-derivada).** Por la regla de la cadena ([cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/04-gradiente-y-regla-de-la-cadena.html)), si $\mathbf x(t)$ es solución, $\frac d{dt}E(\mathbf x(t))=\nabla E(\mathbf x(t))\cdot\mathbf f(\mathbf x(t))$. Si el producto es cero en todo $U$, la derivada es cero y $E(\mathbf x(t))$ es constante. Recíprocamente, si $E(\mathbf x(t))$ es constante, la derivada en $t=0$ de la solución que sale de $\mathbf x$ da $\nabla E(\mathbf x)\cdot\mathbf f(\mathbf x)=0$.
 
 ∎
 
@@ -2323,7 +2323,7 @@ Un sistema conservativo tiene una limitación estricta, que la analogía del map
 
 **Teorema 5.4** (no hay atractores). Sea $E$ una cantidad conservada de $\mathbf x'=\mathbf f(\mathbf x)$ y sea $\Gamma$ un punto fijo o una órbita periódica. No existe un abierto de condiciones iniciales cuyas órbitas tiendan todas a $\Gamma$ cuando $t\to\infty$. En particular, un sistema conservativo no tiene puntos fijos asintóticamente estables.
 
-**Demostración · [Teorema 5.4](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-sin-atractores).** Supón que $W$ es un abierto y que $\operatorname{dist}(\varphi_t(\mathbf x),\Gamma)\to0$ para todo $\mathbf x\in W$. $E$ es constante en $\Gamma$ (es un punto o una sola órbita), con valor $c$, y $\Gamma$ es compacto, así que $E$ es uniformemente continua en un entorno compacto de $\Gamma$. Por lo tanto $E(\varphi_t\mathbf x)\to c$. Como $E(\varphi_t\mathbf x)=E(\mathbf x)$ para todo $t$, resulta $E(\mathbf x)=c$ en todo $W$: $E$ sería constante en un abierto, contra la definición. Si $\mathbf x^*$ fuera asintóticamente estable, un entorno suyo sería ese abierto. $\blacksquare$
+**Demostración · [Teorema 5.4](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-sin-atractores).** Supón que $W$ es un abierto y que $\operatorname{dist}(\varphi_t(\mathbf x),\Gamma)\to0$ para todo $\mathbf x\in W$. $E$ es constante en $\Gamma$ (es un punto o una sola órbita), con valor $c$, y $\Gamma$ es compacto, así que $E$ es uniformemente continua en un entorno compacto de $\Gamma$. Por lo tanto $E(\varphi_t\mathbf x)\to c$. Como $E(\varphi_t\mathbf x)=E(\mathbf x)$ para todo $t$, resulta $E(\mathbf x)=c$ en todo $W$: $E$ sería constante en un abierto, contra la definición. Si $\mathbf x^*$ fuera asintóticamente estable, un entorno suyo sería ese abierto.
 
 ∎
 
@@ -2345,7 +2345,7 @@ Toma $\mathbf x_0\in W$, $\mathbf x_0\ne\mathbf x^*$, y $c=E(\mathbf x_0)\in(E(\
 
 Cerca de $\mathbf y\in C$, los puntos $\varphi_\tau\mathbf y$ con $\lvert\tau\rvert$ pequeño están en $K$ (porque $E$ se conserva) y, como $\mathbf f(\mathbf y)\ne0$ es tangente al arco, cubren un entorno de $\mathbf y$ en el arco. Así, **cada órbita contenida en $C$ es abierta en $C$**. Las órbitas reparten $C$ en abiertos disjuntos y $C$ es conexo: $C$ es una sola órbita.
 
-Falta ver que es periódica. Los conjuntos $A_n=\{\varphi_t\mathbf x_0:\lvert t\rvert<n\}$ son abiertos en $C$ (por el argumento anterior), crecen y cubren $C$. Como $C$ es compacto, $C=A_N$ para algún $N$. Entonces $\varphi_{2N}\mathbf x_0\in C=A_N$, es decir $\varphi_{2N}\mathbf x_0=\varphi_s\mathbf x_0$ con $\lvert s\rvert<N$, y la órbita tiene período $2N-s>0$. $\blacksquare$
+Falta ver que es periódica. Los conjuntos $A_n=\{\varphi_t\mathbf x_0:\lvert t\rvert<n\}$ son abiertos en $C$ (por el argumento anterior), crecen y cubren $C$. Como $C$ es compacto, $C=A_N$ para algún $N$. Entonces $\varphi_{2N}\mathbf x_0\in C=A_N$, es decir $\varphi_{2N}\mathbf x_0=\varphi_s\mathbf x_0$ con $\lvert s\rvert<N$, y la órbita tiene período $2N-s>0$.
 
 ∎
 
@@ -2375,7 +2375,7 @@ Aquí $q$ es la posición y $p$ el momento; para el péndulo, $q=\theta$, $p=\om
 
 **Corolario 5.9** (silla o centro). Un punto fijo de un sistema hamiltoniano del plano con $\det\operatorname{Hess}H\ne0$ es una silla (si el determinante es negativo) o un centro (si es positivo).
 
-**Demostración · [Corolario 5.9](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-silla-centro).** Con determinante negativo los valores propios son reales de signos opuestos: silla hiperbólica ([cap. 4](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html)). Con determinante positivo, el Hessiano es definido y, por Taylor ([extremos](https://aaramirez.github.io/mate-calculo-varias-variables/05-taylor-y-extremos.html)), $H$ tiene un extremo estricto y aislado en ese punto, que además es un punto crítico aislado. Aplica el [Teorema 5.6](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-centro-energia). $\blacksquare$
+**Demostración · [Corolario 5.9](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-silla-centro).** Con determinante negativo los valores propios son reales de signos opuestos: silla hiperbólica ([cap. 4](https://aaramirez.github.io/mate-sistemas-dinamicos/04-linealizacion.html)). Con determinante positivo, el Hessiano es definido y, por Taylor ([extremos](https://aaramirez.github.io/mate-calculo-varias-variables/05-taylor-y-extremos.html)), $H$ tiene un extremo estricto y aislado en ese punto, que además es un punto crítico aislado. Aplica el [Teorema 5.6](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-centro-energia).
 
 ∎
 
@@ -2395,7 +2395,7 @@ $$
 \det(I+hA+o(h))=(1+ha_{11})(1+ha_{22})-h^2a_{12}a_{21}+o(h)=1+h\,\text{tr}\,A+o(h).
 $$
 
-Luego $\frac d{dt}\det J=\text{tr}A\,\det J=\operatorname{div}\mathbf f(\varphi_t\mathbf x)\det J$. Integrando con $\det J(0)=1$ queda $\det J=\exp\int_0^t\operatorname{div}\mathbf f(\varphi_s\mathbf x)\,ds>0$, y con ello [(5.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#eq:sd05-liouville). Para un hamiltoniano, $\operatorname{div}\mathbf f=\partial_q H_p-\partial_p H_q=0$. $\blacksquare$
+Luego $\frac d{dt}\det J=\text{tr}A\,\det J=\operatorname{div}\mathbf f(\varphi_t\mathbf x)\det J$. Integrando con $\det J(0)=1$ queda $\det J=\exp\int_0^t\operatorname{div}\mathbf f(\varphi_s\mathbf x)\,ds>0$, y con ello [(5.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#eq:sd05-liouville). Para un hamiltoniano, $\operatorname{div}\mathbf f=\partial_q H_p-\partial_p H_q=0$.
 
 ∎
 
@@ -2543,7 +2543,7 @@ Para $R(x,y)=(x,-y)$ la condición dice que $f_1$ es impar en $y$ y $f_2$ es par
 
 **Proposición 5.12** (la película al revés). Si el sistema es reversible y $\mathbf x(t)$ es solución, entonces $\mathbf y(t)=R\,\mathbf x(-t)$ también. En términos del flujo, $\varphi_t(R\mathbf x)=R\,\varphi_{-t}(\mathbf x)$.
 
-**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-simetria).** $\mathbf y'(t)=-R\,\mathbf x'(-t)=-R\,\mathbf f(\mathbf x(-t))=\mathbf f(R\,\mathbf x(-t))=\mathbf f(\mathbf y(t))$. La segunda fórmula sale de comparar las condiciones iniciales y usar la unicidad. $\blacksquare$
+**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-simetria).** $\mathbf y'(t)=-R\,\mathbf x'(-t)=-R\,\mathbf f(\mathbf x(-t))=\mathbf f(R\,\mathbf x(-t))=\mathbf f(\mathbf y(t))$. La segunda fórmula sale de comparar las condiciones iniciales y usar la unicidad.
 
 ∎
 
@@ -2563,7 +2563,7 @@ $$
 
 Elige $\rho_0$ tal que, si $0<\rho<\rho_0$, sea $\theta'<-\nu/2$ y $\lvert\rho'/\theta'\rvert\le\rho$. Entonces $\theta$ decrece y $\rho$, como función de $\theta$, cumple $\lvert d\rho/d\theta\rvert\le\rho$: al girar un ángulo $\alpha$ crece a lo sumo $e^{\alpha}$ veces. Toma $\mathbf p_0$ en el semieje $x>0$ con $\rho<\rho_0e^{-2\pi}$. Su órbita gira $\pi$ sin salir del disco de radio $\rho_0$ y llega en un tiempo $T>0$ a un punto $\mathbf p_1$ del semieje $x<0$.
 
-Ahora usa la simetría: $\mathbf p_0$ y $\mathbf p_1$ están sobre el eje, así que $R\mathbf p_i=\mathbf p_i$. Por la [Proposición 5.12](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-simetria), $\varphi_T(\mathbf p_1)=\varphi_T(R\mathbf p_1)=R\,\varphi_{-T}(\mathbf p_1)=R\,\mathbf p_0=\mathbf p_0$. Entonces $\varphi_{2T}(\mathbf p_0)=\mathbf p_0$: la órbita es periódica. Y toda órbita que empieza con $\rho<\rho_0e^{-4\pi}$ cruza el semieje $x>0$ antes de girar $2\pi$, todavía con $\rho<\rho_0e^{-2\pi}$, de modo que es una de esas. $\blacksquare$
+Ahora usa la simetría: $\mathbf p_0$ y $\mathbf p_1$ están sobre el eje, así que $R\mathbf p_i=\mathbf p_i$. Por la [Proposición 5.12](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-simetria), $\varphi_T(\mathbf p_1)=\varphi_T(R\mathbf p_1)=R\,\varphi_{-T}(\mathbf p_1)=R\,\mathbf p_0=\mathbf p_0$. Entonces $\varphi_{2T}(\mathbf p_0)=\mathbf p_0$: la órbita es periódica. Y toda órbita que empieza con $\rho<\rho_0e^{-4\pi}$ cruza el semieje $x>0$ antes de girar $2\pi$, todavía con $\rho<\rho_0e^{-2\pi}$, de modo que es una de esas.
 
 ∎
 
@@ -2596,7 +2596,7 @@ $$
 T=4\int_0^{\theta_0}\frac{d\theta}{2\sqrt{k^2-\operatorname{sen}^2(\theta/2)}} .
 $$
 
-Sustituye $\operatorname{sen}\frac\theta2=k\operatorname{sen}u$, con $u\in[0,\tfrac\pi2]$. Entonces $\tfrac12\cos\frac\theta2\,d\theta=k\cos u\,du$, es decir $d\theta=\dfrac{2k\cos u\,du}{\sqrt{1-k^2\operatorname{sen}^2u}}$, y el denominador es $2k\cos u$. El cociente es $\dfrac{du}{\sqrt{1-k^2\operatorname{sen}^2u}}$: queda $T=4K(k)$. Si $k\to0$, el integrando tiende a $1$ uniformemente y $T\to4\cdot\frac\pi2=2\pi$. Si $k\to1$, el integrando crece hacia $1/\cos u$, cuya integral diverge; por convergencia monótona $T\to\infty$. $\blacksquare$
+Sustituye $\operatorname{sen}\frac\theta2=k\operatorname{sen}u$, con $u\in[0,\tfrac\pi2]$. Entonces $\tfrac12\cos\frac\theta2\,d\theta=k\cos u\,du$, es decir $d\theta=\dfrac{2k\cos u\,du}{\sqrt{1-k^2\operatorname{sen}^2u}}$, y el denominador es $2k\cos u$. El cociente es $\dfrac{du}{\sqrt{1-k^2\operatorname{sen}^2u}}$: queda $T=4K(k)$. Si $k\to0$, el integrando tiende a $1$ uniformemente y $T\to4\cdot\frac\pi2=2\pi$. Si $k\to1$, el integrando crece hacia $1/\cos u$, cuya integral diverge; por convergencia monótona $T\to\infty$.
 
 ∎
 
@@ -2616,7 +2616,7 @@ La separatriz es una de las pocas órbitas que se escriben con funciones element
 
 **Proposición 5.15** (la separatriz explícita). Las soluciones de energía $E=1$ con $\theta(0)=0$ son $\theta(t)=\pm(4\arctan e^{t}-\pi)$, con $\omega(t)=\pm2\operatorname{sech}t$.
 
-**Demostración · [Proposición 5.15](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-separatriz).** Con $E=1$, $\omega^2=2(1+\cos\theta)=4\cos^2\frac\theta2$. Toma $\omega=2\cos\frac\theta2$ y verifica $\theta=4\arctan e^t-\pi$: derivando, $\theta'=\dfrac{4e^t}{1+e^{2t}}=2\operatorname{sech}t$. Con $\alpha=\arctan e^t$, $\cos\frac\theta2=\cos(2\alpha-\tfrac\pi2)=\operatorname{sen}2\alpha=\dfrac{2e^t}{1+e^{2t}}=\operatorname{sech}t$. Así $\theta'=2\cos\frac\theta2=\omega$, y de $\omega=2\operatorname{sech}t$, $\omega'=-2\operatorname{sech}t\tanh t=-\operatorname{sen}\theta$, como debe. La otra rama es la imagen por $(\theta,\omega)\mapsto(-\theta,-\omega)$. $\blacksquare$
+**Demostración · [Proposición 5.15](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-separatriz).** Con $E=1$, $\omega^2=2(1+\cos\theta)=4\cos^2\frac\theta2$. Toma $\omega=2\cos\frac\theta2$ y verifica $\theta=4\arctan e^t-\pi$: derivando, $\theta'=\dfrac{4e^t}{1+e^{2t}}=2\operatorname{sech}t$. Con $\alpha=\arctan e^t$, $\cos\frac\theta2=\cos(2\alpha-\tfrac\pi2)=\operatorname{sen}2\alpha=\dfrac{2e^t}{1+e^{2t}}=\operatorname{sech}t$. Así $\theta'=2\cos\frac\theta2=\omega$, y de $\omega=2\operatorname{sech}t$, $\omega'=-2\operatorname{sech}t\tanh t=-\operatorname{sen}\theta$, como debe. La otra rama es la imagen por $(\theta,\omega)\mapsto(-\theta,-\omega)$.
 
 ∎
 
@@ -2648,7 +2648,7 @@ Los puntos fijos son $(0,0)$, silla, y $(\pm1,0)$, centros por el [Teorema 5.6](
 
 **Proposición 5.18** (las dos homoclínicas). En el doble pozo sin rozamiento, $x(t)=\pm\sqrt2\operatorname{sech}t$, $y(t)=x'(t)=\mp\sqrt2\operatorname{sech}t\tanh t$ son dos órbitas homoclínicas del origen.
 
-**Demostración · [Proposición 5.18](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-pozo).** Con $x=\sqrt2\operatorname{sech}t$, $x''=\sqrt2\operatorname{sech}t\,(\tanh^2t-\operatorname{sech}^2t)=\sqrt2\operatorname{sech}t\,(1-2\operatorname{sech}^2t)=x-x^3$, porque $x^3=2\sqrt2\operatorname{sech}^3t$. Luego $(x,x')$ es solución, con $x,x'\to0$ si $t\to\pm\infty$, así que es homoclínica. La otra es su imagen por $(x,y)\mapsto(-x,-y)$, que también es simetría del sistema. $\blacksquare$
+**Demostración · [Proposición 5.18](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html#sd05-pozo).** Con $x=\sqrt2\operatorname{sech}t$, $x''=\sqrt2\operatorname{sech}t\,(\tanh^2t-\operatorname{sech}^2t)=\sqrt2\operatorname{sech}t\,(1-2\operatorname{sech}^2t)=x-x^3$, porque $x^3=2\sqrt2\operatorname{sech}^3t$. Luego $(x,x')$ es solución, con $x,x'\to0$ si $t\to\pm\infty$, así que es homoclínica. La otra es su imagen por $(x,y)\mapsto(-x,-y)$, que también es simetría del sistema.
 
 ∎
 
@@ -2826,7 +2826,7 @@ En la recta no había oscilaciones ([cap. 2](https://aaramirez.github.io/mate-si
 
 **Proposición 6.3** (los sistemas lineales no tienen ciclos límite). Ninguna órbita cerrada de $\mathbf x'=A\mathbf x$ está aislada.
 
-**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-lineal).** Sea $\gamma(t)$ una solución periódica no constante y $c>0$. Por linealidad, $c\,\gamma(t)$ también es solución periódica. Si $c\ne1$, su órbita es distinta de la de $\gamma$: el máximo de $\|c\gamma(t)\|$ es $c$ veces el de $\|\gamma(t)\|$, que es positivo. Y con $c$ cerca de $1$ la nueva órbita está tan cerca de la original como se quiera. $\blacksquare$
+**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-lineal).** Sea $\gamma(t)$ una solución periódica no constante y $c>0$. Por linealidad, $c\,\gamma(t)$ también es solución periódica. Si $c\ne1$, su órbita es distinta de la de $\gamma$: el máximo de $\|c\gamma(t)\|$ es $c$ veces el de $\|\gamma(t)\|$, que es positivo. Y con $c$ cerca de $1$ la nueva órbita está tan cerca de la original como se quiera.
 
 ∎
 
@@ -2836,7 +2836,7 @@ Antes de buscar ciclos conviene saber dónde pueden estar.
 
 **Proposición 6.4** (toda órbita cerrada encierra un punto fijo). Sea $\Gamma$ una órbita cerrada cuyo interior $D$ está contenido en $U$. Entonces hay un punto fijo en $D$.
 
-**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-encierra).** Por el **teorema de la curva de Jordan** (*Jordan curve theorem*), una curva cerrada simple divide el plano en una parte acotada (el interior) y otra no acotada, y es la frontera de ambas; además, $\overline D=D\cup\Gamma$ es homeomorfo a un disco cerrado (teorema de Schoenflies). Una órbita que empieza en $D$ no puede cruzar $\Gamma$, porque dos órbitas distintas no se tocan: se queda en $\overline D$ y existe para todo $t$. Así, cada $\varphi_t$ lleva $\overline D$ en sí mismo y, por el **teorema del punto fijo de Brouwer** (*Brouwer fixed-point theorem*: toda función continua de un disco cerrado en sí mismo deja algún punto quieto), tiene un punto fijo. Sea $\mathbf p_n$ un punto fijo de $\varphi_{2^{-n}}$; una subsucesión tiende a $\mathbf p\in\overline D$. Si $n\ge m$, $\varphi_{2^{-m}}$ es una potencia de $\varphi_{2^{-n}}$ y fija a $\mathbf p_n$; pasando al límite, fija a $\mathbf p$. Entonces $\varphi_t(\mathbf p)=\mathbf p$ para todo $t=k2^{-m}$ y, por continuidad, para todo $t$: $\mathbf p$ es un punto fijo. No está en $\Gamma$, que no tiene ninguno. $\blacksquare$
+**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-encierra).** Por el **teorema de la curva de Jordan** (*Jordan curve theorem*), una curva cerrada simple divide el plano en una parte acotada (el interior) y otra no acotada, y es la frontera de ambas; además, $\overline D=D\cup\Gamma$ es homeomorfo a un disco cerrado (teorema de Schoenflies). Una órbita que empieza en $D$ no puede cruzar $\Gamma$, porque dos órbitas distintas no se tocan: se queda en $\overline D$ y existe para todo $t$. Así, cada $\varphi_t$ lleva $\overline D$ en sí mismo y, por el **teorema del punto fijo de Brouwer** (*Brouwer fixed-point theorem*: toda función continua de un disco cerrado en sí mismo deja algún punto quieto), tiene un punto fijo. Sea $\mathbf p_n$ un punto fijo de $\varphi_{2^{-n}}$; una subsucesión tiende a $\mathbf p\in\overline D$. Si $n\ge m$, $\varphi_{2^{-m}}$ es una potencia de $\varphi_{2^{-n}}$ y fija a $\mathbf p_n$; pasando al límite, fija a $\mathbf p$. Entonces $\varphi_t(\mathbf p)=\mathbf p$ para todo $t=k2^{-m}$ y, por continuidad, para todo $t$: $\mathbf p$ es un punto fijo. No está en $\Gamma$, que no tiene ninguno.
 
 ∎
 
@@ -2856,7 +2856,7 @@ $$
 0=V(\mathbf x(T))-V(\mathbf x(0))=\int_0^T\dot V(\mathbf x(t))\,dt .
 $$
 
-El integrando es continuo y no positivo, así que es cero en todo $[0,T]$: la solución es constante, contra lo supuesto. Si $\mathbf f=-\nabla V$, $\dot V=-\|\nabla V\|^2=-\|\mathbf x'\|^2$, que es cero en un intervalo solo si la solución no se mueve. $\blacksquare$
+El integrando es continuo y no positivo, así que es cero en todo $[0,T]$: la solución es constante, contra lo supuesto. Si $\mathbf f=-\nabla V$, $\dot V=-\|\nabla V\|^2=-\|\mathbf x'\|^2$, que es cero en un intervalo solo si la solución no se mueve.
 
 ∎
 
@@ -2872,7 +2872,7 @@ $$
 \iint_\Omega \nabla\cdot(g\mathbf f)\,dA=\oint_\Gamma g\,(\mathbf f\cdot\mathbf n)\,ds ,\tag{6.2}
 $$
 
-con $\mathbf n$ la normal exterior. Sobre $\Gamma$ el campo es tangente a la curva, así que $\mathbf f\cdot\mathbf n=0$ y el lado derecho vale $0$. El izquierdo no: el integrando tiene un solo signo y no es idénticamente cero en el abierto $\Omega$. Contradicción. $\blacksquare$
+con $\mathbf n$ la normal exterior. Sobre $\Gamma$ el campo es tangente a la curva, así que $\mathbf f\cdot\mathbf n=0$ y el lado derecho vale $0$. El izquierdo no: el integrando tiene un solo signo y no es idénticamente cero en el abierto $\Omega$. Contradicción.
 
 ∎
 
@@ -2918,7 +2918,7 @@ Para ver que una región es atrapante basta mirar su borde. Si es una curva de n
 
 **Lema 6.9** (propiedades del ω-límite). Si la órbita positiva de $\mathbf x$ está en un compacto $K\subset U$, entonces $\omega(\mathbf x)$ es no vacío, compacto, conexo, invariante, y $\operatorname{dist}(\varphi_t(\mathbf x),\omega(\mathbf x))\to0$.
 
-**Demostración · [Lema 6.9](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-omega).** Es no vacío porque toda sucesión en $K$ tiene una subsucesión convergente; es compacto por ser la intersección, sobre $\tau\ge0$, de las clausuras de $\{\varphi_t\mathbf x:t\ge\tau\}$. **Invariante:** si $\varphi_{t_n}\mathbf x\to\mathbf p$, por continuidad del flujo $\varphi_{t_n+s}\mathbf x\to\varphi_s\mathbf p$, así que $\varphi_s\mathbf p\in\omega(\mathbf x)$ (la solución por $\mathbf p$ no sale de $K$ y existe para todo $s$). **Distancia:** si no tendiera a $0$, un límite de puntos a distancia $\ge\delta>0$ estaría en $\omega(\mathbf x)$, imposible. **Conexo:** si $\omega(\mathbf x)=A\cup B$ con $A,B$ compactos no vacíos a distancia $\delta>0$, la órbita pasa una y otra vez cerca de $A$ y cerca de $B$; por el [valor intermedio](https://aaramirez.github.io/mate-analisis-real/05-continuidad.html), hay tiempos arbitrariamente grandes a distancia exactamente $\delta/2$ de $A$. Un límite de esos puntos está en $\omega(\mathbf x)$, a distancia $\delta/2$ de $A$ y al menos $\delta/2$ de $B$. Contradicción. $\blacksquare$
+**Demostración · [Lema 6.9](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-omega).** Es no vacío porque toda sucesión en $K$ tiene una subsucesión convergente; es compacto por ser la intersección, sobre $\tau\ge0$, de las clausuras de $\{\varphi_t\mathbf x:t\ge\tau\}$. **Invariante:** si $\varphi_{t_n}\mathbf x\to\mathbf p$, por continuidad del flujo $\varphi_{t_n+s}\mathbf x\to\varphi_s\mathbf p$, así que $\varphi_s\mathbf p\in\omega(\mathbf x)$ (la solución por $\mathbf p$ no sale de $K$ y existe para todo $s$). **Distancia:** si no tendiera a $0$, un límite de puntos a distancia $\ge\delta>0$ estaría en $\omega(\mathbf x)$, imposible. **Conexo:** si $\omega(\mathbf x)=A\cup B$ con $A,B$ compactos no vacíos a distancia $\delta>0$, la órbita pasa una y otra vez cerca de $A$ y cerca de $B$; por el [valor intermedio](https://aaramirez.github.io/mate-analisis-real/05-continuidad.html), hay tiempos arbitrariamente grandes a distancia exactamente $\delta/2$ de $A$. Un límite de esos puntos está en $\omega(\mathbf x)$, a distancia $\delta/2$ de $A$ y al menos $\delta/2$ de $B$. Contradicción.
 
 ∎
 
@@ -2930,7 +2930,7 @@ Lo propio del plano es que un segmento corta el paso. Sea $\mathbf p$ un punto *
 
 **Lema 6.10** (caja de flujo). Hay $\varepsilon>0$ tal que: (a) entre dos visitas de una órbita a $\Sigma$ pasa un tiempo mayor que $\varepsilon$; (b) si $\mathbf p_0$ es un punto interior de $\Sigma$, todo $\mathbf q$ suficientemente cercano a $\mathbf p_0$ tiene un tiempo pequeño $\tau(\mathbf q)$ con $\varphi_{\tau(\mathbf q)}\mathbf q\in\Sigma$, y $\varphi_{\tau(\mathbf q)}\mathbf q\to\mathbf p_0$ cuando $\mathbf q\to\mathbf p_0$.
 
-**Demostración · [Lema 6.10](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-seccion).** Sea $h(t,\mathbf q)=(\varphi_t\mathbf q-\mathbf p)\cdot\mathbf n$, que vale $0$ cuando $t=0$ y $\mathbf q\in\Sigma$. Su derivada en $t$ es $\mathbf f(\varphi_t\mathbf q)\cdot\mathbf n$, positiva para $\mathbf q$ cerca de $\Sigma$ y $|t|\le\varepsilon$. Entonces, desde $\mathbf q\in\Sigma$, $h>0$ para $0<t\le\varepsilon$ y $h<0$ para $-\varepsilon\le t<0$: eso da (a). (b) Dado $0<\eta\le\varepsilon$, $h(-\eta,\mathbf p_0)<0<h(\eta,\mathbf p_0)$, y por continuidad lo mismo vale para $\mathbf q$ cerca de $\mathbf p_0$. Como $h$ crece en $t$, hay un único $\tau\in(-\eta,\eta)$ con $h(\tau,\mathbf q)=0$. El punto $\varphi_\tau\mathbf q$ está en la recta de $\Sigma$, cerca de $\mathbf p_0$, así que está en el segmento. $\blacksquare$
+**Demostración · [Lema 6.10](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-seccion).** Sea $h(t,\mathbf q)=(\varphi_t\mathbf q-\mathbf p)\cdot\mathbf n$, que vale $0$ cuando $t=0$ y $\mathbf q\in\Sigma$. Su derivada en $t$ es $\mathbf f(\varphi_t\mathbf q)\cdot\mathbf n$, positiva para $\mathbf q$ cerca de $\Sigma$ y $|t|\le\varepsilon$. Entonces, desde $\mathbf q\in\Sigma$, $h>0$ para $0<t\le\varepsilon$ y $h<0$ para $-\varepsilon\le t<0$: eso da (a). (b) Dado $0<\eta\le\varepsilon$, $h(-\eta,\mathbf p_0)<0<h(\eta,\mathbf p_0)$, y por continuidad lo mismo vale para $\mathbf q$ cerca de $\mathbf p_0$. Como $h$ crece en $t$, hay un único $\tau\in(-\eta,\eta)$ con $h(\tau,\mathbf q)=0$. El punto $\varphi_\tau\mathbf q$ está en la recta de $\Sigma$, cerca de $\mathbf p_0$, así que está en el segmento.
 
 ∎
 
@@ -2946,7 +2946,7 @@ Lo propio del plano es que un segmento corta el paso. Sea $\mathbf p$ un punto *
 
 **La trampa.** Justo después de $t_2$ la órbita está en $I$, y para salir tendría que tocar $C$: no puede tocar el arco (sería periódica) ni cruzar $J$, porque los cruces van de $E$ hacia $I$. Queda en $I$ para siempre.
 
-**El siguiente cruce.** Con el mismo argumento, el trozo de $\Sigma$ del lado de $\mathbf q_1$ está en $E$ y el del lado de $\mathbf q_2$, en $I$. Luego $\mathbf q_3$ está más allá de $\mathbf q_2$. Se repite con cada par de cruces. $\blacksquare$
+**El siguiente cruce.** Con el mismo argumento, el trozo de $\Sigma$ del lado de $\mathbf q_1$ está en $E$ y el del lado de $\mathbf q_2$, en $I$. Luego $\mathbf q_3$ está más allá de $\mathbf q_2$. Se repite con cada par de cruces.
 
 ∎
 
@@ -2954,7 +2954,7 @@ Lo propio del plano es que un segmento corta el paso. Sea $\mathbf p$ un punto *
 
 **Lema 6.12** (el ω-límite toca una sección a lo sumo una vez). $\omega(\mathbf x)$ tiene a lo sumo un punto en el interior de $\Sigma$.
 
-**Demostración · [Lema 6.12](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-un-punto).** Si $\mathbf p\in\omega(\mathbf x)$ está en el interior de $\Sigma$, la órbita pasa cerca de $\mathbf p$ en tiempos arbitrariamente grandes y, por la caja de flujo, corta a $\Sigma$ en puntos que tienden a $\mathbf p$. Por la monotonía, los cruces forman una sucesión monótona (o constante) en un segmento compacto, que tiene un solo límite. Dos puntos distintos de $\omega(\mathbf x)$ serían dos límites. $\blacksquare$
+**Demostración · [Lema 6.12](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-un-punto).** Si $\mathbf p\in\omega(\mathbf x)$ está en el interior de $\Sigma$, la órbita pasa cerca de $\mathbf p$ en tiempos arbitrariamente grandes y, por la caja de flujo, corta a $\Sigma$ en puntos que tienden a $\mathbf p$. Por la monotonía, los cruces forman una sucesión monótona (o constante) en un segmento compacto, que tiene un solo límite. Dos puntos distintos de $\omega(\mathbf x)$ serían dos límites.
 
 ∎
 
@@ -2966,13 +2966,13 @@ Lo propio del plano es que un segmento corta el paso. Sea $\mathbf p$ un punto *
 
 **Demostración · [Teorema 6.13](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-pb).** **1. Hay una órbita periódica dentro.** Sea $\mathbf y\in\omega(\mathbf x)$. Por invariancia su órbita está en $\omega(\mathbf x)$, y también $\omega(\mathbf y)$, que es no vacío. Sea $\mathbf z\in\omega(\mathbf y)$; no es un punto fijo, así que hay una sección $\Sigma$ centrada en $\mathbf z$. La órbita de $\mathbf y$ pasa cerca de $\mathbf z$ una y otra vez, y por tanto cruza $\Sigma$ infinitas veces. Todos esos cruces están en $\omega(\mathbf x)\cap\Sigma$, que tiene un solo punto. Entonces la órbita de $\mathbf y$ pasa dos veces por el mismo punto: es periódica. Llamémosla $\Gamma\subseteq\omega(\mathbf x)$; contiene a $\mathbf z$.
 
-**2. No hay nada más.** Supongamos $\omega(\mathbf x)\ne\Gamma$. Como $\omega(\mathbf x)$ es conexo y $\Gamma$ es cerrada, $\Gamma$ no puede estar separada del resto: hay puntos $\mathbf y_n\in\omega(\mathbf x)\setminus\Gamma$ que tienden a un $\mathbf z\in\Gamma$. Con la sección en $\mathbf z$ y la caja de flujo, $\varphi_{\tau_n}\mathbf y_n\in\Sigma$. Ese punto está en $\omega(\mathbf x)\cap\Sigma$, así que es $\mathbf z$. Entonces $\mathbf y_n$ está en la órbita de $\mathbf z$, que es $\Gamma$. Contradicción. $\blacksquare$
+**2. No hay nada más.** Supongamos $\omega(\mathbf x)\ne\Gamma$. Como $\omega(\mathbf x)$ es conexo y $\Gamma$ es cerrada, $\Gamma$ no puede estar separada del resto: hay puntos $\mathbf y_n\in\omega(\mathbf x)\setminus\Gamma$ que tienden a un $\mathbf z\in\Gamma$. Con la sección en $\mathbf z$ y la caja de flujo, $\varphi_{\tau_n}\mathbf y_n\in\Sigma$. Ese punto está en $\omega(\mathbf x)\cap\Sigma$, así que es $\mathbf z$. Entonces $\mathbf y_n$ está en la órbita de $\mathbf z$, que es $\Gamma$. Contradicción.
 
 ∎
 
 **Corolario 6.14** (la región atrapante sin puntos fijos). Una región atrapante sin puntos fijos contiene una órbita periódica.
 
-**Demostración · [Corolario 6.14](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-region).** Para cualquier $\mathbf x\in K$, $\omega(\mathbf x)\subseteq K$ no tiene puntos fijos: es una órbita periódica por el [Teorema 6.13](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-pb). $\blacksquare$
+**Demostración · [Corolario 6.14](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-region).** Para cualquier $\mathbf x\in K$, $\omega(\mathbf x)\subseteq K$ no tiene puntos fijos: es una órbita periódica por el [Teorema 6.13](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-pb).
 
 ∎
 
@@ -2986,7 +2986,7 @@ $$
 \dot V=(\mathbf x-\mathbf p)^{\mathsf T}(A^{\mathsf T}Q+QA)(\mathbf x-\mathbf p)+o(\|\mathbf x-\mathbf p\|^2)=\|\mathbf x-\mathbf p\|^2+o(\|\mathbf x-\mathbf p\|^2),
 $$
 
-positiva en una vecindad perforada de $\mathbf p$. $\blacksquare$
+positiva en una vecindad perforada de $\mathbf p$.
 
 ∎
 
@@ -3026,7 +3026,7 @@ $$
 
 **Proposición 6.19** (el ciclo sale de la franja). Toda órbita periódica de van der Pol llega a $|x|>\sqrt3$. En particular, ninguna cabe en el disco de radio $\sqrt3$ del plano de Liénard.
 
-**Demostración · [Proposición 6.19](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-sale).** Sobre una órbita de período $T$, $\int_0^TE'\,dt=0$. Si fuera siempre $|x|\le\sqrt3$, tendríamos $E'\ge0$, y por tanto $E'=0$ en todo instante, es decir $x\in\{0,\pm\sqrt3\}$. Por continuidad $x$ sería constante, y entonces [(6.3)](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#eq:sd06-lienard) obliga a $y$ a ser constante: no hay oscilación. $\blacksquare$
+**Demostración · [Proposición 6.19](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-sale).** Sobre una órbita de período $T$, $\int_0^TE'\,dt=0$. Si fuera siempre $|x|\le\sqrt3$, tendríamos $E'\ge0$, y por tanto $E'=0$ en todo instante, es decir $x\in\{0,\pm\sqrt3\}$. Por continuidad $x$ sería constante, y entonces [(6.3)](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#eq:sd06-lienard) obliga a $y$ a ser constante: no hay oscilación.
 
 ∎
 
@@ -3070,7 +3070,7 @@ $$
 t_{\text{lento}}=\mu\int_1^2\Big(x-\frac1x\Big)dx=\mu\Big(\frac32-\ln2\Big).
 $$
 
-La rama izquierda es simétrica: en total $(3-2\ln2)\mu$. En un salto, mientras $|y-F(x)|\ge\delta>0$ se cumple $|x'|\ge\mu\delta$, y como $x$ recorre una longitud de a lo sumo $4$, ese trozo dura a lo sumo $4/(\mu\delta)$. $\blacksquare$
+La rama izquierda es simétrica: en total $(3-2\ln2)\mu$. En un salto, mientras $|y-F(x)|\ge\delta>0$ se cumple $|x'|\ge\mu\delta$, y como $x$ recorre una longitud de a lo sumo $4$, ese trozo dura a lo sumo $4/(\mu\delta)$.
 
 ∎
 
@@ -3200,7 +3200,7 @@ $$
 \operatorname{tr}=-\frac{b^4+(2a-1)b^2+a(1+a)}{a+b^2}.
 $$
 
-Si vale [(6.6)](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#eq:sd06-selkov), la traza es positiva y el punto es un repulsor. Quitando una elipse chica ([Lema 6.15](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-repulsor)) queda una región atrapante sin puntos fijos, y se aplica el [Corolario 6.14](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-region). $\blacksquare$
+Si vale [(6.6)](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#eq:sd06-selkov), la traza es positiva y el punto es un repulsor. Quitando una elipse chica ([Lema 6.15](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-repulsor)) queda una región atrapante sin puntos fijos, y se aplica el [Corolario 6.14](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html#sd06-region).
 
 ∎
 
@@ -3356,7 +3356,7 @@ Sea $\mathbf x'=\mathbf f(\mathbf x,\mu)$ con $\mathbf x\in\mathbb R^2$, $\mu\in
 
 **Proposición 7.1** (sin valor propio en el eje imaginario no hay bifurcación local de equilibrios). Sea $\mathbf x_0$ un punto fijo para $\mu=\mu_0$ tal que ningún valor propio de $D\mathbf f(\mathbf x_0,\mu_0)$ tiene parte real nula. Entonces, para $\mu$ cerca de $\mu_0$, hay un único punto fijo $\mathbf x^*(\mu)$ cerca de $\mathbf x_0$, depende de $\mu$ de forma $C^1$ y tiene el mismo tipo de estabilidad.
 
-**Demostración · [Proposición 7.1](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-persiste).** Cero no es valor propio, así que $D\mathbf f(\mathbf x_0,\mu_0)$ es invertible. Por el [teorema de la función implícita](https://aaramirez.github.io/mate-calculo-varias-variables/06-implicita-e-inversa.html), cerca de $(\mathbf x_0,\mu_0)$ las soluciones de $\mathbf f(\mathbf x,\mu)=0$ forman la gráfica de una única función $C^1$, $\mathbf x^*(\mu)$. La matriz $D\mathbf f(\mathbf x^*(\mu),\mu)$ depende continuamente de $\mu$, y con ella las raíces $\lambda=\tfrac12\big(\tau\pm\sqrt{\tau^2-4\Delta}\big)$, donde $\tau$ es la traza y $\Delta$ el determinante. Las partes reales, que no eran nulas en $\mu_0$, conservan el signo cerca de $\mu_0$. $\blacksquare$
+**Demostración · [Proposición 7.1](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-persiste).** Cero no es valor propio, así que $D\mathbf f(\mathbf x_0,\mu_0)$ es invertible. Por el [teorema de la función implícita](https://aaramirez.github.io/mate-calculo-varias-variables/06-implicita-e-inversa.html), cerca de $(\mathbf x_0,\mu_0)$ las soluciones de $\mathbf f(\mathbf x,\mu)=0$ forman la gráfica de una única función $C^1$, $\mathbf x^*(\mu)$. La matriz $D\mathbf f(\mathbf x^*(\mu),\mu)$ depende continuamente de $\mu$, y con ella las raíces $\lambda=\tfrac12\big(\tau\pm\sqrt{\tau^2-4\Delta}\big)$, donde $\tau$ es la traza y $\Delta$ el determinante. Las partes reales, que no eran nulas en $\mu_0$, conservan el signo cerca de $\mu_0$.
 
 ∎
 
@@ -3401,7 +3401,7 @@ El número $l$ es el **primer coeficiente de Lyapunov** (*first Lyapunov coeffic
 
 (b) La ecuación de $\rho$ no depende de $\theta$: es un flujo en la recta. En $\rho>0$ sus puntos fijos cumplen $\alpha\mu+l\rho^2=0$, que tiene solución positiva, única, si y solo si $\alpha\mu/l<0$. Si $\rho(0)$ no es punto fijo, $\rho(t)$ es estrictamente monótona ([cap. 2](https://aaramirez.github.io/mate-sistemas-dinamicos/02-flujos-en-la-recta.html)) y no vuelve a su valor inicial: fuera del círculo no hay órbitas periódicas. Sobre él, $\theta'$ es constante, igual a $\omega+\kappa\rho^{*2}$, que no es cero para $\mu$ pequeño.
 
-(c) Con $g(\rho)=\alpha\mu\rho+l\rho^3$, $g'(\rho^*)=\alpha\mu+3l\rho^{*2}=-2\alpha\mu$, cuyo signo es el de $l$ porque $\alpha\mu/l<0$ y $\alpha>0$. Si $l<0$, el radio converge a $\rho^*$; si $l>0$, se aleja. (d) Es el tiempo en que $\theta$ avanza $2\pi$. $\blacksquare$
+(c) Con $g(\rho)=\alpha\mu\rho+l\rho^3$, $g'(\rho^*)=\alpha\mu+3l\rho^{*2}=-2\alpha\mu$, cuyo signo es el de $l$ porque $\alpha\mu/l<0$ y $\alpha>0$. Si $l<0$, el radio converge a $\rho^*$; si $l>0$, se aleja. (d) Es el tiempo en que $\theta$ avanza $2\pi$.
 
 ∎
 
@@ -3431,7 +3431,7 @@ $$
 
 Si $\mu<-\tfrac14$ no hay ninguno. Si $-\tfrac14<\mu<0$ hay dos: $\rho_-$ inestable y $\rho_+$ estable, y el origen es estable. Si $\mu>0$ hay uno, $\rho_+$, estable, y el origen es inestable.
 
-**Demostración · [Teorema 7.7](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-ciclos-sub).** Como en la [Teorema 7.5](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-hopf-polar), los ciclos son los ceros positivos de $g$. Con $u=\rho^2$ queda $u^2-u-\mu=0$, de donde [(7.2)](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#eq:sd07-radios). Para $\mu<-\tfrac14$ el discriminante es negativo; para $-\tfrac14<\mu<0$ las dos raíces son positivas y distintas; para $\mu>0$, $u_-<0$. La estabilidad sale del signo de $g$: se factoriza $g(\rho)=-\rho\,(\rho^2-u_-)(\rho^2-u_+)$. Con dos raíces, $g<0$ en $(0,\rho_-)$, $g>0$ en $(\rho_-,\rho_+)$ y $g<0$ después. Con $\mu>0$, $g>0$ en $(0,\rho_+)$ y $g<0$ después. $\blacksquare$
+**Demostración · [Teorema 7.7](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-ciclos-sub).** Como en la [Teorema 7.5](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-hopf-polar), los ciclos son los ceros positivos de $g$. Con $u=\rho^2$ queda $u^2-u-\mu=0$, de donde [(7.2)](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#eq:sd07-radios). Para $\mu<-\tfrac14$ el discriminante es negativo; para $-\tfrac14<\mu<0$ las dos raíces son positivas y distintas; para $\mu>0$, $u_-<0$. La estabilidad sale del signo de $g$: se factoriza $g(\rho)=-\rho\,(\rho^2-u_-)(\rho^2-u_+)$. Con dos raíces, $g<0$ en $(0,\rho_-)$, $g>0$ en $(\rho_-,\rho_+)$ y $g<0$ después. Con $\mu>0$, $g>0$ en $(0,\rho_+)$ y $g<0$ después.
 
 ∎
 
@@ -3482,7 +3482,7 @@ $$
 T=\int_{-\infty}^{\infty}\frac{2\,du}{\mu(1+u^2)-2u}=\frac2\mu\int_{-\infty}^{\infty}\frac{du}{(u-1/\mu)^2+b^2},\qquad b=\frac{\sqrt{\mu^2-1}}{\mu}.
 $$
 
-La última integral vale $\pi/b$, así que $T=2\pi/(\mu b)=2\pi/\sqrt{\mu^2-1}$. Para la asintótica, $\mu^2-1=(\mu-1)(\mu+1)$ y $\mu+1\to2$. $\blacksquare$
+La última integral vale $\pi/b$, así que $T=2\pi/(\mu b)=2\pi/\sqrt{\mu^2-1}$. Para la asintótica, $\mu^2-1=(\mu-1)(\mu+1)$ y $\mu+1\to2$.
 
 ∎
 
@@ -3513,7 +3513,7 @@ $$
 
 *El retorno.* Componiendo con la vuelta, la aplicación de la sección $v=\delta$ en sí misma es $P(u)=\beta+a\delta(u/\delta)^\nu+o(u^\nu)$. Como $\nu>1$, $P(u)-\beta=o(u)$ y $P'(u)\to0$ cuando $u\to0$. Entonces, para $\beta>0$ pequeño, $P$ lleva el intervalo $[\beta/2,2\beta]$ dentro de sí mismo y es una contracción: tiene un único punto fijo $u^*$, que es atractor, y $u^*=\beta+o(\beta)$.
 
-*El período.* Es el paso por la silla más la vuelta: $T=\lambda_u^{-1}\ln(\delta/u^*)+O(1)$. Como $u^*/\beta\to1$ y $\beta/(\mu-\mu_c)\to\beta'(\mu_c)\ne0$, $\ln(1/u^*)=\ln(1/|\mu-\mu_c|)+O(1)$. $\blacksquare$
+*El período.* Es el paso por la silla más la vuelta: $T=\lambda_u^{-1}\ln(\delta/u^*)+O(1)$. Como $u^*/\beta\to1$ y $\beta/(\mu-\mu_c)\to\beta'(\mu_c)\ne0$, $\ln(1/u^*)=\ln(1/|\mu-\mu_c|)+O(1)$.
 
 ∎
 
@@ -3562,7 +3562,7 @@ El teorema se enuncia sin demostración (Andronov y colaboradores; Hopf, 1942): 
 
 **Proposición 7.12** (la parte cúbica de l es un promedio). Si $f$ y $g$ son polinomios homogéneos cúbicos, el promedio sobre $\theta$ de la velocidad radial $(xf+yg)/\rho$ es $l\rho^3$, con $l$ dado por [(7.6)](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#eq:sd07-gh).
 
-**Demostración · [Proposición 7.12](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-promedio).** Con $x=\rho c$, $y=\rho s$ (donde $c=\cos\theta$, $s=\operatorname{sen}\theta$), los términos $\pm\omega$ se cancelan en $\rho'=(xx'+yy')/\rho=(xf+yg)/\rho$. Por Taylor, $f=\tfrac16f_{xxx}x^3+\tfrac12f_{xxy}x^2y+\tfrac12f_{xyy}xy^2+\tfrac16f_{yyy}y^3$, y lo mismo $g$. Los promedios sobre una vuelta son $\langle c^4\rangle=\langle s^4\rangle=\tfrac38$, $\langle c^2s^2\rangle=\tfrac18$ y $\langle c^3s\rangle=\langle cs^3\rangle=0$. Entonces $\langle xf\rangle/\rho^4=\tfrac16\tfrac38f_{xxx}+\tfrac12\tfrac18f_{xyy}=\tfrac1{16}(f_{xxx}+f_{xyy})$, y por simetría $\langle yg\rangle/\rho^4=\tfrac1{16}(g_{xxy}+g_{yyy})$. $\blacksquare$
+**Demostración · [Proposición 7.12](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-promedio).** Con $x=\rho c$, $y=\rho s$ (donde $c=\cos\theta$, $s=\operatorname{sen}\theta$), los términos $\pm\omega$ se cancelan en $\rho'=(xx'+yy')/\rho=(xf+yg)/\rho$. Por Taylor, $f=\tfrac16f_{xxx}x^3+\tfrac12f_{xxy}x^2y+\tfrac12f_{xyy}xy^2+\tfrac16f_{yyy}y^3$, y lo mismo $g$. Los promedios sobre una vuelta son $\langle c^4\rangle=\langle s^4\rangle=\tfrac38$, $\langle c^2s^2\rangle=\tfrac18$ y $\langle c^3s\rangle=\langle cs^3\rangle=0$. Entonces $\langle xf\rangle/\rho^4=\tfrac16\tfrac38f_{xxx}+\tfrac12\tfrac18f_{xyy}=\tfrac1{16}(f_{xxx}+f_{xyy})$, y por simetría $\langle yg\rangle/\rho^4=\tfrac1{16}(g_{xxy}+g_{yyy})$.
 
 ∎
 
@@ -3610,7 +3610,7 @@ $$
 l=-\frac6{16}+\frac{f_{xy}f_{xx}}{16a}=-\frac38-\frac{1-a^2}{4a^2}=-\frac{a^2+2}{8a^2}<0.
 $$
 
-Por la [Teorema 7.11](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-hopf), la bifurcación es supercrítica. $\blacksquare$
+Por la [Teorema 7.11](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-hopf), la bifurcación es supercrítica.
 
 ∎
 
@@ -3622,7 +3622,7 @@ El teorema de Hopf solo habla de $b$ cerca de $2$. Poincaré-Bendixson ([cap. 6]
 
 **Demostración · [Proposición 7.18](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html#sd07-atrapante).** Se mira el campo en cada lado. En $y=0$: $y'=bx>0$. En $x=x_0$: $x'=a-(b+1)x_0+x_0^2y=x_0^2y\ge0$, y donde vale cero ($y=0$) el campo apunta hacia arriba. En $y=Y_0$ con $x_0\le x\le a$: $y'=x(b-xY_0)\le x(b-x_0Y_0)=0$. En el lado oblicuo $x+y=a+Y_0$, con $x\ge a$: $(x+y)'=a-x\le0$. En ningún lado el campo apunta hacia fuera, así que las órbitas no salen de $D$.
 
-El punto fijo está en el interior de $D$ y, si $b>1+a^2$, es un repulsor ($\tau>0$, $\Delta>0$). Se quita un disco pequeño alrededor de él cuyo borde el flujo cruza hacia fuera: queda una región compacta, atrapante y sin puntos fijos, y Poincaré-Bendixson da una órbita periódica. $\blacksquare$
+El punto fijo está en el interior de $D$ y, si $b>1+a^2$, es un repulsor ($\tau>0$, $\Delta>0$). Se quita un disco pequeño alrededor de él cuyo borde el flujo cruza hacia fuera: queda una región compacta, atrapante y sin puntos fijos, y Poincaré-Bendixson da una órbita periódica.
 
 ∎
 
@@ -3882,7 +3882,7 @@ y por la regla de la cadena ([cálculo en varias variables](https://aaramirez.gi
 
 (b) Con $\varepsilon,\delta$ como antes, sea una órbita que sale de $B_\delta$. $V(\mathbf x(t))$ es decreciente y positiva, así que tiende a un límite $L\ge0$. Si $L>0$, la órbita queda en $K=\{\mathbf x\in\bar B_\varepsilon: L\le V(\mathbf x)\le V(\mathbf x(0))\}$, compacto y sin el origen. Allí $\dot V$ es continua y negativa, luego $\dot V\le-\gamma<0$ para algún $\gamma$, y $V(\mathbf x(t))\le V(\mathbf x(0))-\gamma t\to-\infty$, absurdo. Entonces $L=0$. Dado $\eta>0$, $m_\eta=\min\{V(\mathbf x):\eta\le|\mathbf x|\le\varepsilon\}>0$, y cuando $V(\mathbf x(t))<m_\eta$ se tiene $|\mathbf x(t)|<\eta$. Así $\mathbf x(t)\to0$.
 
-(c) Dado $\mathbf x_0$, el conjunto $\{V\le V(\mathbf x_0)\}$ es cerrado y acotado (por la hipótesis de crecimiento), luego compacto, y contiene a la órbita. Se repite (b) con ese compacto en lugar de $\bar B_\varepsilon$. $\blacksquare$
+(c) Dado $\mathbf x_0$, el conjunto $\{V\le V(\mathbf x_0)\}$ es cerrado y acotado (por la hipótesis de crecimiento), luego compacto, y contiene a la órbita. Se repite (b) con ese compacto en lugar de $\bar B_\varepsilon$.
 
 ∎
 
@@ -3926,7 +3926,7 @@ $$
 A^{\mathsf T}P+PA=\int_0^\infty\frac{d}{dt}\big(e^{A^{\mathsf T}t}Qe^{At}\big)dt=\lim_{T\to\infty}e^{A^{\mathsf T}T}Qe^{AT}-Q=-Q.
 $$
 
-Si $\mathbf x'=A\mathbf x$, $\dot V=\mathbf x'^{\mathsf T}P\mathbf x+\mathbf x^{\mathsf T}P\mathbf x'=\mathbf x^{\mathsf T}(A^{\mathsf T}P+PA)\mathbf x=-\mathbf x^{\mathsf T}Q\mathbf x$. La unicidad: si $P_1,P_2$ resuelven la ecuación, $D=P_1-P_2$ cumple $A^{\mathsf T}D+DA=0$, es decir $\frac d{dt}(e^{A^{\mathsf T}t}De^{At})=0$, y al hacer $t\to\infty$ queda $D=0$. $\blacksquare$
+Si $\mathbf x'=A\mathbf x$, $\dot V=\mathbf x'^{\mathsf T}P\mathbf x+\mathbf x^{\mathsf T}P\mathbf x'=\mathbf x^{\mathsf T}(A^{\mathsf T}P+PA)\mathbf x=-\mathbf x^{\mathsf T}Q\mathbf x$. La unicidad: si $P_1,P_2$ resuelven la ecuación, $D=P_1-P_2$ cumple $A^{\mathsf T}D+DA=0$, es decir $\frac d{dt}(e^{A^{\mathsf T}t}De^{At})=0$, y al hacer $t\to\infty$ queda $D=0$.
 
 ∎
 
@@ -4000,17 +4000,17 @@ El ω-límite de un punto que cae a un sumidero es el sumidero; el de una órbit
 
 **Teorema 8.8** (el ω-límite de una órbita acotada). Si $\varphi_t(\mathbf x)$, con $\mathbf x\in\mathbb R^n$, está definida para $t\ge0$ y es acotada, entonces $\omega(\mathbf x)$ es no vacío, compacto, conexo e invariante, y $\operatorname{dist}(\varphi_t(\mathbf x),\omega(\mathbf x))\to0$.
 
-**Demostración · [Teorema 8.8](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html#sd08-omega-lema).** Es la prueba del [lema del cap. 6](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html): usa solo que la semiórbita está en un compacto (aquí, la clausura de una órbita acotada de $\mathbb R^n$) y la continuidad del flujo, nunca que $n=2$; sus pasos (subsucesión convergente, intersección de cerrados, $\varphi_{t_n+s}\mathbf x\to\varphi_s\mathbf p$, valor intermedio) se repiten tal cual. Lo nuevo es el **α-límite**: es el ω-límite del sistema con el tiempo invertido, $\mathbf x'=-\mathbf f(\mathbf x)$, así que tiene las mismas propiedades si la órbita hacia atrás es acotada. $\blacksquare$
+**Demostración · [Teorema 8.8](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html#sd08-omega-lema).** Es la prueba del [lema del cap. 6](https://aaramirez.github.io/mate-sistemas-dinamicos/06-ciclos-limite.html): usa solo que la semiórbita está en un compacto (aquí, la clausura de una órbita acotada de $\mathbb R^n$) y la continuidad del flujo, nunca que $n=2$; sus pasos (subsucesión convergente, intersección de cerrados, $\varphi_{t_n+s}\mathbf x\to\varphi_s\mathbf p$, valor intermedio) se repiten tal cual. Lo nuevo es el **α-límite**: es el ω-límite del sistema con el tiempo invertido, $\mathbf x'=-\mathbf f(\mathbf x)$, así que tiene las mismas propiedades si la órbita hacia atrás es acotada.
 
 ∎
 
 Con él se demuestra el principio de la sección anterior.
 
-**Demostración · [Teorema 8.4](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html#sd08-lasalle).** Sea $\mathbf x\in\Omega$. La órbita queda en $\Omega$ (positivamente invariante y compacto), luego es acotada. $V(\varphi_t(\mathbf x))$ no crece y está acotada inferiormente en el compacto $\Omega$: tiende a un límite $L$. Si $\mathbf y\in\omega(\mathbf x)$, hay $t_n\to\infty$ con $\varphi_{t_n}(\mathbf x)\to\mathbf y$, así que $V(\mathbf y)=L$: **$V\equiv L$ en $\omega(\mathbf x)$**. Como $\omega(\mathbf x)$ es invariante, para $\mathbf y\in\omega(\mathbf x)$ la órbita $\varphi_s(\mathbf y)$ está en $\omega(\mathbf x)$ y $V(\varphi_s(\mathbf y))=L$ para todo $s$; derivando en $s=0$, $\dot V(\mathbf y)=0$. Entonces $\omega(\mathbf x)\subset E$, es invariante, y por tanto $\omega(\mathbf x)\subset M$. Como la órbita se acerca a $\omega(\mathbf x)$, se acerca a $M$. $\blacksquare$
+**Demostración · [Teorema 8.4](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html#sd08-lasalle).** Sea $\mathbf x\in\Omega$. La órbita queda en $\Omega$ (positivamente invariante y compacto), luego es acotada. $V(\varphi_t(\mathbf x))$ no crece y está acotada inferiormente en el compacto $\Omega$: tiende a un límite $L$. Si $\mathbf y\in\omega(\mathbf x)$, hay $t_n\to\infty$ con $\varphi_{t_n}(\mathbf x)\to\mathbf y$, así que $V(\mathbf y)=L$: **$V\equiv L$ en $\omega(\mathbf x)$**. Como $\omega(\mathbf x)$ es invariante, para $\mathbf y\in\omega(\mathbf x)$ la órbita $\varphi_s(\mathbf y)$ está en $\omega(\mathbf x)$ y $V(\varphi_s(\mathbf y))=L$ para todo $s$; derivando en $s=0$, $\dot V(\mathbf y)=0$. Entonces $\omega(\mathbf x)\subset E$, es invariante, y por tanto $\omega(\mathbf x)\subset M$. Como la órbita se acerca a $\omega(\mathbf x)$, se acerca a $M$.
 
 ∎
 
-**Demostración · [Corolario 8.5](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html#sd08-barbashin).** *Local.* Por la parte (a) del teorema de Lyapunov, con $\varepsilon$, $m=\min_{|\mathbf x|=\varepsilon}V$ y $\delta$ de aquella prueba, el origen es estable. Se toma $c<m$ y $\delta'>0$ con $V<c$ en $B_{\delta'}$. El conjunto $\Omega=\{\mathbf x\in\bar B_\varepsilon:V(\mathbf x)\le c\}$ es compacto y positivamente invariante (una órbita no puede llegar a la esfera, donde $V\ge m>c$) y contiene a $B_{\delta'}$. Por LaSalle, toda órbita de $B_{\delta'}$ tiende al mayor invariante dentro de $\{\dot V=0\}$, que es $\{0\}$. *Global.* Dado $\mathbf x_0$, $\Omega=\{V\le V(\mathbf x_0)\}$ es compacto, pues $V$ es radialmente no acotada, y es positivamente invariante **porque $\dot V\le0$ en todo $\mathbb R^n$**: sin esa hipótesis la órbita podría salir de $\Omega$ por una zona donde $V$ sube. LaSalle da otra vez $\mathbf x(t)\to0$. $\blacksquare$
+**Demostración · [Corolario 8.5](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html#sd08-barbashin).** *Local.* Por la parte (a) del teorema de Lyapunov, con $\varepsilon$, $m=\min_{|\mathbf x|=\varepsilon}V$ y $\delta$ de aquella prueba, el origen es estable. Se toma $c<m$ y $\delta'>0$ con $V<c$ en $B_{\delta'}$. El conjunto $\Omega=\{\mathbf x\in\bar B_\varepsilon:V(\mathbf x)\le c\}$ es compacto y positivamente invariante (una órbita no puede llegar a la esfera, donde $V\ge m>c$) y contiene a $B_{\delta'}$. Por LaSalle, toda órbita de $B_{\delta'}$ tiende al mayor invariante dentro de $\{\dot V=0\}$, que es $\{0\}$. *Global.* Dado $\mathbf x_0$, $\Omega=\{V\le V(\mathbf x_0)\}$ es compacto, pues $V$ es radialmente no acotada, y es positivamente invariante **porque $\dot V\le0$ en todo $\mathbb R^n$**: sin esa hipótesis la órbita podría salir de $\Omega$ por una zona donde $V$ sube. LaSalle da otra vez $\mathbf x(t)\to0$.
 
 ∎
 
@@ -4054,7 +4054,7 @@ Una condición inicial puede estar en la cuenca de uno de **varios** atractores.
 
 **Teorema 8.12** (la cuenca de un equilibrio asintóticamente estable). La cuenca $B$ de un equilibrio asintóticamente estable es abierta, invariante, conexa, y su frontera es invariante.
 
-**Demostración · [Teorema 8.12](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html#sd08-cuenca).** Sea $B_r$ una bola abierta alrededor del equilibrio contenida en $B$ (existe por definición de asintóticamente estable). *Invariante:* el flujo manda órbitas en órbitas y $\operatorname{dist}\to0$ no cambia al correr el tiempo. *Abierta:* si $\mathbf x\in B$, hay $T$ con $\varphi_T(\mathbf x)\in B_r$; por continuidad de $\varphi_T$ hay un entorno $N$ de $\mathbf x$ con $\varphi_T(N)\subset B_r\subset B$, y por la invariancia $N\subset B$. *Conexa:* cada $\mathbf x\in B$ está unido a $B_r$ por el arco $\{\varphi_t(\mathbf x):0\le t\le T\}$, así que $B$ es la unión de $B_r$ (conexa) con arcos que la tocan. *Frontera:* cada $\varphi_t$ es un homeomorfismo (donde está definido) que manda $B$ en $B$, así que manda también su frontera $\partial B$ en sí misma. $\blacksquare$
+**Demostración · [Teorema 8.12](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html#sd08-cuenca).** Sea $B_r$ una bola abierta alrededor del equilibrio contenida en $B$ (existe por definición de asintóticamente estable). *Invariante:* el flujo manda órbitas en órbitas y $\operatorname{dist}\to0$ no cambia al correr el tiempo. *Abierta:* si $\mathbf x\in B$, hay $T$ con $\varphi_T(\mathbf x)\in B_r$; por continuidad de $\varphi_T$ hay un entorno $N$ de $\mathbf x$ con $\varphi_T(N)\subset B_r\subset B$, y por la invariancia $N\subset B$. *Conexa:* cada $\mathbf x\in B$ está unido a $B_r$ por el arco $\{\varphi_t(\mathbf x):0\le t\le T\}$, así que $B$ es la unión de $B_r$ (conexa) con arcos que la tocan. *Frontera:* cada $\varphi_t$ es un homeomorfismo (donde está definido) que manda $B$ en $B$, así que manda también su frontera $\partial B$ en sí misma.
 
 ∎
 
@@ -4184,7 +4184,7 @@ Saber que un equilibrio es asintóticamente estable no dice **desde dónde** se 
 
 **Teorema 8.14** (una cuenca probada). Sea $V$ de clase $C^1$, definida positiva, y $c>0$ tal que el conjunto $\Omega_c=\{V\le c\}$ (su componente conexa que contiene al origen) es compacto, está en el dominio de $V$ y $\dot V<0$ en $\Omega_c\setminus\{0\}$. Entonces $\Omega_c$ está contenido en la cuenca del origen.
 
-**Demostración · [Teorema 8.14](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html#sd08-estimar).** $\Omega_c$ es positivamente invariante: en el borde, $V=c$ y $V$ no sube, así que una órbita que sale de él no puede pasar a $V>c$. Para $\mathbf x\in\Omega_c$, $V(\varphi_t(\mathbf x))$ decrece a un límite $L$. Si $L>0$, la órbita queda en el compacto $\{L\le V\le c\}\cap\Omega_c$, que no contiene al origen, donde $\dot V\le-\gamma<0$; el argumento de la parte (b) del teorema de Lyapunov lleva a una contradicción. Entonces $L=0$ y $\varphi_t(\mathbf x)\to0$. $\blacksquare$
+**Demostración · [Teorema 8.14](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html#sd08-estimar).** $\Omega_c$ es positivamente invariante: en el borde, $V=c$ y $V$ no sube, así que una órbita que sale de él no puede pasar a $V>c$. Para $\mathbf x\in\Omega_c$, $V(\varphi_t(\mathbf x))$ decrece a un límite $L$. Si $L>0$, la órbita queda en el compacto $\{L\le V\le c\}\cap\Omega_c$, que no contiene al origen, donde $\dot V\le-\gamma<0$; el argumento de la parte (b) del teorema de Lyapunov lleva a una contradicción. Entonces $L=0$ y $\varphi_t(\mathbf x)\to0$.
 
 ∎
 
@@ -4366,7 +4366,7 @@ La estabilidad de un punto fijo la decide la **pendiente** de $f$ ahí. Cerca de
 
 **Demostración · [Teorema 9.2](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-estab).** (a) Por continuidad de $f'$ se puede tomar $k$ con $\lvert f'(x^*)\rvert<k<1$ y $\delta$ con $\lvert f'\rvert\le k$ en $J=(x^*-\delta,x^*+\delta)$. Si $x\in J$, el teorema del valor medio da $f(x)-x^*=f(x)-f(x^*)=f'(\xi)(x-x^*)$ con $\xi\in J$, de modo que $\lvert f(x)-x^*\rvert\le k\lvert x-x^*\rvert$. Así $f(x)\in J$ y, por inducción, $\lvert x_n-x^*\rvert\le k^n\lvert x_0-x^*\rvert$.
 
-(b) Ahora $\lvert f'\rvert\ge k>1$ en $J$ y, igual que antes, $\lvert f(x)-x^*\rvert\ge k\lvert x-x^*\rvert$ para $x\in J$. Si la órbita se quedara en $J$ para siempre, $\lvert x_n-x^*\rvert\ge k^n\lvert x_0-x^*\rvert\to\infty$, lo que contradice que esté en $J$. $\blacksquare$
+(b) Ahora $\lvert f'\rvert\ge k>1$ en $J$ y, igual que antes, $\lvert f(x)-x^*\rvert\ge k\lvert x-x^*\rvert$ para $x\in J$. Si la órbita se quedara en $J$ para siempre, $\lvert x_n-x^*\rvert\ge k^n\lvert x_0-x^*\rvert\to\infty$, lo que contradice que esté en $J$.
 
 ∎
 
@@ -4374,7 +4374,7 @@ El número $f'(x^*)$ se llama **multiplicador** (*multiplier*) del punto fijo. S
 
 **Proposición 9.3** (un mapa creciente no oscila). Si $f$ es creciente en $I$ y $f(I)\subset I$, toda órbita en $I$ es monótona y no hay ciclos de período mayor que 1.
 
-**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-monotona).** Si $x_1\ge x_0$, aplicar $f$ conserva el orden: $x_2=f(x_1)\ge f(x_0)=x_1$, y por inducción $x_{n+1}\ge x_n$ para todo $n$. Si $x_1\le x_0$, la sucesión es no creciente. Un ciclo volvería a $x_0$ tras una sucesión monótona, que solo puede ser constante. $\blacksquare$
+**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-monotona).** Si $x_1\ge x_0$, aplicar $f$ conserva el orden: $x_2=f(x_1)\ge f(x_0)=x_1$, y por inducción $x_{n+1}\ge x_n$ para todo $n$. Si $x_1\le x_0$, la sucesión es no creciente. Un ciclo volvería a $x_0$ tras una sucesión monótona, que solo puede ser constante.
 
 ∎
 
@@ -4408,7 +4408,7 @@ El mapa logístico viene de pedirle a la población dos cosas. Mientras es peque
 
 **Proposición 9.4** (por qué $0\le r\le4$). Si $0\le r\le4$, $f$ envía $[0,1]$ en $[0,1]$. Si $r>4$, hay puntos de $[0,1]$ cuya órbita sale del intervalo y tiende a $-\infty$.
 
-**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-invariancia).** En $[0,1]$, $f\ge0$ y su máximo es $f(\tfrac12)=\tfrac r4\le1$. Si $r>4$, $f(\tfrac12)>1$; para $y>1$, $f(y)=ry(1-y)<0$. Y para $y<0$, $\lvert f(y)\rvert=r\lvert y\rvert(1+\lvert y\rvert)>\lvert y\rvert$ porque $r>1$: la órbita se aleja de cero cada vez más rápido. $\blacksquare$
+**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-invariancia).** En $[0,1]$, $f\ge0$ y su máximo es $f(\tfrac12)=\tfrac r4\le1$. Si $r>4$, $f(\tfrac12)>1$; para $y>1$, $f(y)=ry(1-y)<0$. Y para $y<0$, $\lvert f(y)\rvert=r\lvert y\rvert(1+\lvert y\rvert)>\lvert y\rvert$ porque $r>1$: la órbita se aleja de cero cada vez más rápido.
 
 ∎
 
@@ -4418,7 +4418,7 @@ Desde ahora, $0<r\le4$ y $x\in[0,1]$. Los puntos fijos salen de $rx(1-x)=x$: son
 
 **Teorema 9.5** (los puntos fijos del logístico). (a) Si $0<r\le1$, todo $x_0\in[0,1]$ tiene órbita que tiende a $0$. (b) Si $1<r<3$, el punto $0$ es inestable y $x^*=1-\tfrac1r$ es estable: $\lvert f'(x^*)\rvert=\lvert2-r\rvert<1$. (c) En $r=1$ los dos puntos fijos se cruzan e intercambian estabilidad (**bifurcación transcrítica**, *transcritical bifurcation*, [cap. 3](https://aaramirez.github.io/mate-sistemas-dinamicos/03-bifurcaciones-en-la-recta.html)). (d) En $r=3$, $f'(x^*)=-1$ y para $r>3$ es inestable, con $f'(x^*)<-1$.
 
-**Demostración · [Teorema 9.5](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-logistico).** (a) Como $1-x\le1$, $x_{n+1}\le r\,x_n$, y $x_n\le r^nx_0$, que tiende a $0$ si $r<1$. Si $r=1$, $x_{n+1}=x_n(1-x_n)\le x_n$: la sucesión es decreciente y acotada, converge, y su límite es un punto fijo (cap. 1) en $[0,x_0]$, es decir, $0$. (b), (c) y (d) son el [Teorema 9.2](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-estab) con $f'(0)=r$ y $f'(x^*)=2-r$: para $r<1$ el origen atrae, para $r>1$ repele, y $x^*$ atrae cuando $-1<2-r<1$, es decir, $1<r<3$. $\blacksquare$
+**Demostración · [Teorema 9.5](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-logistico).** (a) Como $1-x\le1$, $x_{n+1}\le r\,x_n$, y $x_n\le r^nx_0$, que tiende a $0$ si $r<1$. Si $r=1$, $x_{n+1}=x_n(1-x_n)\le x_n$: la sucesión es decreciente y acotada, converge, y su límite es un punto fijo (cap. 1) en $[0,x_0]$, es decir, $0$. (b), (c) y (d) son el [Teorema 9.2](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-estab) con $f'(0)=r$ y $f'(x^*)=2-r$: para $r<1$ el origen atrae, para $r>1$ repele, y $x^*$ atrae cuando $-1<2-r<1$, es decir, $1<r<3$.
 
 ∎
 
@@ -4461,7 +4461,7 @@ $$
 \end{aligned}
 $$
 
-Como el producto recorre todo el ciclo, cambiar el punto de partida solo reordena los factores. Cada $x_i$ es punto fijo de $g=f^p$ con $g'(x_i)=\lambda$, y el [Teorema 9.2](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-estab) da estabilidad si $\lvert\lambda\rvert<1$ e inestabilidad si $\lvert\lambda\rvert>1$ para $g$. Para los demás puntos del ciclo, $f^j$ es continua y $f^j(x_i)=x_{i+j}$ (índices módulo $p$): si $g^n(x_0)\to x_1$, entonces $f^j\bigl(g^n(x_0)\bigr)\to x_{1+j}$, de modo que la órbita entera se acerca al ciclo. $\blacksquare$
+Como el producto recorre todo el ciclo, cambiar el punto de partida solo reordena los factores. Cada $x_i$ es punto fijo de $g=f^p$ con $g'(x_i)=\lambda$, y el [Teorema 9.2](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html#sd09-estab) da estabilidad si $\lvert\lambda\rvert<1$ e inestabilidad si $\lvert\lambda\rvert>1$ para $g$. Para los demás puntos del ciclo, $f^j$ es continua y $f^j(x_i)=x_{i+j}$ (índices módulo $p$): si $g^n(x_0)\to x_1$, entonces $f^j\bigl(g^n(x_0)\bigr)\to x_{1+j}$, de modo que la órbita entera se acerca al ciclo.
 
 ∎
 
@@ -4502,7 +4502,7 @@ $$
 \end{aligned}
 $$
 
-Ahora, $\lvert\lambda\rvert<1$ equivale a $\lambda<1$ y $\lambda>-1$. La primera: $4+2r-r^2<1\iff r^2-2r-3>0\iff r>3$. La segunda: $4+2r-r^2>-1\iff r^2-2r-5<0\iff r<1+\sqrt6$. $\blacksquare$
+Ahora, $\lvert\lambda\rvert<1$ equivale a $\lambda<1$ y $\lambda>-1$. La primera: $4+2r-r^2<1\iff r^2-2r-3>0\iff r>3$. La segunda: $4+2r-r^2>-1\iff r^2-2r-5<0\iff r<1+\sqrt6$.
 
 ∎
 
@@ -4555,7 +4555,7 @@ $$
 
 Para $r>0$, $r^2-5r+7$ (discriminante $-3$) y $r^2+r+1$ no se anulan, y $r^2-2r-7=0$ solo en $r=1+\sqrt8$. Luego el número de raíces reales es constante en $(0,1+\sqrt8)$ y en $(1+\sqrt8,\infty)$. En $r=3$ hay $0$ y en $r=4$ hay $6$, todas en $[0,1]$. Ninguna es punto fijo (una raíz de $S_r$ en $x^*$ exigiría $(f^3)'(x^*)=(2-r)^3=1$, es decir, $r=1$). Si $f^3(x)=x$, también $f^3(f(x))=f(x)$: las seis raíces se reparten en órbitas de tres puntos, o sea, en dos ciclos.
 
-En $r=1$ no hay nada que decidir: $x^*=0$ y $S_1(0)=3\ne0$, así que $0$ no es raíz de $S_1$. En $r_c=1+\sqrt8$ las raíces complejas llegan al eje real de a pares: el exponente $3$ del discriminante lo sugiere, y se comprueba con `sympy` que $S_{r_c}=c\,Q(x)^2$, con $c=1593+1100\sqrt2$ y $Q$ una cúbica mónica de raíces simples (aprox. $0{,}1599$, $0{,}5144$ y $0{,}9563$): tres raíces dobles exactas. De modo que $h(x)=f^3(x)-x$ tiene una raíz doble $x_1$: $h'(x_1)=0$, es decir, $(f^3)'(x_1)=1$. Para $r$ un poco mayor, las dos raíces vecinas son simples y $h$ cambia de signo en ambas en sentido contrario, de modo que $(f^3)'-1$ tiene signos opuestos en ellas: una pendiente mayor que 1 (ciclo inestable) y otra menor que 1 y cercana a 1 (ciclo estable). Las dos raíces vecinas pertenecen a ciclos distintos, porque sus multiplicadores son distintos (uno mayor que 1 y otro menor), y un mismo ciclo tiene un solo multiplicador. $\blacksquare$
+En $r=1$ no hay nada que decidir: $x^*=0$ y $S_1(0)=3\ne0$, así que $0$ no es raíz de $S_1$. En $r_c=1+\sqrt8$ las raíces complejas llegan al eje real de a pares: el exponente $3$ del discriminante lo sugiere, y se comprueba con `sympy` que $S_{r_c}=c\,Q(x)^2$, con $c=1593+1100\sqrt2$ y $Q$ una cúbica mónica de raíces simples (aprox. $0{,}1599$, $0{,}5144$ y $0{,}9563$): tres raíces dobles exactas. De modo que $h(x)=f^3(x)-x$ tiene una raíz doble $x_1$: $h'(x_1)=0$, es decir, $(f^3)'(x_1)=1$. Para $r$ un poco mayor, las dos raíces vecinas son simples y $h$ cambia de signo en ambas en sentido contrario, de modo que $(f^3)'-1$ tiene signos opuestos en ellas: una pendiente mayor que 1 (ciclo inestable) y otra menor que 1 y cercana a 1 (ciclo estable). Las dos raíces vecinas pertenecen a ciclos distintos, porque sus multiplicadores son distintos (uno mayor que 1 y otro menor), y un mismo ciclo tiene un solo multiplicador.
 
 ∎
 
@@ -4929,7 +4929,7 @@ La lectura es $|\delta_n|\approx|\delta_0|\,e^{\lambda n}$ mientras el error sea
 
 **Proposición 10.5** (el exponente de un ciclo). Si $f$ es de clase $C^1$ y $x_0,\dots,x_{p-1}$ es un ciclo de período $p$, todas sus órbitas tienen $\lambda=\frac1p\ln|(f^p)'(x_0)|$, es decir, el logaritmo del módulo del multiplicador repartido en los $p$ pasos.
 
-**Demostración · [Proposición 10.5](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-ciclo).** Si el ciclo pasa por un punto con $f'=0$, el multiplicador es $0$ y los dos lados valen $-\infty$. Si no, sea $S=\sum_{k<p}\ln|f'(x_k)|=\ln|(f^p)'(x_0)|$ y $n=qp+s$ con $0\le s<p$. Por la periodicidad, $\sum_{k<n}\ln|f'(x_k)|=qS+R_s$, donde $R_s$ toma solo $p$ valores. Dividiendo por $n$, $qS/n\to S/p$ y $R_s/n\to0$. $\blacksquare$
+**Demostración · [Proposición 10.5](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-ciclo).** Si el ciclo pasa por un punto con $f'=0$, el multiplicador es $0$ y los dos lados valen $-\infty$. Si no, sea $S=\sum_{k<p}\ln|f'(x_k)|=\ln|(f^p)'(x_0)|$ y $n=qp+s$ con $0\le s<p$. Por la periodicidad, $\sum_{k<n}\ln|f'(x_k)|=qS+R_s$, donde $R_s$ toma solo $p$ valores. Dividiendo por $n$, $qS/n\to S/p$ y $R_s/n\to0$.
 
 ∎
 
@@ -4939,7 +4939,7 @@ Así, un ciclo estable ($|(f^p)'|<1$) tiene exponente negativo. En $r=4$ pasa lo
 
 **Proposición 10.6** (horizonte de predicción en la regla que dobla). Sea $T$ un mapa con $|T(y)-T(z)|=2|y-z|$ mientras $y$ y $z$ estén del mismo lado de un **punto de quiebre** (*breakpoint*, donde el mapa cambia de rama: en la tienda, $\tfrac12$). Si las órbitas de $y$ e $y+\delta$ quedan del mismo lado en los primeros $n$ pasos, entonces $|T^n y-T^n(y+\delta)|=2^n\delta$. En particular, el error no pasa de la tolerancia $\Delta$ mientras $n\le\log_2(\Delta/\delta)$.
 
-**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-horizonte).** Inducción: en cada paso la distancia se multiplica por $2$. Y $2^n\delta\le\Delta$ equivale a $n\le\log_2(\Delta/\delta)$. $\blacksquare$
+**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-horizonte).** Inducción: en cada paso la distancia se multiplica por $2$. Y $2^n\delta\le\Delta$ equivale a $n\le\log_2(\Delta/\delta)$.
 
 ∎
 
@@ -5067,7 +5067,7 @@ Las tres condiciones dicen cosas distintas. La transitividad es **mezcla**: ning
 
 **Proposición 10.9** (una órbita densa basta para transitividad). Una **órbita densa** (*dense orbit*) es la que pasa tan cerca como se quiera de cada punto del espacio. Si $X$ no tiene puntos aislados y la órbita de algún $z$ es densa, entonces $f$ es transitivo.
 
-**Demostración · [Proposición 10.9](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-orbitadensa).** Sean $U,V$ abiertos no vacíos. Hay $m$ con $f^m z\in U$. Como no hay puntos aislados, $V$ menos el conjunto finito $\{z,f z,\dots,f^m z\}$ sigue siendo un abierto no vacío, y la órbita lo visita: existe $k>m$ con $f^k z\in V$. Entonces $f^{k-m}(f^m z)=f^k z\in V$, es decir $f^{k-m}(U)\cap V\ne\varnothing$. $\blacksquare$
+**Demostración · [Proposición 10.9](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-orbitadensa).** Sean $U,V$ abiertos no vacíos. Hay $m$ con $f^m z\in U$. Como no hay puntos aislados, $V$ menos el conjunto finito $\{z,f z,\dots,f^m z\}$ sigue siendo un abierto no vacío, y la órbita lo visita: existe $k>m$ con $f^k z\in V$. Entonces $f^{k-m}(f^m z)=f^k z\in V$, es decir $f^{k-m}(U)\cap V\ne\varnothing$.
 
 ∎
 
@@ -5099,7 +5099,7 @@ $$
 d(f^{nj}p,f^{nj}z)=d(p,f^{nj}z)\ge d(x,w)-d(w,f^{nj}z)-d(p,x)>4\delta-\delta-\delta=2\delta.
 $$
 
-Por la desigualdad triangular, al menos uno de $d(f^{nj}x,f^{nj}p)$ o $d(f^{nj}x,f^{nj}z)$ es mayor que $\delta$. Tanto $p$ como $z$ están en $N$. Como $\delta$ no depende de $x$ ni de $N$, hay sensibilidad. $\blacksquare$
+Por la desigualdad triangular, al menos uno de $d(f^{nj}x,f^{nj}p)$ o $d(f^{nj}x,f^{nj}z)$ es mayor que $\delta$. Tanto $p$ como $z$ están en $N$. Como $\delta$ no depende de $x$ ni de $N$, hay sensibilidad.
 
 ∎
 
@@ -5121,7 +5121,7 @@ Si se cumple $h\circ f=g\circ h$, entonces $h\circ f^n=g^n\circ h$: $h$ traduce 
 
 **Proposición 10.14** (lo que conserva una conjugación). Si $h$ conjuga $f$ con $g$, entonces (a) $h$ lleva puntos periódicos de período $p$ a puntos de período $p$; (b) $f$ es transitivo si y solo si lo es $g$; (c) los periódicos de $f$ son densos si y solo si lo son los de $g$; (d) si además $X$ e $Y$ son compactos, $f$ es sensible si y solo si lo es $g$. En consecuencia, en compactos, el caos de Devaney es invariante por conjugación.
 
-**Demostración · [Proposición 10.14](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-preserva).** (a) $g^p(hx)=h(f^p x)$, que es $hx$ si y solo si $f^p x=x$ por ser $h$ inyectiva. (b) Si $U,V$ son abiertos no vacíos de $Y$, $h^{-1}U$ y $h^{-1}V$ lo son de $X$; si $f^n(h^{-1}U)$ corta a $h^{-1}V$, aplicando $h$ queda que $g^n(U)$ corta a $V$. (c) $h$ es un homeomorfismo y lleva conjuntos densos a densos, y periódicos a periódicos. El recíproco de (b) y (c) es lo mismo con $h^{-1}$. (d) Sea $g$ sensible con constante $\delta$. Como $h$ es uniformemente continua en el compacto $X$, hay $\eta>0$ tal que $d(a,b)<\eta$ implica $d(ha,hb)<\delta$. Dado $x$ y un entorno $N$, $h(N)$ es entorno de $hx$: hay $y\in N$ y $n$ con $d(g^n hx,g^n hy)>\delta$, es decir $d(h f^n x,h f^n y)>\delta$, así que $d(f^n x,f^n y)\ge\eta$. Luego $f$ es sensible con constante $\eta/2$. $\blacksquare$
+**Demostración · [Proposición 10.14](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-preserva).** (a) $g^p(hx)=h(f^p x)$, que es $hx$ si y solo si $f^p x=x$ por ser $h$ inyectiva. (b) Si $U,V$ son abiertos no vacíos de $Y$, $h^{-1}U$ y $h^{-1}V$ lo son de $X$; si $f^n(h^{-1}U)$ corta a $h^{-1}V$, aplicando $h$ queda que $g^n(U)$ corta a $V$. (c) $h$ es un homeomorfismo y lleva conjuntos densos a densos, y periódicos a periódicos. El recíproco de (b) y (c) es lo mismo con $h^{-1}$. (d) Sea $g$ sensible con constante $\delta$. Como $h$ es uniformemente continua en el compacto $X$, hay $\eta>0$ tal que $d(a,b)<\eta$ implica $d(ha,hb)<\delta$. Dado $x$ y un entorno $N$, $h(N)$ es entorno de $hx$: hay $y\in N$ y $n$ con $d(g^n hx,g^n hy)>\delta$, es decir $d(h f^n x,h f^n y)>\delta$, así que $d(f^n x,f^n y)\ge\eta$. Luego $f$ es sensible con constante $\eta/2$.
 
 ∎
 
@@ -5133,7 +5133,7 @@ $$
 f_4(h(y))=4s^2(1-s^2)=(2sc)^2=\operatorname{sen}^2(\pi y).\tag{10.4}
 $$
 
-Por otro lado, si $y\le\tfrac12$, $h(T y)=\operatorname{sen}^2(\pi y)$; y si $y>\tfrac12$, $h(Ty)=\operatorname{sen}^2(\pi-\pi y)=\operatorname{sen}^2(\pi y)$. Coinciden en los dos casos. $\blacksquare$
+Por otro lado, si $y\le\tfrac12$, $h(T y)=\operatorname{sen}^2(\pi y)$; y si $y>\tfrac12$, $h(Ty)=\operatorname{sen}^2(\pi-\pi y)=\operatorname{sen}^2(\pi y)$. Coinciden en los dos casos.
 
 ∎
 
@@ -5151,7 +5151,7 @@ Con $y_0=0{,}3$ y aritmética de punto flotante, la tienda llega a **cero en el 
 
 **Proposición 10.16** (las fracciones binarias mueren en cero). Si $y=k/2^m\in(0,1)$ con $k$ impar y $m\ge1$, entonces $T^{m}(y)=1$ y $T^{m+1}(y)=0$.
 
-**Demostración · [Proposición 10.16](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-diadico).** Inducción en $m$. Si $m=1$, $y=\tfrac12$, $T(y)=1$ y $T^2(y)=0$. Si $m\ge2$, $T(y)$ es $k/2^{m-1}$ o $(2^m-k)/2^{m-1}$, según el lado; en los dos casos el numerador es impar, y $T(y)\in(0,1)$. Se aplica la hipótesis a $T(y)$. $\blacksquare$
+**Demostración · [Proposición 10.16](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-diadico).** Inducción en $m$. Si $m=1$, $y=\tfrac12$, $T(y)=1$ y $T^2(y)=0$. Si $m\ge2$, $T(y)$ es $k/2^{m-1}$ o $(2^m-k)/2^{m-1}$, según el lado; en los dos casos el numerador es impar, y $T(y)\in(0,1)$. Se aplica la hipótesis a $T(y)$.
 
 ∎
 
@@ -5169,7 +5169,7 @@ $$
 e_k=|g_{(k)}(z_{k+1})-g_{(k)}(Ty_k)|=\tfrac12|z_{k+1}-Ty_k|\le\tfrac12\big(e_{k+1}+\varepsilon\big).
 $$
 
-Como $e_N=0$, por inducción hacia atrás $e_k\le\varepsilon$. $\blacksquare$
+Como $e_N=0$, por inducción hacia atrás $e_k\le\varepsilon$.
 
 ∎
 
@@ -5179,7 +5179,7 @@ Es el **sombreado** (*shadowing*): la órbita calculada es «la sombra» de una 
 
 **Teorema 10.18** (caos en la tienda y en el logístico). $T$ es caótico según Devaney en $[0,1]$, y por tanto $f_4$ también.
 
-**Demostración · [Teorema 10.18](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-tiendacaos).** Para cada $n$, $T^n$ lleva cada intervalo **diádico** (*dyadic*, de extremos $j/2^n$) $J=[j/2^n,(j+1)/2^n]$ linealmente sobre todo $[0,1]$ (inducción: $T$ lleva un diádico de nivel $n$ sobre uno de nivel $n-1$). Todo abierto no vacío $U$ contiene un $J$ para $n$ grande. *Transitividad:* $T^n(U)\supseteq T^n(J)=[0,1]$, que corta a cualquier $V$. *Periódicos densos:* la función $T^n(y)-y$ cambia de signo en $J$ (o se anula en un extremo), porque $T^n(J)=[0,1]\supseteq J$; por el [valor intermedio](https://aaramirez.github.io/mate-analisis-real/05-continuidad.html) hay un punto fijo de $T^n$ en $J$. *Sensibilidad:* se sigue del [Teorema 10.11](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-banks), o directamente: $T^n(J)=[0,1]$, así que hay dos puntos de $J$ cuyas imágenes distan $1$. Por el [Teorema 10.15](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-conj) y la [Proposición 10.14](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-preserva), $f_4$ hereda las tres propiedades. $\blacksquare$
+**Demostración · [Teorema 10.18](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-tiendacaos).** Para cada $n$, $T^n$ lleva cada intervalo **diádico** (*dyadic*, de extremos $j/2^n$) $J=[j/2^n,(j+1)/2^n]$ linealmente sobre todo $[0,1]$ (inducción: $T$ lleva un diádico de nivel $n$ sobre uno de nivel $n-1$). Todo abierto no vacío $U$ contiene un $J$ para $n$ grande. *Transitividad:* $T^n(U)\supseteq T^n(J)=[0,1]$, que corta a cualquier $V$. *Periódicos densos:* la función $T^n(y)-y$ cambia de signo en $J$ (o se anula en un extremo), porque $T^n(J)=[0,1]\supseteq J$; por el [valor intermedio](https://aaramirez.github.io/mate-analisis-real/05-continuidad.html) hay un punto fijo de $T^n$ en $J$. *Sensibilidad:* se sigue del [Teorema 10.11](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-banks), o directamente: $T^n(J)=[0,1]$, así que hay dos puntos de $J$ cuyas imágenes distan $1$. Por el [Teorema 10.15](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-conj) y la [Proposición 10.14](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-preserva), $f_4$ hereda las tres propiedades.
 
 ∎
 
@@ -5191,7 +5191,7 @@ $$
 |(f_4^n)'(x_0)|=\frac{h'(y_n)}{h'(y_0)}\,2^n,\qquad h'(y)=\tfrac\pi2\operatorname{sen}(\pi y),
 $$
 
-de modo que $\frac1n\ln|(f_4^n)'(x_0)|=\ln2+\frac1n\ln\operatorname{sen}(\pi y_n)-\frac1n\ln\operatorname{sen}(\pi y_0)$. Falta ver que $\frac1n\ln\operatorname{sen}(\pi y_n)\to0$. La tienda conserva la [medida de Lebesgue](https://aaramirez.github.io/medida/04-medida-de-lebesgue.html) (la preimagen de un intervalo son dos intervalos de la mitad de longitud), así que $\{y_0:\operatorname{sen}(\pi y_n)<e^{-\varepsilon n}\}$ mide lo mismo que $\{y:\operatorname{sen}(\pi y)<e^{-\varepsilon n}\}$. Como $\operatorname{sen}(\pi y)\ge2\min(y,1-y)$, ese conjunto mide a lo sumo $e^{-\varepsilon n}$. La suma sobre $n$ converge, y por el lema de Borel-Cantelli casi todo $y_0$ cumple $\operatorname{sen}(\pi y_n)\ge e^{-\varepsilon n}$ desde cierto $n$. Como vale para todo $\varepsilon>0$ (basta $\varepsilon=1/m$), el término tiende a $0$. $\blacksquare$
+de modo que $\frac1n\ln|(f_4^n)'(x_0)|=\ln2+\frac1n\ln\operatorname{sen}(\pi y_n)-\frac1n\ln\operatorname{sen}(\pi y_0)$. Falta ver que $\frac1n\ln\operatorname{sen}(\pi y_n)\to0$. La tienda conserva la [medida de Lebesgue](https://aaramirez.github.io/medida/04-medida-de-lebesgue.html) (la preimagen de un intervalo son dos intervalos de la mitad de longitud), así que $\{y_0:\operatorname{sen}(\pi y_n)<e^{-\varepsilon n}\}$ mide lo mismo que $\{y:\operatorname{sen}(\pi y)<e^{-\varepsilon n}\}$. Como $\operatorname{sen}(\pi y)\ge2\min(y,1-y)$, ese conjunto mide a lo sumo $e^{-\varepsilon n}$. La suma sobre $n$ converge, y por el lema de Borel-Cantelli casi todo $y_0$ cumple $\operatorname{sen}(\pi y_n)\ge e^{-\varepsilon n}$ desde cierto $n$. Como vale para todo $\varepsilon>0$ (basta $\varepsilon=1/m$), el término tiende a $0$.
 
 ∎
 
@@ -5205,13 +5205,13 @@ Para entender una órbita caótica de la tienda basta anotar, en cada paso, en q
 
 **Lema 10.21** (cerca significa que empiezan igual). Si $s_i=t_i$ para $i\le n$, entonces $d(s,t)\le 2^{-n}$. Si $d(s,t)<2^{-n}$, entonces $s_i=t_i$ para $i\le n$.
 
-**Demostración · [Lema 10.21](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-cerca).** Lo primero es $\sum_{i>n}2^{-i}=2^{-n}$. Para lo segundo, si $s_i\ne t_i$ con $i\le n$, ya ese término vale $2^{-i}\ge2^{-n}$. $\blacksquare$
+**Demostración · [Lema 10.21](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-cerca).** Lo primero es $\sum_{i>n}2^{-i}=2^{-n}$. Para lo segundo, si $s_i\ne t_i$ con $i\le n$, ya ese término vale $2^{-i}\ge2^{-n}$.
 
 ∎
 
 **Teorema 10.22** (el desplazamiento es caótico según Devaney). $\sigma$ es continuo y caótico en $\Sigma_2$.
 
-**Demostración · [Teorema 10.22](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-shiftcaos).** *Continuo:* si $d(s,t)<2^{-(n+1)}$ coinciden hasta $n+1$, y $\sigma s,\sigma t$ hasta $n$. *Periódicos densos:* dado $s$ y $n$, la sucesión que repite el bloque $s_0\dots s_n$ es periódica y coincide con $s$ hasta $n$, así que dista de $s$ a lo sumo $2^{-n}$. *Transitividad:* sea $w$ la sucesión que escribe todas las palabras finitas una tras otra, $0\,1\,00\,01\,10\,11\,000\,001\dots$ Dado $s$ y $n$, la palabra $s_0\dots s_n$ aparece en $w$ en alguna posición $m$, y $\sigma^m w$ coincide con $s$ hasta $n$: la órbita de $w$ es densa, y $\Sigma_2$ no tiene puntos aislados (se aplica la [Proposición 10.9](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-orbitadensa)). *Sensibilidad:* con $\delta=\tfrac12$. Dado $s$ y $n$, toma $t$ que coincide con $s$ hasta $n$ y difiere en el índice $n+1$; entonces $\sigma^{n+1}s$ y $\sigma^{n+1}t$ difieren en el primer símbolo y distan al menos $1>\delta$. $\blacksquare$
+**Demostración · [Teorema 10.22](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-shiftcaos).** *Continuo:* si $d(s,t)<2^{-(n+1)}$ coinciden hasta $n+1$, y $\sigma s,\sigma t$ hasta $n$. *Periódicos densos:* dado $s$ y $n$, la sucesión que repite el bloque $s_0\dots s_n$ es periódica y coincide con $s$ hasta $n$, así que dista de $s$ a lo sumo $2^{-n}$. *Transitividad:* sea $w$ la sucesión que escribe todas las palabras finitas una tras otra, $0\,1\,00\,01\,10\,11\,000\,001\dots$ Dado $s$ y $n$, la palabra $s_0\dots s_n$ aparece en $w$ en alguna posición $m$, y $\sigma^m w$ coincide con $s$ hasta $n$: la órbita de $w$ es densa, y $\Sigma_2$ no tiene puntos aislados (se aplica la [Proposición 10.9](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-orbitadensa)). *Sensibilidad:* con $\delta=\tfrac12$. Dado $s$ y $n$, toma $t$ que coincide con $s$ hasta $n$ y difiere en el índice $n+1$; entonces $\sigma^{n+1}s$ y $\sigma^{n+1}t$ difieren en el primer símbolo y distan al menos $1>\delta$.
 
 ∎
 
@@ -5221,7 +5221,7 @@ La sensibilidad aquí es transparente: conocer $n$ símbolos no dice nada del $n
 
 **Teorema 10.23** (la tienda es un desplazamiento pegado). Existe una función continua y sobreyectiva $\pi:\Sigma_2\to[0,1]$ con $\pi\circ\sigma=T\circ\pi$, donde $\pi(s)$ es el único punto $y$ con $T^k y\in I_{s_k}$ para todo $k$, con $I_0=[0,\tfrac12]$ e $I_1=[\tfrac12,1]$.
 
-**Demostración · [Teorema 10.23](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-semi).** Sea $J(s_0\dots s_n)=\{y:T^k y\in I_{s_k},\,k\le n\}$. Se cumple $J(s_0\dots s_n)=I_{s_0}\cap T^{-1}\big(J(s_1\dots s_n)\big)$. Como $T$ lleva $I_{s_0}$ linealmente sobre $[0,1]$ con pendiente $\pm2$, por inducción es un intervalo cerrado de longitud $2^{-(n+1)}$. Están encajados, así que su intersección es un único punto: ese es $\pi(s)$. *Continua:* si $s,t$ coinciden hasta $n$, $\pi(s),\pi(t)$ están en el mismo intervalo de longitud $2^{-(n+1)}$. *Sobreyectiva:* dado $y$, elige $s_k$ con $T^k y\in I_{s_k}$; entonces $\pi(s)=y$. *Conmuta:* $T^k(T\pi s)=T^{k+1}\pi s\in I_{s_{k+1}}=I_{(\sigma s)_k}$, así que $T\pi s=\pi\sigma s$. $\blacksquare$
+**Demostración · [Teorema 10.23](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-semi).** Sea $J(s_0\dots s_n)=\{y:T^k y\in I_{s_k},\,k\le n\}$. Se cumple $J(s_0\dots s_n)=I_{s_0}\cap T^{-1}\big(J(s_1\dots s_n)\big)$. Como $T$ lleva $I_{s_0}$ linealmente sobre $[0,1]$ con pendiente $\pm2$, por inducción es un intervalo cerrado de longitud $2^{-(n+1)}$. Están encajados, así que su intersección es un único punto: ese es $\pi(s)$. *Continua:* si $s,t$ coinciden hasta $n$, $\pi(s),\pi(t)$ están en el mismo intervalo de longitud $2^{-(n+1)}$. *Sobreyectiva:* dado $y$, elige $s_k$ con $T^k y\in I_{s_k}$; entonces $\pi(s)=y$. *Conmuta:* $T^k(T\pi s)=T^{k+1}\pi s\in I_{s_{k+1}}=I_{(\sigma s)_k}$, así que $T\pi s=\pi\sigma s$.
 
 ∎
 
@@ -5249,19 +5249,19 @@ En 1975, Tien-Yien Li y James Yorke publicaron en *American Mathematical Monthly
 
 **Lema 10.24** (cubrirse da un punto fijo). Sea $I$ un intervalo cerrado y $f$ continua en $I$ con $f(I)\supseteq I$. Entonces $f$ tiene un punto fijo en $I$.
 
-**Demostración · [Lema 10.24](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l1).** Sea $I=[a,b]$. Hay $c,d\in I$ con $f(c)=a\le c$ y $f(d)=b\ge d$. Entonces $f(x)-x$ es $\le0$ en $c$ y $\ge0$ en $d$, y por el valor intermedio se anula entre ellos. $\blacksquare$
+**Demostración · [Lema 10.24](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l1).** Sea $I=[a,b]$. Hay $c,d\in I$ con $f(c)=a\le c$ y $f(d)=b\ge d$. Entonces $f(x)-x$ es $\le0$ en $c$ y $\ge0$ en $d$, y por el valor intermedio se anula entre ellos.
 
 ∎
 
 **Lema 10.25** (recortar para cubrir justo). Si $K,L$ son intervalos cerrados y $f(K)\supseteq L$, existe un intervalo cerrado $K'\subseteq K$ con $f(K')=L$.
 
-**Demostración · [Lema 10.25](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l2).** Sea $L=[c,d]$ (si $c=d$, basta un punto). Toma $a',b'\in K$ con $f(a')=c$, $f(b')=d$, y supón $a'<b'$ (el otro caso es simétrico). Sea $u=\sup\{x\in[a',b']:f(x)=c\}$ y $v=\inf\{x\in[u,b']:f(x)=d\}$. Entonces $f(u)=c$, $f(v)=d$, así que por el valor intermedio $f([u,v])\supseteq L$. Si algún $x\in(u,v)$ tuviera $f(x)>d$, habría un punto con valor $d$ antes de $v$; si tuviera $f(x)<c$, habría uno con valor $c$ después de $u$. Ambos contradicen la elección. Luego $f([u,v])=L$. $\blacksquare$
+**Demostración · [Lema 10.25](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l2).** Sea $L=[c,d]$ (si $c=d$, basta un punto). Toma $a',b'\in K$ con $f(a')=c$, $f(b')=d$, y supón $a'<b'$ (el otro caso es simétrico). Sea $u=\sup\{x\in[a',b']:f(x)=c\}$ y $v=\inf\{x\in[u,b']:f(x)=d\}$. Entonces $f(u)=c$, $f(v)=d$, así que por el valor intermedio $f([u,v])\supseteq L$. Si algún $x\in(u,v)$ tuviera $f(x)>d$, habría un punto con valor $d$ antes de $v$; si tuviera $f(x)<c$, habría uno con valor $c$ después de $u$. Ambos contradicen la elección. Luego $f([u,v])=L$.
 
 ∎
 
 **Lema 10.26** (un lazo de intervalos da un punto periódico). Sean $I_0,\dots,I_{n-1}$ intervalos cerrados con $I_n=I_0$ y $f(I_i)\supseteq I_{i+1}$ para $i<n$. Existe $x\in I_0$ con $f^n x=x$ y $f^i x\in I_i$ para $i<n$.
 
-**Demostración · [Lema 10.26](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l3).** Define hacia atrás $K_n=I_0$ y, para $i=n-1,\dots,0$, un $K_i\subseteq I_i$ con $f(K_i)=K_{i+1}$: existe por el [Lema 10.25](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l2) porque $f(I_i)\supseteq I_{i+1}\supseteq K_{i+1}$. Entonces $f^n(K_0)=I_0\supseteq K_0$, y el [Lema 10.24](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l1) aplicado a $f^n$ da $x\in K_0$ con $f^n x=x$. Además $f^i x\in K_i\subseteq I_i$. $\blacksquare$
+**Demostración · [Lema 10.26](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l3).** Define hacia atrás $K_n=I_0$ y, para $i=n-1,\dots,0$, un $K_i\subseteq I_i$ con $f(K_i)=K_{i+1}$: existe por el [Lema 10.25](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l2) porque $f(I_i)\supseteq I_{i+1}\supseteq K_{i+1}$. Entonces $f^n(K_0)=I_0\supseteq K_0$, y el [Lema 10.24](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-l1) aplicado a $f^n$ da $x\in K_0$ con $f^n x=x$. Además $f^i x\in K_i\subseteq I_i$.
 
 ∎
 
@@ -5269,7 +5269,7 @@ En 1975, Tien-Yien Li y James Yorke publicaron en *American Mathematical Monthly
 
 **Demostración · [Teorema 10.27](https://aaramirez.github.io/mate-sistemas-dinamicos/10-caos.html#sd10-periodo3).** Sean $a<b<c$ los puntos de la órbita. $f$ los permuta cíclicamente: $a\to b\to c\to a$ o $a\to c\to b\to a$. El segundo caso es el primero visto en el espejo $x\mapsto-x$, así que basta $f(a)=b$, $f(b)=c$, $f(c)=a$. Sean $A=[a,b]$ y $B=[b,c]$. Como $f(a)=b$ y $f(b)=c$, $f(A)\supseteq B$. Como $f(b)=c$ y $f(c)=a$, $f(B)\supseteq[a,c]=A\cup B$. Es decir, $A$ cubre a $B$, y $B$ cubre a $A$ y a sí mismo.
 
-**$n=1$:** $B$ cubre a $B$: hay punto fijo. **$n=2$:** el lazo $A\to B\to A$ da $x\in A$ con $f^2x=x$ y $fx\in B$. Si $fx=x$, sería $x\in A\cap B=\{b\}$, que no es fijo; luego el período es $2$. **$n=3$:** es la órbita dada. **$n\ge4$:** el lazo $I_0=\dots=I_{n-2}=B$, $I_{n-1}=A$, $I_n=B$ (usa $B\to B$, $n-2$ veces; $B\to A$ y $A\to B$) da $x$ con $f^n x=x$, $f^i x\in B$ para $i\le n-2$ y $f^{n-1}x\in A$. Falta ver que el período no es menor. Si $x$ tuviera período $m<n$, como $m$ divide a $n$, $m\le n/2\le n-2$, así que $f^{n-1}x=f^j x$ para algún $j\le m-1\le n-2$, y por tanto está en $B$. Entonces $f^{n-1}x\in A\cap B=\{b\}$ y $x=f^n x=f(b)=c$. Pero entonces $fx=a\notin B$, aunque $1\le n-2$. Contradicción. $\blacksquare$
+**$n=1$:** $B$ cubre a $B$: hay punto fijo. **$n=2$:** el lazo $A\to B\to A$ da $x\in A$ con $f^2x=x$ y $fx\in B$. Si $fx=x$, sería $x\in A\cap B=\{b\}$, que no es fijo; luego el período es $2$. **$n=3$:** es la órbita dada. **$n\ge4$:** el lazo $I_0=\dots=I_{n-2}=B$, $I_{n-1}=A$, $I_n=B$ (usa $B\to B$, $n-2$ veces; $B\to A$ y $A\to B$) da $x$ con $f^n x=x$, $f^i x\in B$ para $i\le n-2$ y $f^{n-1}x\in A$. Falta ver que el período no es menor. Si $x$ tuviera período $m<n$, como $m$ divide a $n$, $m\le n/2\le n-2$, así que $f^{n-1}x=f^j x$ para algún $j\le m-1\le n-2$, y por tanto está en $B$. Entonces $f^{n-1}x\in A\cap B=\{b\}$ y $x=f^n x=f(b)=c$. Pero entonces $fx=a\notin B$, aunque $1\le n-2$. Contradicción.
 
 ∎
 
@@ -5472,7 +5472,7 @@ Antes de simular, se pueden demostrar cosas con papel. El método es el de siemp
 
 **Teorema 11.3** (contracción del volumen). La divergencia de [(11.1)](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#eq:sd11-lorenz) es constante: $\nabla\cdot\mathbf f=-(\sigma+1+\beta)$. Por eso, el volumen de una región $D$ llevada por el flujo $\varphi_t$ se multiplica por $e^{-(\sigma+1+\beta)t}$: $\operatorname{vol}\varphi_t(D)=\operatorname{vol}(D)\,e^{-(\sigma+1+\beta)t}$.
 
-**Demostración · [Teorema 11.3](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-volumen).** $\partial_x[\sigma(y-x)]=-\sigma$, $\partial_y[x(\rho-z)-y]=-1$ y $\partial_z[xy-\beta z]=-\beta$. Por el teorema del cambio de variables, $\operatorname{vol}\varphi_t(D)=\int_D\det D\varphi_t(\mathbf x)\,d\mathbf x$. La matriz $M(t)=D\varphi_t(\mathbf x)$ resuelve la ecuación variacional $M'=D\mathbf f(\varphi_t(\mathbf x))\,M$, $M(0)=I$, y para una ecuación así $(\det M)'=\operatorname{tr}\big(D\mathbf f\big)\det M$ (fórmula de Jacobi). Como $\operatorname{tr}D\mathbf f=\nabla\cdot\mathbf f=-(\sigma+1+\beta)$ no depende del punto, $\det M(t)=e^{-(\sigma+1+\beta)t}$, y se integra sobre $D$. $\blacksquare$
+**Demostración · [Teorema 11.3](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-volumen).** $\partial_x[\sigma(y-x)]=-\sigma$, $\partial_y[x(\rho-z)-y]=-1$ y $\partial_z[xy-\beta z]=-\beta$. Por el teorema del cambio de variables, $\operatorname{vol}\varphi_t(D)=\int_D\det D\varphi_t(\mathbf x)\,d\mathbf x$. La matriz $M(t)=D\varphi_t(\mathbf x)$ resuelve la ecuación variacional $M'=D\mathbf f(\varphi_t(\mathbf x))\,M$, $M(0)=I$, y para una ecuación así $(\det M)'=\operatorname{tr}\big(D\mathbf f\big)\det M$ (fórmula de Jacobi). Como $\operatorname{tr}D\mathbf f=\nabla\cdot\mathbf f=-(\sigma+1+\beta)$ no depende del punto, $\det M(t)=e^{-(\sigma+1+\beta)t}$, y se integra sobre $D$.
 
 ∎
 
@@ -5488,7 +5488,7 @@ Con $\sigma=10$ y $\beta=\tfrac83$, $\sigma+1+\beta=13{,}666667$: en una unidad 
 
 **Proposición 11.4** (puntos fijos). El origen es punto fijo para todo $\rho$. Si $\rho>1$ hay además dos, $C_\pm=\big(\pm\sqrt{\beta(\rho-1)},\,\pm\sqrt{\beta(\rho-1)},\,\rho-1\big)$. Si $\rho\le1$ el origen es el único.
 
-**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-fijos).** De $x'=0$ sale $y=x$. Con eso, $y'=0$ da $x(\rho-z)=x$, es decir $x=0$ o $z=\rho-1$. Si $x=0$, entonces $y=0$ y $z'=0$ da $z=0$. Si $z=\rho-1$, $z'=0$ da $x^2=\beta z=\beta(\rho-1)$, que tiene solución real solo si $\rho\ge1$, y es única módulo signo si $\rho>1$. $\blacksquare$
+**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-fijos).** De $x'=0$ sale $y=x$. Con eso, $y'=0$ da $x(\rho-z)=x$, es decir $x=0$ o $z=\rho-1$. Si $x=0$, entonces $y=0$ y $z'=0$ da $z=0$. Si $z=\rho-1$, $z'=0$ da $x^2=\beta z=\beta(\rho-1)$, que tiene solución real solo si $\rho\ge1$, y es única módulo signo si $\rho>1$.
 
 ∎
 
@@ -5507,7 +5507,7 @@ V'&=2x(y-x)+2y(\rho x-xz-y)+2z(xy-\beta z)\\
 \end{aligned}
 $$
 
-porque los términos $\mp2xyz$ se cancelan. La forma cuadrática $x^2-(1+\rho)xy+y^2$ es definida positiva si y solo si $(1+\rho)^2<4$, es decir, si $\rho<1$. Entonces $V'<0$ salvo en el origen y el [teorema de Lyapunov](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html), con $V$ propia, da estabilidad asintótica global. $\blacksquare$
+porque los términos $\mp2xyz$ se cancelan. La forma cuadrática $x^2-(1+\rho)xy+y^2$ es definida positiva si y solo si $(1+\rho)^2<4$, es decir, si $\rho<1$. Entonces $V'<0$ salvo en el origen y el [teorema de Lyapunov](https://aaramirez.github.io/mate-sistemas-dinamicos/08-lyapunov-y-atractores.html), con $V$ propia, da estabilidad asintótica global.
 
 ∎
 
@@ -5533,7 +5533,7 @@ W'&\le-2\sigma x^2-2y^2-\beta w^2+\beta(\sigma+\rho)^2\\
 \end{aligned}
 $$
 
-Si $W=c>c_0$, $W'\le-\mu c+\mu c_0<0$: sobre el borde el campo apunta hacia adentro y $B_c$ es invariante hacia adelante. Fuera de ella, la desigualdad lineal $W'\le-\mu W+Q$ da $W(t)\le e^{-\mu t}W(0)+\tfrac Q\mu(1-e^{-\mu t})$, que tiende a $Q/\mu=c_0$ cuando $t\to\infty$: toda órbita acaba dentro de $B_c$. $\blacksquare$
+Si $W=c>c_0$, $W'\le-\mu c+\mu c_0<0$: sobre el borde el campo apunta hacia adentro y $B_c$ es invariante hacia adelante. Fuera de ella, la desigualdad lineal $W'\le-\mu W+Q$ da $W(t)\le e^{-\mu t}W(0)+\tfrac Q\mu(1-e^{-\mu t})$, que tiende a $Q/\mu=c_0$ cuando $t\to\infty$: toda órbita acaba dentro de $B_c$.
 
 ∎
 
@@ -5543,7 +5543,7 @@ Con $\rho=28$, $c_0=1925{,}3$ y sobre el atractor el máximo de $W$ es de unos $
 
 **Proposición 11.7** (volumen cero). El conjunto $A=\bigcap_{t\ge0}\varphi_t(B_c)$ es compacto, invariante, atrae a toda órbita y tiene volumen cero.
 
-**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-volcero).** $B_c$ es compacta e invariante hacia adelante, así que los $\varphi_t(B_c)$ son compactos y decrecientes, y su intersección $A$ es compacta, no vacía e invariante. Como $\varphi_{t+s}(B_c)=\varphi_t(\varphi_s(B_c))\subset\varphi_t(B_c)$, estos compactos son anidados y convergen a su intersección: si $\mathbf x\in B_c$, $\operatorname{dist}(\varphi_t(\mathbf x),A)\to0$. Toda órbita entra en $B_c$, así que se acerca a $A$. El volumen de $\varphi_t(B_c)$ es $e^{-(\sigma+1+\beta)t}\operatorname{vol}(B_c)\to0$, y $A\subset\varphi_t(B_c)$ para todo $t$. $\blacksquare$
+**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-volcero).** $B_c$ es compacta e invariante hacia adelante, así que los $\varphi_t(B_c)$ son compactos y decrecientes, y su intersección $A$ es compacta, no vacía e invariante. Como $\varphi_{t+s}(B_c)=\varphi_t(\varphi_s(B_c))\subset\varphi_t(B_c)$, estos compactos son anidados y convergen a su intersección: si $\mathbf x\in B_c$, $\operatorname{dist}(\varphi_t(\mathbf x),A)\to0$. Toda órbita entra en $B_c$, así que se acerca a $A$. El volumen de $\varphi_t(B_c)$ es $e^{-(\sigma+1+\beta)t}\operatorname{vol}(B_c)\to0$, y $A\subset\varphi_t(B_c)$ para todo $t$.
 
 ∎
 
@@ -5562,7 +5562,7 @@ $$
 
 **Lema 11.8** (Routh y Hurwitz para el cúbico). Sea $p(\lambda)=\lambda^3+a_2\lambda^2+a_1\lambda+a_0$ con $a_2,a_1,a_0>0$. Todas sus raíces tienen parte real negativa si y solo si $a_2a_1>a_0$. Si $a_2a_1<a_0$ hay raíces con parte real positiva. Si $a_2a_1=a_0$, las raíces son $-a_2$ y $\pm i\sqrt{a_1}$.
 
-**Demostración · [Lema 11.8](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-rh).** Una raíz $\lambda=i\omega$ cumple $-i\omega^3-a_2\omega^2+ia_1\omega+a_0=0$: la parte imaginaria da $\omega^2=a_1$ (o $\omega=0$, imposible porque $a_0>0$), y la real, $a_0=a_2a_1$. Entonces $p=(\lambda+a_2)(\lambda^2+a_1)$ en ese caso. Dentro del conjunto conexo $\{a_i>0,\ a_2a_1>a_0\}$ ninguna raíz toca el eje imaginario; como las raíces dependen continuamente de los coeficientes, cuántas hay con $\operatorname{Re}<0$ es constante. En el punto $a_2=a_1=3$, $a_0=1$, $p=(\lambda+1)^3$ y son tres. Para $\{a_i>0,\ a_2a_1<a_0\}$, igualmente conexo, el mismo argumento da un número constante de raíces con $\operatorname{Re}<0$, y en $\lambda^3+\lambda^2+\lambda+2$ hay una raíz real $\approx-1{,}35$ y dos con parte real $\approx0{,}17$: no son tres. $\blacksquare$
+**Demostración · [Lema 11.8](https://aaramirez.github.io/mate-sistemas-dinamicos/11-lorenz.html#sd11-rh).** Una raíz $\lambda=i\omega$ cumple $-i\omega^3-a_2\omega^2+ia_1\omega+a_0=0$: la parte imaginaria da $\omega^2=a_1$ (o $\omega=0$, imposible porque $a_0>0$), y la real, $a_0=a_2a_1$. Entonces $p=(\lambda+a_2)(\lambda^2+a_1)$ en ese caso. Dentro del conjunto conexo $\{a_i>0,\ a_2a_1>a_0\}$ ninguna raíz toca el eje imaginario; como las raíces dependen continuamente de los coeficientes, cuántas hay con $\operatorname{Re}<0$ es constante. En el punto $a_2=a_1=3$, $a_0=1$, $p=(\lambda+1)^3$ y son tres. Para $\{a_i>0,\ a_2a_1<a_0\}$, igualmente conexo, el mismo argumento da un número constante de raíces con $\operatorname{Re}<0$, y en $\lambda^3+\lambda^2+\lambda+2$ hay una raíz real $\approx-1{,}35$ y dos con parte real $\approx0{,}17$: no son tres.
 
 ∎
 
@@ -5789,7 +5789,7 @@ $$
 e_y'=-e_y-x\,e_z,\qquad e_z'=x\,e_y-\beta\,e_z .
 $$
 
-Sea $V=e_y^2+e_z^2$. Entonces $V'=2e_ye_y'+2e_ze_z'=-2e_y^2-2xe_ye_z+2xe_ye_z-2\beta e_z^2=-2e_y^2-2\beta e_z^2\le-2\gamma\,V$. Por tanto $V(t)\le e^{-2\gamma t}V(0)$ y se saca raíz. $\blacksquare$
+Sea $V=e_y^2+e_z^2$. Entonces $V'=2e_ye_y'+2e_ze_z'=-2e_y^2-2xe_ye_z+2xe_ye_z-2\beta e_z^2=-2e_y^2-2\beta e_z^2\le-2\gamma\,V$. Por tanto $V(t)\le e^{-2\gamma t}V(0)$ y se saca raíz.
 
 ∎
 
@@ -5963,7 +5963,7 @@ $$
 \sum_{k\ge1}\frac{2^{k-1}}{3^{k}}=\frac13\sum_{k\ge0}\Big(\frac23\Big)^{k}=\frac13\cdot3=1 .
 $$
 
-La suma parcial hasta $n$ vale $1-(2/3)^n$, así que $C_n$ tiene longitud $1-\sum_{k\le n}2^{k-1}/3^k=(2/3)^n$, y como $C\subset C_n$, la longitud de $C$ es menor o igual que $(2/3)^n$ para todo $n$: es $0$. $\blacksquare$
+La suma parcial hasta $n$ vale $1-(2/3)^n$, así que $C_n$ tiene longitud $1-\sum_{k\le n}2^{k-1}/3^k=(2/3)^n$, y como $C\subset C_n$, la longitud de $C$ es menor o igual que $(2/3)^n$ para todo $n$: es $0$.
 
 ∎
 
@@ -5971,7 +5971,7 @@ La suma parcial hasta $n$ vale $1-(2/3)^n$, así que $C_n$ tiene longitud $1-\su
 
 **Demostración · [Proposición 12.3](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-ternario).** Por inducción, el intervalo de $C_n$ de cifras $a_1\dots a_n$ es $[\alpha,\alpha+3^{-n}]$ con $\alpha=\sum_{k\le n}a_k3^{-k}$: sus tercios izquierdo y derecho son $[\alpha,\alpha+3^{-(n+1)}]$ (cifra $0$) y $[\alpha+2\cdot3^{-(n+1)},\alpha+3^{-n}]$ (cifra $2$), y el central, que se quita, es el de cifra $1$. Un punto está en $C$ si está en un intervalo de cada nivel; los intervalos encajados fijan una sucesión de cifras $a_k\in\{0,2\}$ y el punto es la suma de la serie. La imagen de cada $s$ está en $C$ por lo mismo.
 
-*Inyectiva.* Si $s\ne t$ y el primer índice distinto es $n$, con $s_n=0$ y $t_n=1$, entonces $x_t-x_s\ge 2\cdot3^{-(n+1)}-\sum_{k>n}2\cdot3^{-(k+1)}=3^{-(n+1)}>0$. *No numerable.* Dada una lista $s^{(1)},s^{(2)},\dots$ de elementos de $\Sigma_2$, la sucesión $t_{j-1}=1-s^{(j)}_{j-1}$ difiere de la $j$-ésima en el lugar $j-1$, así que no está en la lista (argumento diagonal de Cantor). Como $s\mapsto x_s$ es biyección, $C$ tampoco es numerable. $\blacksquare$
+*Inyectiva.* Si $s\ne t$ y el primer índice distinto es $n$, con $s_n=0$ y $t_n=1$, entonces $x_t-x_s\ge 2\cdot3^{-(n+1)}-\sum_{k>n}2\cdot3^{-(k+1)}=3^{-(n+1)}>0$. *No numerable.* Dada una lista $s^{(1)},s^{(2)},\dots$ de elementos de $\Sigma_2$, la sucesión $t_{j-1}=1-s^{(j)}_{j-1}$ difiere de la $j$-ésima en el lugar $j-1$, así que no está en la lista (argumento diagonal de Cantor). Como $s\mapsto x_s$ es biyección, $C$ tampoco es numerable.
 
 ∎
 
@@ -6015,7 +6015,7 @@ $$
 \frac{n\ln2}{(n+1)\ln3}\le\frac{\ln N(\varepsilon)}{\ln(1/\varepsilon)}\le\frac{(n+1)\ln2}{n\ln3},
 $$
 
-y las dos cotas tienden a $\ln2/\ln3$ cuando $\varepsilon\to0$ (es decir, $n\to\infty$). $\blacksquare$
+y las dos cotas tienden a $\ln2/\ln3$ cuando $\varepsilon\to0$ (es decir, $n\to\infty$).
 
 ∎
 
@@ -6041,7 +6041,7 @@ $$
 C(\varepsilon)\ge\sum_ip_i^2\ge\frac{(\sum_ip_i)^2}{M(\varepsilon)}=\frac1{M(\varepsilon)},
 $$
 
-por la desigualdad de Cauchy-Schwarz. Tomando logaritmos, $\ln C\ge-\ln M$, y al dividir por $\ln\varepsilon<0$ se invierte la desigualdad: $\ln C/\ln\varepsilon\le\ln M/\ln(1/\varepsilon)$. Pasando al límite, $D_2\le D_0$. $\blacksquare$
+por la desigualdad de Cauchy-Schwarz. Tomando logaritmos, $\ln C\ge-\ln M$, y al dividir por $\ln\varepsilon<0$ se invierte la desigualdad: $\ln C/\ln\varepsilon\le\ln M/\ln(1/\varepsilon)$. Pasando al límite, $D_2\le D_0$.
 
 ∎
 
@@ -6091,7 +6091,7 @@ $$
 
 los exponentes de Lyapunov son $\lambda_1=\ln2>0$ y $\lambda_2=\ln a<0$, y vale $D_0=1+\lambda_1/\lvert\lambda_2\rvert$.
 
-**Demostración · [Teorema 12.10](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-baker-dim).** La imagen del cuadrado es $[0,1]\times\big([0,a]\cup[\tfrac12,\tfrac12+a]\big)$, porque cada mitad en $x$ se estira a $[0,1]$ y la altura pasa a $a$. Si $B^n(S)=[0,1]\times K_n$, entonces $B^{n+1}(S)=B(B^n(S))=[0,1]\times(aK_n\cup(aK_n+\tfrac12))$, que es de la misma forma con $2^{n+1}$ intervalos de longitud $a^{n+1}$; son disjuntos porque $K_n\subset[0,1]$ da $aK_n\subset[0,a]$ y $aK_n+\tfrac12\subset[\tfrac12,\tfrac12+a]$, y $a<\tfrac12$. La intersección $\Lambda=\bigcap B^n(S)$ es $[0,1]\times K$ con $K=aK\cup(aK+\tfrac12)$: dos copias de razón $a$ separadas, y por la regla de autosemejanza $D_0(K)=\ln2/\ln(1/a)$. Para el producto con un intervalo, $N_\Lambda(\varepsilon)\approx\varepsilon^{-1}N_K(\varepsilon)$ (hay $1/\varepsilon$ cajas a lo largo de $x$ por cada caja de $K$), de donde [(12.5)](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#eq:sd12-baker-d). El jacobiano es diagonal y constante, $\operatorname{diag}(2,a)$, y los exponentes son los logaritmos de sus entradas. $\blacksquare$
+**Demostración · [Teorema 12.10](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-baker-dim).** La imagen del cuadrado es $[0,1]\times\big([0,a]\cup[\tfrac12,\tfrac12+a]\big)$, porque cada mitad en $x$ se estira a $[0,1]$ y la altura pasa a $a$. Si $B^n(S)=[0,1]\times K_n$, entonces $B^{n+1}(S)=B(B^n(S))=[0,1]\times(aK_n\cup(aK_n+\tfrac12))$, que es de la misma forma con $2^{n+1}$ intervalos de longitud $a^{n+1}$; son disjuntos porque $K_n\subset[0,1]$ da $aK_n\subset[0,a]$ y $aK_n+\tfrac12\subset[\tfrac12,\tfrac12+a]$, y $a<\tfrac12$. La intersección $\Lambda=\bigcap B^n(S)$ es $[0,1]\times K$ con $K=aK\cup(aK+\tfrac12)$: dos copias de razón $a$ separadas, y por la regla de autosemejanza $D_0(K)=\ln2/\ln(1/a)$. Para el producto con un intervalo, $N_\Lambda(\varepsilon)\approx\varepsilon^{-1}N_K(\varepsilon)$ (hay $1/\varepsilon$ cajas a lo largo de $x$ por cada caja de $K$), de donde [(12.5)](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#eq:sd12-baker-d). El jacobiano es diagonal y constante, $\operatorname{diag}(2,a)$, y los exponentes son los logaritmos de sus entradas.
 
 ∎
 
@@ -6125,7 +6125,7 @@ Se descompone en tres gestos, uno por cada ingrediente del panadero. Sean $\Phi(
 
 **Proposición 12.14** (Hénon es invertible y contrae el área). Si $b\ne0$, $H$ es un difeomorfismo (*diffeomorphism*: biyección suave con inversa suave) de $\mathbb R^2$, con inversa $H^{-1}(x',y')=\big(y'/b,\;x'-1+a\,y'^2/b^2\big)$, y $\det DH=-b$ en todo punto. Si $0<b<1$, $H$ multiplica las áreas por $b$ en cada paso. Los exponentes cumplen $\lambda_1+\lambda_2=\ln b$.
 
-**Demostración · [Proposición 12.14](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-henon-inv).** De $y'=bx$ sale $x=y'/b$, y de $x'=1-ax^2+y$ sale $y=x'-1+ax^2$: así queda definida $H^{-1}$, suave si $b\ne0$. El jacobiano es $\begin{pmatrix}-2ax&1\\b&0\end{pmatrix}$, de determinante $-b$ para todo $(x,y)$. El área de la imagen de una región es la integral de $\lvert\det DH\rvert=b$ sobre ella (cambio de variables), es decir, $b$ veces la anterior. Si $\mathbf u_n$ es un vector tangente, el área de un paralelogramo de lados $\mathbf u,\mathbf v$ crece por $\lvert\det DH\rvert$ en cada paso, y su tasa de crecimiento media es $\lambda_1+\lambda_2$; luego $\lambda_1+\lambda_2=\ln\lvert\det DH\rvert=\ln b$. $\blacksquare$
+**Demostración · [Proposición 12.14](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-henon-inv).** De $y'=bx$ sale $x=y'/b$, y de $x'=1-ax^2+y$ sale $y=x'-1+ax^2$: así queda definida $H^{-1}$, suave si $b\ne0$. El jacobiano es $\begin{pmatrix}-2ax&1\\b&0\end{pmatrix}$, de determinante $-b$ para todo $(x,y)$. El área de la imagen de una región es la integral de $\lvert\det DH\rvert=b$ sobre ella (cambio de variables), es decir, $b$ veces la anterior. Si $\mathbf u_n$ es un vector tangente, el área de un paralelogramo de lados $\mathbf u,\mathbf v$ crece por $\lvert\det DH\rvert$ en cada paso, y su tasa de crecimiento media es $\lambda_1+\lambda_2$; luego $\lambda_1+\lambda_2=\ln\lvert\det DH\rvert=\ln b$.
 
 ∎
 
@@ -6133,7 +6133,7 @@ Con $b=0{,}3$, tras diez pasos el área queda multiplicada por $0{,}3^{10}=5{,}9
 
 **Proposición 12.15** (los puntos fijos de Hénon). Los puntos fijos cumplen $ax^2+(1-b)x-1=0$ e $y=bx$, y existen si $(1-b)^2+4a>0$. En ellos, los multiplicadores son $\lambda=-ax\pm\sqrt{a^2x^2+b}$.
 
-**Demostración · [Proposición 12.15](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-henon-fijos).** $x=1-ax^2+y$ con $y=bx$ da $ax^2+(1-b)x-1=0$. El polinomio característico de $\begin{pmatrix}-2ax&1\\b&0\end{pmatrix}$ es $\lambda^2+2ax\,\lambda-b=0$. $\blacksquare$
+**Demostración · [Proposición 12.15](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-henon-fijos).** $x=1-ax^2+y$ con $y=bx$ da $ax^2+(1-b)x-1=0$. El polinomio característico de $\begin{pmatrix}-2ax&1\\b&0\end{pmatrix}$ es $\lambda^2+2ax\,\lambda-b=0$.
 
 ∎
 
@@ -6296,13 +6296,13 @@ Quedan por definir los puntos que no escapan **nunca**, ni al futuro ni al pasad
 
 **Lema 12.16** (las franjas del itinerario). Para cada palabra $s_0\dots s_n$, el conjunto $VS(s_0\dots s_n)=\{p:f^k(p)\in V_{s_k},\ 0\le k\le n\}$ es una franja vertical $[\alpha,\alpha+3^{-(n+1)}]\times[0,1]$. Para $s_{-1}\dots s_{-n}$, el conjunto $HS=\{p:\ f^{-k}(p)\text{ existe y está en }V_{s_{-k}},\ 1\le k\le n\}$ es una franja horizontal $[0,1]\times[\beta,\beta+3^{-n}]$. La unión de las franjas verticales de nivel $n$ es $C_{n+1}\times[0,1]$, con $C_{n+1}$ el nivel $n+1$ del [Definición 12.1](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-cantor).
 
-**Demostración · [Lema 12.16](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-franjas).** Por inducción en $n$. Para $n=0$, $VS(s_0)=V_{s_0}$. Supón que $VS(s_1\dots s_n)=[\alpha,\alpha+w]\times[0,1]$ con $w=3^{-n}$. Entonces $VS(s_0\dots s_n)=V_{s_0}\cap f^{-1}\big(VS(s_1\dots s_n)\big)$, y como $f$ lleva $V_{s_0}$ linealmente sobre $H_{s_0}$, que cruza todo el ancho de $S$, la preimagen de la franja vertical es una franja vertical de ancho $w/3$ que sigue cubriendo toda la altura (el giro de $180°$ solo la refleja). Las horizontales son análogas con $f^{-1}$, con los papeles de $x$ e $y$ cambiados. Sea $U_n$ la unión de los anchos de las franjas de nivel $n$. Las ramas inversas de $f$ son $x\mapsto x/3$ y $x\mapsto1-x/3$, así que $U_n=\tfrac13U_{n-1}\cup\big(1-\tfrac13U_{n-1}\big)$, con $U_0=C_1$. Como $C_n$ es simétrico ($1-C_n=C_n$), $1-\tfrac13C_n=\tfrac23+\tfrac13C_n$ y por tanto $U_n=\tfrac13C_n\cup(\tfrac23+\tfrac13C_n)=C_{n+1}$. $\blacksquare$
+**Demostración · [Lema 12.16](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-franjas).** Por inducción en $n$. Para $n=0$, $VS(s_0)=V_{s_0}$. Supón que $VS(s_1\dots s_n)=[\alpha,\alpha+w]\times[0,1]$ con $w=3^{-n}$. Entonces $VS(s_0\dots s_n)=V_{s_0}\cap f^{-1}\big(VS(s_1\dots s_n)\big)$, y como $f$ lleva $V_{s_0}$ linealmente sobre $H_{s_0}$, que cruza todo el ancho de $S$, la preimagen de la franja vertical es una franja vertical de ancho $w/3$ que sigue cubriendo toda la altura (el giro de $180°$ solo la refleja). Las horizontales son análogas con $f^{-1}$, con los papeles de $x$ e $y$ cambiados. Sea $U_n$ la unión de los anchos de las franjas de nivel $n$. Las ramas inversas de $f$ son $x\mapsto x/3$ y $x\mapsto1-x/3$, así que $U_n=\tfrac13U_{n-1}\cup\big(1-\tfrac13U_{n-1}\big)$, con $U_0=C_1$. Como $C_n$ es simétrico ($1-C_n=C_n$), $1-\tfrac13C_n=\tfrac23+\tfrac13C_n$ y por tanto $U_n=\tfrac13C_n\cup(\tfrac23+\tfrac13C_n)=C_{n+1}$.
 
 ∎
 
 **Teorema 12.17** (la herradura lineal es el desplazamiento de dos símbolos). La aplicación $\varphi:\Lambda\to\Sigma_2^{\mathbb Z}$ que a cada punto le da su itinerario es un homeomorfismo (*homeomorphism*) y $\varphi\circ f=\sigma\circ\varphi$ sobre $\Lambda$. Además $\Lambda=C\times C$.
 
-**Demostración · [Teorema 12.17](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-conjugacion).** *Conmuta:* $f^k(f(p))=f^{k+1}(p)$ da $s_k(f(p))=s_{k+1}(p)$. *Inyectiva:* si $p,q$ tienen el mismo itinerario, para cada $n$ están en el rectángulo $VS(s_0\dots s_n)\cap HS(s_{-1}\dots s_{-n})$, de lados $3^{-(n+1)}$ y $3^{-n}$; como los lados tienden a cero, $p=q$. *Sobreyectiva:* dada $s$, los rectángulos $R_n=VS(s_0\dots s_n)\cap HS(s_{-1}\dots s_{-n})$ son no vacíos (una franja vertical y una horizontal de $S$ siempre se cortan), compactos y encajados, y su intersección es un punto $p$ que cumple $f^k(p)\in V_{s_k}$ para todo $k$: $\varphi(p)=s$. *Continua y con inversa continua:* $V_0$ y $V_1$ están a distancia $\tfrac13$. Si $p,q\in\Lambda$ cumplen $\lvert x_p-x_q\rvert<3^{-(n+1)}$ y $\lvert y_p-y_q\rvert<3^{-(n+1)}$, ambos están en la misma $V_i$; $f$ multiplica la diferencia en $x$ por $3$ y la en $y$ la divide por $3$, así que la hipótesis persiste hasta el paso $n$ hacia delante y, con $f^{-1}$, hacia atrás: los itinerarios coinciden en $\lvert k\rvert\le n$, y $d(\varphi p,\varphi q)\le2^{-n+1}$. A la inversa, si $s,t$ coinciden en $\lvert k\rvert\le n$, los puntos están en el mismo rectángulo de lados $3^{-n}$ y $3^{-(n+1)}$. Para $\Lambda=C\times C$: por el lema, los puntos con $f^k(p)\in V_0\cup V_1$ para $0\le k\le n$ son $C_{n+1}\times[0,1]$, y los que lo cumplen hacia atrás son $[0,1]\times C_n$; la intersección sobre todos los $n$ es $C\times C$. $\blacksquare$
+**Demostración · [Teorema 12.17](https://aaramirez.github.io/mate-sistemas-dinamicos/12-fractales-y-atractores-extranos.html#sd12-conjugacion).** *Conmuta:* $f^k(f(p))=f^{k+1}(p)$ da $s_k(f(p))=s_{k+1}(p)$. *Inyectiva:* si $p,q$ tienen el mismo itinerario, para cada $n$ están en el rectángulo $VS(s_0\dots s_n)\cap HS(s_{-1}\dots s_{-n})$, de lados $3^{-(n+1)}$ y $3^{-n}$; como los lados tienden a cero, $p=q$. *Sobreyectiva:* dada $s$, los rectángulos $R_n=VS(s_0\dots s_n)\cap HS(s_{-1}\dots s_{-n})$ son no vacíos (una franja vertical y una horizontal de $S$ siempre se cortan), compactos y encajados, y su intersección es un punto $p$ que cumple $f^k(p)\in V_{s_k}$ para todo $k$: $\varphi(p)=s$. *Continua y con inversa continua:* $V_0$ y $V_1$ están a distancia $\tfrac13$. Si $p,q\in\Lambda$ cumplen $\lvert x_p-x_q\rvert<3^{-(n+1)}$ y $\lvert y_p-y_q\rvert<3^{-(n+1)}$, ambos están en la misma $V_i$; $f$ multiplica la diferencia en $x$ por $3$ y la en $y$ la divide por $3$, así que la hipótesis persiste hasta el paso $n$ hacia delante y, con $f^{-1}$, hacia atrás: los itinerarios coinciden en $\lvert k\rvert\le n$, y $d(\varphi p,\varphi q)\le2^{-n+1}$. A la inversa, si $s,t$ coinciden en $\lvert k\rvert\le n$, los puntos están en el mismo rectángulo de lados $3^{-n}$ y $3^{-(n+1)}$. Para $\Lambda=C\times C$: por el lema, los puntos con $f^k(p)\in V_0\cup V_1$ para $0\le k\le n$ son $C_{n+1}\times[0,1]$, y los que lo cumplen hacia atrás son $[0,1]\times C_n$; la intersección sobre todos los $n$ es $C\times C$.
 
 ∎
 
@@ -6502,7 +6502,7 @@ $$
 
 y el radio común cumple $\rho^2=\mu-k(1-\cos\varphi)$ en un anclaje; (b) en un anclaje, ese conjunto es localmente estable si $k<\mu$.
 
-**Demostración · [Proposición 13.2](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-reduccion).** Dividiendo la ecuación de $z_1$ por $e^{i\theta_1}$ queda $\rho_1'+i\rho_1\theta_1'=(\mu+i\omega_1)\rho_1-\rho_1^3+k(\rho_2e^{i(\theta_2-\theta_1)}-\rho_1)$. La parte imaginaria da $\theta_1'=\omega_1+k\,(\rho_2/\rho_1)\operatorname{sen}(\theta_2-\theta_1)$, y la real, $\rho_1'=\rho_1(\mu-\rho_1^2)+k(\rho_2\cos(\theta_2-\theta_1)-\rho_1)$; lo mismo con $1\leftrightarrow2$. (a) Si $\rho_1=\rho_2=\rho$, las dos ecuaciones radiales son idénticas, así que $\rho_1-\rho_2$ sigue siendo cero, y el cociente $\rho_2/\rho_1$ vale $1$: queda [(13.1)](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#eq:sd13-dos). En un anclaje $\rho'=0$ da $\mu-\rho^2-k(1-\cos\varphi)=0$. (b) Para $d=\rho_1-\rho_2$ pequeño, restando las ecuaciones radiales, $d'=\big(\mu-\rho_1^2-\rho_1\rho_2-\rho_2^2-k(1+\cos\varphi)\big)d$. En el anclaje, $\rho_1=\rho_2=\rho$ con $\rho^2=\mu-k(1-\cos\varphi^*)$, y el factor vale $\mu-3\rho^2-k(1+\cos\varphi^*)=-2\big(\mu-k+2k\cos\varphi^*\big)$, negativo si $k<\mu$ porque $\cos\varphi^*\ge0$ en el anclaje estable. Es estabilidad local en el anclaje. $\blacksquare$
+**Demostración · [Proposición 13.2](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-reduccion).** Dividiendo la ecuación de $z_1$ por $e^{i\theta_1}$ queda $\rho_1'+i\rho_1\theta_1'=(\mu+i\omega_1)\rho_1-\rho_1^3+k(\rho_2e^{i(\theta_2-\theta_1)}-\rho_1)$. La parte imaginaria da $\theta_1'=\omega_1+k\,(\rho_2/\rho_1)\operatorname{sen}(\theta_2-\theta_1)$, y la real, $\rho_1'=\rho_1(\mu-\rho_1^2)+k(\rho_2\cos(\theta_2-\theta_1)-\rho_1)$; lo mismo con $1\leftrightarrow2$. (a) Si $\rho_1=\rho_2=\rho$, las dos ecuaciones radiales son idénticas, así que $\rho_1-\rho_2$ sigue siendo cero, y el cociente $\rho_2/\rho_1$ vale $1$: queda [(13.1)](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#eq:sd13-dos). En un anclaje $\rho'=0$ da $\mu-\rho^2-k(1-\cos\varphi)=0$. (b) Para $d=\rho_1-\rho_2$ pequeño, restando las ecuaciones radiales, $d'=\big(\mu-\rho_1^2-\rho_1\rho_2-\rho_2^2-k(1+\cos\varphi)\big)d$. En el anclaje, $\rho_1=\rho_2=\rho$ con $\rho^2=\mu-k(1-\cos\varphi^*)$, y el factor vale $\mu-3\rho^2-k(1+\cos\varphi^*)=-2\big(\mu-k+2k\cos\varphi^*\big)$, negativo si $k<\mu$ porque $\cos\varphi^*\ge0$ en el anclaje estable. Es estabilidad local en el anclaje.
 
 ∎
 
@@ -6530,7 +6530,7 @@ $$
 T=\frac{2\pi}{\sqrt{\omega^2-a^2}} .\tag{13.3}
 $$
 
-**Demostración · [Teorema 13.4](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-circulo).** (a) Los ceros de $f(\theta)=\omega-a\operatorname{sen}\theta$ son $\theta^*$ y $\pi-\theta^*$, simples, con $f'(\theta^*)=-a\cos\theta^*=-\sqrt{a^2-\omega^2}<0$ (estable) y $f'(\pi-\theta^*)=+\sqrt{a^2-\omega^2}$ (inestable). Quitados esos dos puntos queda el círculo en dos arcos, y en cada uno $f$ no cambia de signo: en $(\theta^*,\pi-\theta^*)$, $f<0$ y la solución baja hacia $\theta^*$; en el otro arco, $f>0$ y sube hasta $\theta^*+2\pi\equiv\theta^*$. (b) Con $\omega=a$, $f=a(1-\operatorname{sen}\theta)\ge0$ solo se anula en $\pi/2$: las órbitas suben hasta $\pi/2+2\pi$, y es semiestable. (c) Con $\omega>a$, $f>0$ en todo el círculo, así que $\theta$ crece sin parar y el tiempo de una vuelta es $T=\int_0^{2\pi}d\theta/(\omega-a\operatorname{sen}\theta)$. Esa integral es la del [cap. 7](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html) (con $u=\tan(\theta/2)$) y vale $2\pi/\sqrt{\omega^2-a^2}$. $\blacksquare$
+**Demostración · [Teorema 13.4](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-circulo).** (a) Los ceros de $f(\theta)=\omega-a\operatorname{sen}\theta$ son $\theta^*$ y $\pi-\theta^*$, simples, con $f'(\theta^*)=-a\cos\theta^*=-\sqrt{a^2-\omega^2}<0$ (estable) y $f'(\pi-\theta^*)=+\sqrt{a^2-\omega^2}$ (inestable). Quitados esos dos puntos queda el círculo en dos arcos, y en cada uno $f$ no cambia de signo: en $(\theta^*,\pi-\theta^*)$, $f<0$ y la solución baja hacia $\theta^*$; en el otro arco, $f>0$ y sube hasta $\theta^*+2\pi\equiv\theta^*$. (b) Con $\omega=a$, $f=a(1-\operatorname{sen}\theta)\ge0$ solo se anula en $\pi/2$: las órbitas suben hasta $\pi/2+2\pi$, y es semiestable. (c) Con $\omega>a$, $f>0$ en todo el círculo, así que $\theta$ crece sin parar y el tiempo de una vuelta es $T=\int_0^{2\pi}d\theta/(\omega-a\operatorname{sen}\theta)$. Esa integral es la del [cap. 7](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html) (con $u=\tan(\theta/2)$) y vale $2\pi/\sqrt{\omega^2-a^2}$.
 
 ∎
 
@@ -6554,7 +6554,7 @@ El estado de dos osciladores son dos fases, $(\theta_1,\theta_2)$, y el espacio 
 
 **Proposición 13.5** (rectas en el toro). Sean $\omega_1,\omega_2>0$ sin acoplamiento. (a) Si $\omega_2/\omega_1=p/q$ con $p,q$ enteros primos entre sí, toda órbita es periódica, con período $2\pi q/\omega_1$. (b) Si $\omega_2/\omega_1$ es irracional, ninguna órbita se cierra y todas son **densas** (*dense*) en el toro (Kronecker, 1884): se acercan tanto como se quiera a cualquier punto.
 
-**Demostración · [Proposición 13.5](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-toro).** (a) En $t=2\pi q/\omega_1$, $\theta_1$ avanzó $2\pi q$ y $\theta_2$, $2\pi q\,\omega_2/\omega_1=2\pi p$: los dos vuelven al punto de partida. (b) Se mira el estado cada vez que $\theta_1$ completa una vuelta: $\theta_2$ cambia por la **rotación** $R(x)=x+\alpha$ (módulo $2\pi$) con $\alpha=2\pi\omega_2/\omega_1$, y $\alpha/2\pi$ irracional. Los puntos $R^n(0)=n\alpha$ son distintos entre sí (si $n\alpha-m\alpha\in2\pi\mathbb Z$ con $n\ne m$, el cociente sería racional), así que no hay ciclo. Dado $\varepsilon>0$, entre los primeros $N>2\pi/\varepsilon$ puntos, dos están a menos de $\varepsilon$ (principio del palomar, *pigeonhole principle*): $R^k$ con $k\ne0$ es una rotación por un ángulo $\delta$ con $0<\lvert\delta\rvert<\varepsilon$. Sus múltiplos $j\delta$ avanzan en pasos menores que $\varepsilon$ y recorren el círculo: el conjunto $\{n\alpha\}$ es $\varepsilon$-denso. Como $\varepsilon$ es cualquiera, es denso en el círculo. Falta pasar de la sección al toro: entre dos pasadas por $\theta_1=0$ el flujo recorre un arco acotado (tiempo $2\pi/\omega_1$). Dado un punto $(a,b)$ del toro con $a\in(0,2\pi]$, correr el flujo hacia atrás el tiempo $a/\omega_1$ lo lleva a un punto $q$ de la sección; la órbita pasa por la sección a menos de $\varepsilon$ de $q$, y correrla hacia adelante el mismo tiempo (el flujo es una traslación, que conserva las distancias) la deja a menos de $\varepsilon$ de $(a,b)$. Así, densidad en la sección implica densidad en el toro. $\blacksquare$
+**Demostración · [Proposición 13.5](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-toro).** (a) En $t=2\pi q/\omega_1$, $\theta_1$ avanzó $2\pi q$ y $\theta_2$, $2\pi q\,\omega_2/\omega_1=2\pi p$: los dos vuelven al punto de partida. (b) Se mira el estado cada vez que $\theta_1$ completa una vuelta: $\theta_2$ cambia por la **rotación** $R(x)=x+\alpha$ (módulo $2\pi$) con $\alpha=2\pi\omega_2/\omega_1$, y $\alpha/2\pi$ irracional. Los puntos $R^n(0)=n\alpha$ son distintos entre sí (si $n\alpha-m\alpha\in2\pi\mathbb Z$ con $n\ne m$, el cociente sería racional), así que no hay ciclo. Dado $\varepsilon>0$, entre los primeros $N>2\pi/\varepsilon$ puntos, dos están a menos de $\varepsilon$ (principio del palomar, *pigeonhole principle*): $R^k$ con $k\ne0$ es una rotación por un ángulo $\delta$ con $0<\lvert\delta\rvert<\varepsilon$. Sus múltiplos $j\delta$ avanzan en pasos menores que $\varepsilon$ y recorren el círculo: el conjunto $\{n\alpha\}$ es $\varepsilon$-denso. Como $\varepsilon$ es cualquiera, es denso en el círculo. Falta pasar de la sección al toro: entre dos pasadas por $\theta_1=0$ el flujo recorre un arco acotado (tiempo $2\pi/\omega_1$). Dado un punto $(a,b)$ del toro con $a\in(0,2\pi]$, correr el flujo hacia atrás el tiempo $a/\omega_1$ lo lleva a un punto $q$ de la sección; la órbita pasa por la sección a menos de $\varepsilon$ de $q$, y correrla hacia adelante el mismo tiempo (el flujo es una traslación, que conserva las distancias) la deja a menos de $\varepsilon$ de $(a,b)$. Así, densidad en la sección implica densidad en el toro.
 
 ∎
 
@@ -6578,7 +6578,7 @@ $$
 
 y las frecuencias medias de los osciladores son $\nu_{1,2}=\tfrac12(\omega_1+\omega_2)\pm\tfrac12\sqrt{\Delta\omega^2-4K^2}$.
 
-**Demostración · [Teorema 13.6](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-anclaje).** Las partes (a) a (c) sobre $\varphi$ son el [Teorema 13.4](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-circulo) con $a=2K$ (la estabilidad pide $\cos\varphi^*>0$, que es la rama $\operatorname{arcsen}$). Como $\theta_1'+\theta_2'=\omega_1+\omega_2$ exactamente (los senos se cancelan), $\theta_1+\theta_2=(\omega_1+\omega_2)t+c$. En (a), $\varphi\to\varphi^*$ constante y cada $\theta_j$ crece como $\tfrac12(\omega_1+\omega_2)t$. En (c), $\varphi(t+T)=\varphi(t)+2\pi$ y $\varphi(t)/t\to2\pi/T=\sqrt{\Delta\omega^2-4K^2}$; con $\theta_{1,2}=\tfrac12\big[(\theta_1+\theta_2)\pm\varphi\big]$ se obtienen las frecuencias de la tesis. $\blacksquare$
+**Demostración · [Teorema 13.6](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-anclaje).** Las partes (a) a (c) sobre $\varphi$ son el [Teorema 13.4](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-circulo) con $a=2K$ (la estabilidad pide $\cos\varphi^*>0$, que es la rama $\operatorname{arcsen}$). Como $\theta_1'+\theta_2'=\omega_1+\omega_2$ exactamente (los senos se cancelan), $\theta_1+\theta_2=(\omega_1+\omega_2)t+c$. En (a), $\varphi\to\varphi^*$ constante y cada $\theta_j$ crece como $\tfrac12(\omega_1+\omega_2)t$. En (c), $\varphi(t+T)=\varphi(t)+2\pi$ y $\varphi(t)/t\to2\pi/T=\sqrt{\Delta\omega^2-4K^2}$; con $\theta_{1,2}=\tfrac12\big[(\theta_1+\theta_2)\pm\varphi\big]$ se obtienen las frecuencias de la tesis.
 
 ∎
 
@@ -6610,7 +6610,7 @@ Poincaré mostró que, para $K<1$, el límite existe, no depende de $x$, y **es 
 
 **Proposición 13.8** (la lengua 0/1). Para $0<K<1$ y $\Omega\in[-\tfrac12,\tfrac12]$, $\nu=0$ si y solo si $\lvert\Omega\rvert\le K/2\pi$.
 
-**Demostración · [Proposición 13.8](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-lengua01).** Por el teorema de Poincaré, $\nu=0$ equivale a una órbita periódica sin vueltas; como $F$ es creciente, un punto periódico sin vueltas es fijo (si $F(x)>x$, la órbita sube sin volver). Entonces hay que resolver $F(x)\equiv x$ módulo $1$: $\Omega=\frac K{2\pi}\operatorname{sen}2\pi x+m$ con $m$ entero. Como $\lvert\frac K{2\pi}\operatorname{sen}\cdot\rvert\le K/2\pi<\tfrac12$, solo sirve $m=0$, y la ecuación $\operatorname{sen}2\pi x=2\pi\Omega/K$ tiene solución si y solo si $\lvert2\pi\Omega/K\rvert\le1$. $\blacksquare$
+**Demostración · [Proposición 13.8](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#sd13-lengua01).** Por el teorema de Poincaré, $\nu=0$ equivale a una órbita periódica sin vueltas; como $F$ es creciente, un punto periódico sin vueltas es fijo (si $F(x)>x$, la órbita sube sin volver). Entonces hay que resolver $F(x)\equiv x$ módulo $1$: $\Omega=\frac K{2\pi}\operatorname{sen}2\pi x+m$ con $m$ entero. Como $\lvert\frac K{2\pi}\operatorname{sen}\cdot\rvert\le K/2\pi<\tfrac12$, solo sirve $m=0$, y la ecuación $\operatorname{sen}2\pi x=2\pi\Omega/K$ tiene solución si y solo si $\lvert2\pi\Omega/K\rvert\le1$.
 
 ∎
 
@@ -6676,7 +6676,7 @@ $$
 \int_{-\pi/2}^{\pi/2}\frac{d\theta}{\gamma^2+s^2\operatorname{sen}^2\theta}=\int_{-\infty}^{\infty}\frac{du}{\gamma^2+(\gamma^2+s^2)u^2}=\frac{\pi}{\gamma\sqrt{\gamma^2+s^2}} .
 $$
 
-Con $D=\gamma^2+s^2\operatorname{sen}^2\theta$ se tiene $\cos^2\theta=1-\operatorname{sen}^2\theta=(s^2+\gamma^2-D)/s^2$, o sea $\cos^2\theta/D=\frac{s^2+\gamma^2}{s^2D}-\frac1{s^2}$, y la integral vale $\frac\pi{s^2}\big(\frac{\sqrt{\gamma^2+s^2}}{\gamma}-1\big)$. Como $g(s\operatorname{sen}\theta)=\frac\gamma\pi\frac1D$, [(13.9)](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#eq:sd13-auto) pasa a $r=\dfrac{\sqrt{\gamma^2+s^2}-\gamma}{s}$ con $s=Kr$, es decir $Kr^2+\gamma=\sqrt{\gamma^2+K^2r^2}$. Al elevar al cuadrado: $K^2r^4+2\gamma Kr^2=K^2r^2$, y como $r\ne0$, $r^2=1-2\gamma/K$. $\blacksquare$
+Con $D=\gamma^2+s^2\operatorname{sen}^2\theta$ se tiene $\cos^2\theta=1-\operatorname{sen}^2\theta=(s^2+\gamma^2-D)/s^2$, o sea $\cos^2\theta/D=\frac{s^2+\gamma^2}{s^2D}-\frac1{s^2}$, y la integral vale $\frac\pi{s^2}\big(\frac{\sqrt{\gamma^2+s^2}}{\gamma}-1\big)$. Como $g(s\operatorname{sen}\theta)=\frac\gamma\pi\frac1D$, [(13.9)](https://aaramirez.github.io/mate-sistemas-dinamicos/13-sincronizacion.html#eq:sd13-auto) pasa a $r=\dfrac{\sqrt{\gamma^2+s^2}-\gamma}{s}$ con $s=Kr$, es decir $Kr^2+\gamma=\sqrt{\gamma^2+K^2r^2}$. Al elevar al cuadrado: $K^2r^4+2\gamma Kr^2=K^2r^2$, y como $r\ne0$, $r^2=1-2\gamma/K$.
 
 ∎
 
@@ -6989,7 +6989,7 @@ $$
 
 Veamos que $S_\infty<1/R_0$. Si fuera $S_\infty\ge1/R_0$, entonces $S(t)>S_\infty\ge 1/R_0$ para todo $t$, así que $I'/I>0$ siempre y $I$ crecería sin acercarse a $0$. Para la unicidad, sea $h(s)=\ln s+R_0(1-s)-\ln S_0$. En $(0,1/R_0)$, $h'(s)=1/s-R_0>0$, $h\to-\infty$ cuando $s\to0^+$ y $h(1/R_0)=(R_0-1-\ln R_0)-\ln S_0>0$ porque $R_0-1-\ln R_0>0$ si $R_0\ne1$. Una función estrictamente creciente que cambia de signo tiene exactamente un cero.
 
-(d) La población susceptible inicial es $S_0=1-p$ (con $I_0\to0$). Por (a) no hay epidemia si y solo si $R_0(1-p)\le1$, es decir, $p\ge1-1/R_0$. $\blacksquare$
+(d) La población susceptible inicial es $S_0=1-p$ (con $I_0\to0$). Por (a) no hay epidemia si y solo si $R_0(1-p)\le1$, es decir, $p\ge1-1/R_0$.
 
 ∎
 
@@ -7027,7 +7027,7 @@ Con depredadores, el modelo de Lotka y Volterra, en una versión sin parámetros
 
 **Proposición 14.5** (Lotka-Volterra conserva una cantidad). $H(x,y)=x-\ln x+y-\ln y$ es constante a lo largo de las órbitas en el primer cuadrante, y tiene un mínimo estricto en $(1,1)$, donde vale $2$. Todas las órbitas con $H>2$ son curvas cerradas alrededor del centro.
 
-**Demostración · [Proposición 14.5](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-lv).** $\dot H=(1-\tfrac1x)x(1-y)+(1-\tfrac1y)y(x-1)=(x-1)(1-y)+(y-1)(x-1)=0$. El gradiente es $(1-1/x,\,1-1/y)$, nulo solo en $(1,1)$, y el hessiano $\operatorname{diag}(1/x^2,1/y^2)$ es definido positivo: es un mínimo. $H\to\infty$ en el borde y en el infinito, así que cada nivel $H=c>2$ es compacto y sin puntos fijos; es una curva cerrada, recorrida entera como en el [cap. 5](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html). $\blacksquare$
+**Demostración · [Proposición 14.5](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-lv).** $\dot H=(1-\tfrac1x)x(1-y)+(1-\tfrac1y)y(x-1)=(x-1)(1-y)+(y-1)(x-1)=0$. El gradiente es $(1-1/x,\,1-1/y)$, nulo solo en $(1,1)$, y el hessiano $\operatorname{diag}(1/x^2,1/y^2)$ es definido positivo: es un mínimo. $H\to\infty$ en el borde y en el infinito, así que cada nivel $H=c>2$ es compacto y sin puntos fijos; es una curva cerrada, recorrida entera como en el [cap. 5](https://aaramirez.github.io/mate-sistemas-dinamicos/05-sistemas-conservativos.html).
 
 ∎
 
@@ -7050,7 +7050,7 @@ $$
 J=\begin{pmatrix}1-\dfrac{2x^*}K-\dfrac{y^*}{(1+x^*)^2}&-\dfrac{x^*}{1+x^*}\\[2mm]\dfrac{y^*}{(1+x^*)^2}&0\end{pmatrix}.
 $$
 
-Como $y^*/(1+x^*)^2=(1-x^*/K)/(1+x^*)$, el elemento superior izquierdo, que es la traza, se simplifica a $x^*(K-1-2x^*)/\big(K(1+x^*)\big)$. El determinante es $\frac{x^*}{1+x^*}\cdot\frac{y^*}{(1+x^*)^2}>0$. Con determinante positivo, la estabilidad la decide el signo de la traza, que cambia en $K-1-2x^*=0$, o sea $K=1+2m/(1-m)=(1+m)/(1-m)$. En ese valor los valores propios son $\pm i\sqrt{\det}$, el cruce transversal de la Hopf del [cap. 7](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html). $\blacksquare$
+Como $y^*/(1+x^*)^2=(1-x^*/K)/(1+x^*)$, el elemento superior izquierdo, que es la traza, se simplifica a $x^*(K-1-2x^*)/\big(K(1+x^*)\big)$. El determinante es $\frac{x^*}{1+x^*}\cdot\frac{y^*}{(1+x^*)^2}>0$. Con determinante positivo, la estabilidad la decide el signo de la traza, que cambia en $K-1-2x^*=0$, o sea $K=1+2m/(1-m)=(1+m)/(1-m)$. En ese valor los valores propios son $\pm i\sqrt{\det}$, el cruce transversal de la Hopf del [cap. 7](https://aaramirez.github.io/mate-sistemas-dinamicos/07-bifurcaciones-en-el-plano.html).
 
 ∎
 
@@ -7062,7 +7062,7 @@ Los insectos que se reproducen una vez al año se describen mejor con un mapa. E
 
 **Proposición 14.7** (la primera duplicación del modelo de Ricker). $x^*=1$ es punto fijo para todo $r>0$ y es estable si $0<r<2$. En $r=2$ el multiplicador vale $-1$ y se duplica el período.
 
-**Demostración · [Proposición 14.7](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-ricker).** $f(1)=1\cdot e^0=1$. La derivada es $f'(x)=e^{r(1-x)}(1-rx)$, y $f'(1)=1-r$. Por el [cap. 9](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html), el punto es estable si $|1-r|<1$, o sea $0<r<2$, y en $r=2$ el multiplicador es $-1$, la firma de una duplicación de período. $\blacksquare$
+**Demostración · [Proposición 14.7](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-ricker).** $f(1)=1\cdot e^0=1$. La derivada es $f'(x)=e^{r(1-x)}(1-rx)$, y $f'(1)=1-r$. Por el [cap. 9](https://aaramirez.github.io/mate-sistemas-dinamicos/09-mapas-unidimensionales.html), el punto es estable si $|1-r|<1$, o sea $0<r<2$, y en $r=2$ el multiplicador es $-1$, la firma de una duplicación de período.
 
 ∎
 
@@ -7090,7 +7090,7 @@ $$
 
 (b) Sea $\lambda=x+iy$ una raíz con $x\ge0$. Tomando módulos en [(14.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-car), $|\lambda|T=e^{-x\tau}\le1$, de donde $|y|\tau\le|\lambda|\tau\le a<\pi/2$ y $\cos(y\tau)>0$. La parte real de [(14.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-car) dice $x=-\frac1Te^{-x\tau}\cos(y\tau)<0$, una contradicción.
 
-(c) Una raíz $\lambda=i\omega$, $\omega>0$, cumple $i\omega T=-\cos\omega\tau+i\operatorname{sen}\omega\tau$. Luego $\cos\omega\tau=0$ y $\omega T=\operatorname{sen}\omega\tau>0$, lo que obliga a $\omega\tau=\pi/2+2n\pi$ y $\omega T=1$. Dividiendo, $a=\omega\tau/(\omega T)=\pi/2+2n\pi$: las raíces cruzan el eje imaginario solo en esos valores de $a$, y con $n=0$ el primero es $a=\pi/2$, con $\omega=1/T$. Para ver que el cruce es hacia la derecha, se deriva $\lambda+\frac1Te^{-\lambda\tau}=0$ respecto de $\tau$; usando $e^{-\lambda\tau}/T=-\lambda$ queda $d\lambda/d\tau=-\lambda^2/(1+\tau\lambda)$, que en $\lambda=i\omega$ vale $\omega^2/(1+i\omega\tau)$, con parte real $\omega^2/(1+\omega^2\tau^2)>0$: **todos** los cruces son hacia la derecha. Las raíces con $\operatorname{Re}\lambda\ge0$ cumplen $|\lambda|\le1/T$ (por el módulo de [(14.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-car)), así que no llegan desde el infinito y solo pueden entrar al semiplano derecho cruzando el eje, y por (b) no había ninguna para $a<\pi/2$. En $a=\pi/2$ entra un par, y como ningún cruce posterior es hacia la izquierda, para todo $a>\pi/2$ queda al menos un par con parte real positiva. $\blacksquare$
+(c) Una raíz $\lambda=i\omega$, $\omega>0$, cumple $i\omega T=-\cos\omega\tau+i\operatorname{sen}\omega\tau$. Luego $\cos\omega\tau=0$ y $\omega T=\operatorname{sen}\omega\tau>0$, lo que obliga a $\omega\tau=\pi/2+2n\pi$ y $\omega T=1$. Dividiendo, $a=\omega\tau/(\omega T)=\pi/2+2n\pi$: las raíces cruzan el eje imaginario solo en esos valores de $a$, y con $n=0$ el primero es $a=\pi/2$, con $\omega=1/T$. Para ver que el cruce es hacia la derecha, se deriva $\lambda+\frac1Te^{-\lambda\tau}=0$ respecto de $\tau$; usando $e^{-\lambda\tau}/T=-\lambda$ queda $d\lambda/d\tau=-\lambda^2/(1+\tau\lambda)$, que en $\lambda=i\omega$ vale $\omega^2/(1+i\omega\tau)$, con parte real $\omega^2/(1+\omega^2\tau^2)>0$: **todos** los cruces son hacia la derecha. Las raíces con $\operatorname{Re}\lambda\ge0$ cumplen $|\lambda|\le1/T$ (por el módulo de [(14.4)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-car)), así que no llegan desde el infinito y solo pueden entrar al semiplano derecho cruzando el eje, y por (b) no había ninguna para $a<\pi/2$. En $a=\pi/2$ entra un par, y como ningún cruce posterior es hacia la izquierda, para todo $a>\pi/2$ queda al menos un par con parte real positiva.
 
 ∎
 
@@ -7152,7 +7152,7 @@ $$
 e_{n+1}=\delta f_r+f_xe+\delta(1-2x^*)e-(r_0+\delta)e^2 .
 $$
 
-Si $\delta=ke$ y $kf_r=-f_x$, los dos primeros términos se cancelan, y el resto es $e^2\big[k(1-2x^*)-(r_0+\delta)\big]$, que es [(14.7)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-cuadr). Para el caso general, $e_{n+1}=(f_x+f_rk)e_n$ más términos de orden dos, y una recta $e\mapsto\mu e$ contrae si y solo si $|\mu|<1$. $\blacksquare$
+Si $\delta=ke$ y $kf_r=-f_x$, los dos primeros términos se cancelan, y el resto es $e^2\big[k(1-2x^*)-(r_0+\delta)\big]$, que es [(14.7)](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#eq:sd14-cuadr). Para el caso general, $e_{n+1}=(f_x+f_rk)e_n$ más términos de orden dos, y una recta $e\mapsto\mu e$ contrae si y solo si $|\mu|<1$.
 
 ∎
 
@@ -7200,7 +7200,7 @@ La reconstrucción es una imagen **deformada** del atractor, equivalente en lo q
 
 **Proposición 14.13** (la serie de $z$ no distingue las dos alas). En Lorenz, $S(x,y,z)=(-x,-y,z)$ es una simetría: si $(x(t),y(t),z(t))$ es solución, también lo es $(-x,-y,z)$, con la misma $z(t)$. Por tanto $\Phi$ con $s=z$ toma el mismo valor en un punto y en su simétrico, y no es inyectiva.
 
-**Demostración · [Proposición 14.13](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-z).** Se sustituye $(x,y,z)\to(-x,-y,z)$ en el campo: $x'$ y $y'$ cambian de signo con $x$ e $y$, $-\sigma(y-x)\to\sigma(-y+x)$, y $z'=xy-\beta z$ no cambia porque $xy=(-x)(-y)$. Entonces $S$ lleva soluciones en soluciones y $z(t)$ es igual en las dos. $\blacksquare$
+**Demostración · [Proposición 14.13](https://aaramirez.github.io/mate-sistemas-dinamicos/14-aplicaciones.html#sd14-z).** Se sustituye $(x,y,z)\to(-x,-y,z)$ en el campo: $x'$ y $y'$ cambian de signo con $x$ e $y$, $-\sigma(y-x)\to\sigma(-y+x)$, y $z'=xy-\beta z$ no cambia porque $xy=(-x)(-y)$. Entonces $S$ lleva soluciones en soluciones y $z(t)$ es igual en las dos.
 
 ∎
 
